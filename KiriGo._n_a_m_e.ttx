@@ -5,12 +5,13 @@
     <!-- Copyright Notice -->
     <namerecord nameID="0" platformID="3" platEncID="1" langID="0x409">
       © 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.&#13;
-Copyright © 2014-2021 akenotsuki.com/eyeben/fonts/.
+Copyright © 2014-2021 akenotsuki.com/eyeben/fonts/.&#13;
+Copyright (c) 2026, Nmlgc (https://github.com/nmlgc).
     </namerecord>
 
     <!-- Font Family -->
     <namerecord nameID="1" platformID="3" platEncID="1" langID="0x409">
-      Kiri Gothic ExtraLight
+      Kiri Gothic Mono ExtraLight
     </namerecord>
 
     <!-- Font Subfamily -->
@@ -20,22 +21,22 @@ Copyright © 2014-2021 akenotsuki.com/eyeben/fonts/.
 
     <!-- Unique Font Identifier -->
     <namerecord nameID="3" platformID="3" platEncID="1" langID="0x409">
-      4.120;    ;KiriGoVF-ExtraLight;ADOBE
+      1.00;    ;KiriGoMono-ExtraLight;ADOBE
     </namerecord>
 
     <!-- Full Font Name -->
     <namerecord nameID="4" platformID="3" platEncID="1" langID="0x409">
-      Kiri Gothic ExtraLight
+      Kiri Gothic Mono ExtraLight
     </namerecord>
 
     <!-- Version String -->
     <namerecord nameID="5" platformID="3" platEncID="1" langID="0x409">
-      Version 4.120;hotconv 1.1.1;makeotfexe 2.6.0
+      Version 1.00;fontTools 4.69.0
     </namerecord>
 
     <!-- PostScript Name -->
     <namerecord nameID="6" platformID="3" platEncID="1" langID="0x409">
-      KiriGoVF-ExtraLight
+      KiriGoMono-ExtraLight
     </namerecord>
 
     <!-- Trademark -->
@@ -46,7 +47,8 @@ Copyright © 2014-2021 akenotsuki.com/eyeben/fonts/.
     <!-- Manufacturer -->
     <namerecord nameID="8" platformID="3" platEncID="1" langID="0x409">
       Adobe&#13;
-akenotsuki.com/eyeben/fonts/
+akenotsuki.com/eyeben/fonts/&#13;
+https://github.com/nmlgc
     </namerecord>
 
     <!-- Designer -->
@@ -57,13 +59,15 @@ akenotsuki.com/eyeben/fonts/ (U+1B000, U+1B001 and modifications to hiragana KI 
 
     <!-- Description -->
     <namerecord nameID="10" platformID="3" platEncID="1" langID="0x409">
-      Dr. Ken Lunde (project architect, glyph set definition &amp; overall production); Masataka HATTORI 服部正貴 (production &amp; ideograph elements); Zachary Quinn Scheuren (Variable font and overall production)&#13;
+      Authors:&#13;
+Dr. Ken Lunde (project architect, glyph set definition &amp; overall production); Masataka HATTORI 服部正貴 (production &amp; ideograph elements); Zachary Quinn Scheuren (Variable font and overall production)&#13;
 akenotsuki.com/eyeben/fonts/ (addition of kana glyphs and modifications to hiragana KI and SA)
     </namerecord>
 
     <!-- Vendor URL -->
     <namerecord nameID="11" platformID="3" platEncID="1" langID="0x409">
-      http://www.adobe.com/type/
+      http://www.adobe.com/type/&#13;
+https://github.com/nmlgc/KiriGothicMono
     </namerecord>
 
     <!-- License Description -->
@@ -78,7 +82,7 @@ akenotsuki.com/eyeben/fonts/ (addition of kana glyphs and modifications to hirag
 
     <!-- Typographic Family -->
     <namerecord nameID="16" platformID="3" platEncID="1" langID="0x409">
-      Kiri Gothic
+      Kiri Gothic Mono
     </namerecord>
 
     <!-- Typographic Subfamily -->
@@ -138,42 +142,42 @@ akenotsuki.com/eyeben/fonts/ (addition of kana glyphs and modifications to hirag
 
     <!-- PostScript Name: ExtraLight -->
     <namerecord nameID="266" platformID="3" platEncID="1" langID="0x409">
-      KiriGoVF-ExtraLight
+      KiriGoMono-ExtraLight
     </namerecord>
 
     <!-- PostScript Name: Light -->
     <namerecord nameID="267" platformID="3" platEncID="1" langID="0x409">
-      KiriGoVF-Light
+      KiriGoMono-Light
     </namerecord>
 
     <!-- PostScript Name: Normal -->
     <namerecord nameID="268" platformID="3" platEncID="1" langID="0x409">
-      KiriGoVF-Normal
+      KiriGoMono-Normal
     </namerecord>
 
     <!-- PostScript Name: Regular -->
     <namerecord nameID="269" platformID="3" platEncID="1" langID="0x409">
-      KiriGoVF-Regular
+      KiriGoMono-Regular
     </namerecord>
 
     <!-- PostScript Name: Medium -->
     <namerecord nameID="270" platformID="3" platEncID="1" langID="0x409">
-      KiriGoVF-Medium
+      KiriGoMono-Medium
     </namerecord>
 
     <!-- PostScript Name: Bold -->
     <namerecord nameID="271" platformID="3" platEncID="1" langID="0x409">
-      KiriGoVF-Bold
+      KiriGoMono-Bold
     </namerecord>
 
     <!-- PostScript Name: Heavy -->
     <namerecord nameID="272" platformID="3" platEncID="1" langID="0x409">
-      KiriGoVF-Heavy
+      KiriGoMono-Heavy
     </namerecord>
 
     <!-- Font Family (Japanese) -->
     <namerecord nameID="1" platformID="3" platEncID="1" langID="0x411">
-      霧ゴシックVF ExtraLight
+      霧ゴシック・モノ ExtraLight
     </namerecord>
 
     <!-- Font Subfamily (Japanese) -->
@@ -183,12 +187,12 @@ akenotsuki.com/eyeben/fonts/ (addition of kana glyphs and modifications to hirag
 
     <!-- Full Font Name (Japanese) -->
     <namerecord nameID="4" platformID="3" platEncID="1" langID="0x411">
-      霧ゴシックVF ExtraLight
+      霧ゴシック・モノ ExtraLight
     </namerecord>
 
     <!-- Typographic Family (Japanese) -->
     <namerecord nameID="16" platformID="3" platEncID="1" langID="0x411">
-      霧ゴシックVF
+      霧ゴシック・モノ
     </namerecord>
 
     <!-- Typographic Subfamily (Japanese) -->

@@ -1,1 +1,1 @@
-: |> python build.py %o |> KiriGo.otf
+: |> python build.py %o |> KiriGoMono.otf
