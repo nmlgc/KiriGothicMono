@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ttFont ttLibVersion="4.69">
+
+  <STAT>
+    <Version value="0x00010001"/>
+    <DesignAxisRecordSize value="8"/>
+    <DesignAxisRecord>
+      <Axis>
+        <AxisTag value="wght"/>
+        <AxisNameID value="257"/>  <!-- Weight -->
+        <AxisOrdering value="0"/>
+      </Axis>
+    </DesignAxisRecord>
+    <AxisValueArray>
+      <AxisValue Format="2">
+        <AxisIndex value="0"/>  <!-- Weight -->
+        <Flags value="0"/>
+        <ValueNameID value="258"/>  <!-- ExtraLight -->
+        <NominalValue value="250.0"/>
+        <RangeMinValue value="250.0"/>
+        <RangeMaxValue value="299.0"/>
+      </AxisValue>
+      <AxisValue Format="2">
+        <AxisIndex value="0"/>  <!-- Weight -->
+        <Flags value="0"/>
+        <ValueNameID value="259"/>  <!-- Light -->
+        <NominalValue value="300.0"/>
+        <RangeMinValue value="300.0"/>
+        <RangeMaxValue value="349.0"/>
+      </AxisValue>
+      <AxisValue Format="2">
+        <AxisIndex value="0"/>  <!-- Weight -->
+        <Flags value="0"/>
+        <ValueNameID value="260"/>  <!-- Normal -->
+        <NominalValue value="350.0"/>
+        <RangeMinValue value="350.0"/>
+        <RangeMaxValue value="399.0"/>
+      </AxisValue>
+      <AxisValue Format="2">
+        <AxisIndex value="0"/>  <!-- Weight -->
+        <Flags value="2"/>  <!-- ElidableAxisValueName -->
+        <ValueNameID value="261"/>  <!-- Regular -->
+        <NominalValue value="400.0"/>
+        <RangeMinValue value="400.0"/>
+        <RangeMaxValue value="499.0"/>
+      </AxisValue>
+      <AxisValue Format="2">
+        <AxisIndex value="0"/>  <!-- Weight -->
+        <Flags value="0"/>
+        <ValueNameID value="262"/>  <!-- Medium -->
+        <NominalValue value="500.0"/>
+        <RangeMinValue value="500.0"/>
+        <RangeMaxValue value="599.0"/>
+      </AxisValue>
+      <AxisValue Format="2">
+        <AxisIndex value="0"/>  <!-- Weight -->
+        <Flags value="0"/>
+        <ValueNameID value="263"/>  <!-- SemiBold -->
+        <NominalValue value="600.0"/>
+        <RangeMinValue value="600.0"/>
+        <RangeMaxValue value="699.0"/>
+      </AxisValue>
+      <AxisValue Format="2">
+        <AxisIndex value="0"/>  <!-- Weight -->
+        <Flags value="0"/>
+        <ValueNameID value="264"/>  <!-- Bold -->
+        <NominalValue value="700.0"/>
+        <RangeMinValue value="700.0"/>
+        <RangeMaxValue value="799.0"/>
+      </AxisValue>
+      <AxisValue Format="2">
+        <AxisIndex value="0"/>  <!-- Weight -->
+        <Flags value="0"/>
+        <ValueNameID value="265"/>  <!-- Heavy -->
+        <NominalValue value="900.0"/>
+        <RangeMinValue value="800.0"/>
+        <RangeMaxValue value="900.0"/>
+      </AxisValue>
+    </AxisValueArray>
+    <ElidedFallbackNameID value="256"/>  <!-- Regular -->
+  </STAT>
+
+</ttFont>

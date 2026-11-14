@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ttFont ttLibVersion="4.69">
+
+  <BASE>
+    <Version value="0x00010001"/>
+    <HorizAxis>
+      <BaseTagList>
+        <BaselineTag value="icfb"/>
+        <BaselineTag value="icft"/>
+        <BaselineTag value="ideo"/>
+        <BaselineTag value="romn"/>
+      </BaseTagList>
+      <BaseScriptList>
+        <BaseScriptRecord>
+          <BaseScriptTag value="DFLT"/>
+          <BaseScript>
+            <BaseValues>
+              <DefaultIndex value="2"/>
+              <BaseCoord Format="3">
+                <Coordinate value="-67"/>
+                <DeviceTable>
+                  <StartSize value="0"/>
+                  <EndSize value="0"/>
+                  <DeltaFormat value="32768"/>
+                </DeviceTable>
+              </BaseCoord>
+              <BaseCoord Format="3">
+                <Coordinate value="827"/>
+                <DeviceTable>
+                  <StartSize value="0"/>
+                  <EndSize value="1"/>
+                  <DeltaFormat value="32768"/>
+                </DeviceTable>
+              </BaseCoord>
+              <BaseCoord Format="1">
+                <Coordinate value="-120"/>
+              </BaseCoord>
+              <BaseCoord Format="1">
+                <Coordinate value="0"/>
+              </BaseCoord>
+            </BaseValues>
+          </BaseScript>
+        </BaseScriptRecord>
+        <BaseScriptRecord>
+          <BaseScriptTag value="cyrl"/>
+          <BaseScript>
+            <BaseValues>
+              <DefaultIndex value="3"/>
+              <BaseCoord Format="3">
+                <Coordinate value="-67"/>
+                <DeviceTable>
+                  <StartSize value="0"/>
+                  <EndSize value="0"/>
+                  <DeltaFormat value="32768"/>
+                </DeviceTable>
+              </BaseCoord>
+              <BaseCoord Format="3">
+                <Coordinate value="827"/>
+                <DeviceTable>
+                  <StartSize value="0"/>
+                  <EndSize value="1"/>
+                  <DeltaFormat value="32768"/>
+                </DeviceTable>
+              </BaseCoord>
+              <BaseCoord Format="1">
+                <Coordinate value="-120"/>
+              </BaseCoord>
+              <BaseCoord Format="1">
+                <Coordinate value="0"/>
+              </BaseCoord>
+            </BaseValues>
+          </BaseScript>
+        </BaseScriptRecord>
+        <BaseScriptRecord>
+          <BaseScriptTag value="grek"/>
+          <BaseScript>
+            <BaseValues>
+              <DefaultIndex value="3"/>
+              <BaseCoord Format="3">
+                <Coordinate value="-67"/>
+                <DeviceTable>
+                  <StartSize value="0"/>
+                  <EndSize value="0"/>
+                  <DeltaFormat value="32768"/>
+                </DeviceTable>
+              </BaseCoord>
+              <BaseCoord Format="3">
+                <Coordinate value="827"/>
+                <DeviceTable>
+                  <StartSize value="0"/>
+                  <EndSize value="1"/>
+                  <DeltaFormat value="32768"/>
+                </DeviceTable>
+              </BaseCoord>
+              <BaseCoord Format="1">
+                <Coordinate value="-120"/>
+              </BaseCoord>
+              <BaseCoord Format="1">
+                <Coordinate value="0"/>
+              </BaseCoord>
+            </BaseValues>
+          </BaseScript>
+        </BaseScriptRecord>
+        <BaseScriptRecord>
+          <BaseScriptTag value="hani"/>
+          <BaseScript>
+            <BaseValues>
+              <DefaultIndex value="2"/>
+              <BaseCoord Format="3">
+                <Coordinate value="-67"/>
+                <DeviceTable>
+                  <StartSize value="0"/>
+                  <EndSize value="0"/>
+                  <DeltaFormat value="32768"/>
+                </DeviceTable>
+              </BaseCoord>
+              <BaseCoord Format="3">
+                <Coordinate value="827"/>
+                <DeviceTable>
+                  <StartSize value="0"/>
+                  <EndSize value="1"/>
+                  <DeltaFormat value="32768"/>
+                </DeviceTable>
+              </BaseCoord>
+              <BaseCoord Format="1">
+                <Coordinate value="-120"/>
+              </BaseCoord>
+              <BaseCoord Format="1">
+                <Coordinate value="0"/>
+              </BaseCoord>
+            </BaseValues>
+          </BaseScript>
+        </BaseScriptRecord>
+        <BaseScriptRecord>
+          <BaseScriptTag value="kana"/>
+          <BaseScript>
+            <BaseValues>
+              <DefaultIndex value="2"/>
+              <BaseCoord Format="3">
+                <Coordinate value="-67"/>
+                <DeviceTable>
+                  <StartSize value="0"/>
+                  <EndSize value="0"/>
+                  <DeltaFormat value="32768"/>
+                </DeviceTable>
+              </BaseCoord>
+              <BaseCoord Format="3">
+                <Coordinate value="827"/>
+                <DeviceTable>
+                  <StartSize value="0"/>
+                  <EndSize value="1"/>
+                  <DeltaFormat value="32768"/>
+                </DeviceTable>
+              </BaseCoord>
+              <BaseCoord Format="1">
+                <Coordinate value="-120"/>
+              </BaseCoord>
+              <BaseCoord Format="1">
+                <Coordinate value="0"/>
+              </BaseCoord>
+            </BaseValues>
+          </BaseScript>
+        </BaseScriptRecord>
+        <BaseScriptRecord>
+          <BaseScriptTag value="latn"/>
+          <BaseScript>
+            <BaseValues>
+              <DefaultIndex value="3"/>
+              <BaseCoord Format="3">
+                <Coordinate value="-67"/>
+                <DeviceTable>
+                  <StartSize value="0"/>
+                  <EndSize value="0"/>
+                  <DeltaFormat value="32768"/>
+                </DeviceTable>
+              </BaseCoord>
+              <BaseCoord Format="3">
+                <Coordinate value="827"/>
+                <DeviceTable>
+                  <StartSize value="0"/>
+                  <EndSize value="1"/>
+                  <DeltaFormat value="32768"/>
+                </DeviceTable>
+              </BaseCoord>
+              <BaseCoord Format="1">
+                <Coordinate value="-120"/>
+              </BaseCoord>
+              <BaseCoord Format="1">
+                <Coordinate value="0"/>
+              </BaseCoord>
+            </BaseValues>
+          </BaseScript>
+        </BaseScriptRecord>
+      </BaseScriptList>
+    </HorizAxis>
+    <VertAxis>
+      <BaseTagList>
+        <BaselineTag value="icfb"/>
+        <BaselineTag value="icft"/>
+        <BaselineTag value="ideo"/>
+        <BaselineTag value="romn"/>
+      </BaseTagList>
+      <BaseScriptList>
+        <BaseScriptRecord>
+          <BaseScriptTag value="DFLT"/>
+          <BaseScript>
+            <BaseValues>
+              <DefaultIndex value="2"/>
+              <BaseCoord Format="3">
+                <Coordinate value="53"/>
+                <DeviceTable>
+                  <StartSize value="0"/>
+                  <EndSize value="0"/>
+                  <DeltaFormat value="32768"/>
+                </DeviceTable>
+              </BaseCoord>
+              <BaseCoord Format="3">
+                <Coordinate value="947"/>
+                <DeviceTable>
+                  <StartSize value="0"/>
+                  <EndSize value="1"/>
+                  <DeltaFormat value="32768"/>
+                </DeviceTable>
+              </BaseCoord>
+              <BaseCoord Format="1">
+                <Coordinate value="0"/>
+              </BaseCoord>
+              <BaseCoord Format="1">
+                <Coordinate value="120"/>
+              </BaseCoord>
+            </BaseValues>
+          </BaseScript>
+        </BaseScriptRecord>
+        <BaseScriptRecord>
+          <BaseScriptTag value="cyrl"/>
+          <BaseScript>
+            <BaseValues>
+              <DefaultIndex value="3"/>
+              <BaseCoord Format="3">
+                <Coordinate value="53"/>
+                <DeviceTable>
+                  <StartSize value="0"/>
+                  <EndSize value="0"/>
+                  <DeltaFormat value="32768"/>
+                </DeviceTable>
+              </BaseCoord>
+              <BaseCoord Format="3">
+                <Coordinate value="947"/>
+                <DeviceTable>
+                  <StartSize value="0"/>
+                  <EndSize value="1"/>
+                  <DeltaFormat value="32768"/>
+                </DeviceTable>
+              </BaseCoord>
+              <BaseCoord Format="1">
+                <Coordinate value="0"/>
+              </BaseCoord>
+              <BaseCoord Format="1">
+                <Coordinate value="120"/>
+              </BaseCoord>
+            </BaseValues>
+          </BaseScript>
+        </BaseScriptRecord>
+        <BaseScriptRecord>
+          <BaseScriptTag value="grek"/>
+          <BaseScript>
+            <BaseValues>
+              <DefaultIndex value="3"/>
+              <BaseCoord Format="3">
+                <Coordinate value="53"/>
+                <DeviceTable>
+                  <StartSize value="0"/>
+                  <EndSize value="0"/>
+                  <DeltaFormat value="32768"/>
+                </DeviceTable>
+              </BaseCoord>
+              <BaseCoord Format="3">
+                <Coordinate value="947"/>
+                <DeviceTable>
+                  <StartSize value="0"/>
+                  <EndSize value="1"/>
+                  <DeltaFormat value="32768"/>
+                </DeviceTable>
+              </BaseCoord>
+              <BaseCoord Format="1">
+                <Coordinate value="0"/>
+              </BaseCoord>
+              <BaseCoord Format="1">
+                <Coordinate value="120"/>
+              </BaseCoord>
+            </BaseValues>
+          </BaseScript>
+        </BaseScriptRecord>
+        <BaseScriptRecord>
+          <BaseScriptTag value="hani"/>
+          <BaseScript>
+            <BaseValues>
+              <DefaultIndex value="2"/>
+              <BaseCoord Format="3">
+                <Coordinate value="53"/>
+                <DeviceTable>
+                  <StartSize value="0"/>
+                  <EndSize value="0"/>
+                  <DeltaFormat value="32768"/>
+                </DeviceTable>
+              </BaseCoord>
+              <BaseCoord Format="3">
+                <Coordinate value="947"/>
+                <DeviceTable>
+                  <StartSize value="0"/>
+                  <EndSize value="1"/>
+                  <DeltaFormat value="32768"/>
+                </DeviceTable>
+              </BaseCoord>
+              <BaseCoord Format="1">
+                <Coordinate value="0"/>
+              </BaseCoord>
+              <BaseCoord Format="1">
+                <Coordinate value="120"/>
+              </BaseCoord>
+            </BaseValues>
+          </BaseScript>
+        </BaseScriptRecord>
+        <BaseScriptRecord>
+          <BaseScriptTag value="kana"/>
+          <BaseScript>
+            <BaseValues>
+              <DefaultIndex value="2"/>
+              <BaseCoord Format="3">
+                <Coordinate value="53"/>
+                <DeviceTable>
+                  <StartSize value="0"/>
+                  <EndSize value="0"/>
+                  <DeltaFormat value="32768"/>
+                </DeviceTable>
+              </BaseCoord>
+              <BaseCoord Format="3">
+                <Coordinate value="947"/>
+                <DeviceTable>
+                  <StartSize value="0"/>
+                  <EndSize value="1"/>
+                  <DeltaFormat value="32768"/>
+                </DeviceTable>
+              </BaseCoord>
+              <BaseCoord Format="1">
+                <Coordinate value="0"/>
+              </BaseCoord>
+              <BaseCoord Format="1">
+                <Coordinate value="120"/>
+              </BaseCoord>
+            </BaseValues>
+          </BaseScript>
+        </BaseScriptRecord>
+        <BaseScriptRecord>
+          <BaseScriptTag value="latn"/>
+          <BaseScript>
+            <BaseValues>
+              <DefaultIndex value="3"/>
+              <BaseCoord Format="3">
+                <Coordinate value="53"/>
+                <DeviceTable>
+                  <StartSize value="0"/>
+                  <EndSize value="0"/>
+                  <DeltaFormat value="32768"/>
+                </DeviceTable>
+              </BaseCoord>
+              <BaseCoord Format="3">
+                <Coordinate value="947"/>
+                <DeviceTable>
+                  <StartSize value="0"/>
+                  <EndSize value="1"/>
+                  <DeltaFormat value="32768"/>
+                </DeviceTable>
+              </BaseCoord>
+              <BaseCoord Format="1">
+                <Coordinate value="0"/>
+              </BaseCoord>
+              <BaseCoord Format="1">
+                <Coordinate value="120"/>
+              </BaseCoord>
+            </BaseValues>
+          </BaseScript>
+        </BaseScriptRecord>
+      </BaseScriptList>
+    </VertAxis>
+    <VarStore Format="1">
+      <Format value="1"/>
+      <VarRegionList>
+        <Region>
+          <VarRegionAxis>
+            <StartCoord value="0.0"/>
+            <PeakCoord value="1.0"/>
+            <EndCoord value="1.0"/>
+          </VarRegionAxis>
+        </Region>
+      </VarRegionList>
+      <VarData>
+        <NumShorts value="0"/>
+        <VarRegionIndex value="0"/>
+        <Item value="[-27]"/>
+        <Item value="[27]"/>
+      </VarData>
+    </VarStore>
+  </BASE>
+
+</ttFont>

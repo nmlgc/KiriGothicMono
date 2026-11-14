@@ -1,0 +1,995 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ttFont ttLibVersion="4.69">
+
+  <VORG>
+    <majorVersion value="1"/>
+    <minorVersion value="0"/>
+    <defaultVertOriginY value="880"/>
+    <numVertOriginYMetrics value="246"/>
+    <VOriginRecord>
+      <glyphName value="uni2035"/>
+      <vOrigin value="980"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF3E"/>
+      <vOrigin value="980"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2103"/>
+      <vOrigin value="867"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFFE5"/>
+      <vOrigin value="852"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF04"/>
+      <vOrigin value="867"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFFE0"/>
+      <vOrigin value="868"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFFE1"/>
+      <vOrigin value="858"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF06"/>
+      <vOrigin value="862"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni212B"/>
+      <vOrigin value="970"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="perthousand"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF10"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF11"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF12"/>
+      <vOrigin value="869"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF13"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF14"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF15"/>
+      <vOrigin value="857"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF16"/>
+      <vOrigin value="862"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF17"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF18"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF19"/>
+      <vOrigin value="862"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF21"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF22"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF23"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF24"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF25"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF26"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF27"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF28"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF29"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF2A"/>
+      <vOrigin value="857"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF2B"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF2C"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF2D"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF2E"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF2F"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF30"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF31"/>
+      <vOrigin value="785"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF32"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF33"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF34"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF35"/>
+      <vOrigin value="856"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF36"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF37"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF38"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF39"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF3A"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF41"/>
+      <vOrigin value="763"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF42"/>
+      <vOrigin value="891"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF43"/>
+      <vOrigin value="763"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF44"/>
+      <vOrigin value="891"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF45"/>
+      <vOrigin value="763"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF46"/>
+      <vOrigin value="903"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF47"/>
+      <vOrigin value="641"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF48"/>
+      <vOrigin value="897"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF4A"/>
+      <vOrigin value="749"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF4B"/>
+      <vOrigin value="897"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF4C"/>
+      <vOrigin value="891"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF4D"/>
+      <vOrigin value="770"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF4E"/>
+      <vOrigin value="770"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF4F"/>
+      <vOrigin value="763"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF50"/>
+      <vOrigin value="648"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF51"/>
+      <vOrigin value="648"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF52"/>
+      <vOrigin value="769"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF53"/>
+      <vOrigin value="763"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF54"/>
+      <vOrigin value="834"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF55"/>
+      <vOrigin value="757"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF56"/>
+      <vOrigin value="763"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF57"/>
+      <vOrigin value="763"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF58"/>
+      <vOrigin value="763"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF59"/>
+      <vOrigin value="641"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uniFF5A"/>
+      <vOrigin value="763"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2160"/>
+      <vOrigin value="860"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2161"/>
+      <vOrigin value="860"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2162"/>
+      <vOrigin value="860"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2163"/>
+      <vOrigin value="860"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2164"/>
+      <vOrigin value="860"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2165"/>
+      <vOrigin value="860"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2166"/>
+      <vOrigin value="860"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2167"/>
+      <vOrigin value="860"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2168"/>
+      <vOrigin value="860"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2169"/>
+      <vOrigin value="860"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni339C"/>
+      <vOrigin value="769"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni339D"/>
+      <vOrigin value="763"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni338E"/>
+      <vOrigin value="641"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni338F"/>
+      <vOrigin value="754"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33C4"/>
+      <vOrigin value="763"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33A1"/>
+      <vOrigin value="934"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33CD"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33A0"/>
+      <vOrigin value="928"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33A2"/>
+      <vOrigin value="934"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33A4"/>
+      <vOrigin value="928"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33A5"/>
+      <vOrigin value="934"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3397"/>
+      <vOrigin value="896"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3398"/>
+      <vOrigin value="896"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33B3"/>
+      <vOrigin value="763"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33B2"/>
+      <vOrigin value="670"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33B1"/>
+      <vOrigin value="763"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33B0"/>
+      <vOrigin value="657"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3385"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3386"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3387"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33CB"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3390"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33D4"/>
+      <vOrigin value="875"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3396"/>
+      <vOrigin value="896"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2121"/>
+      <vOrigin value="860"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="u1F100"/>
+      <vOrigin value="851"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2488"/>
+      <vOrigin value="845"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2489"/>
+      <vOrigin value="851"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni248A"/>
+      <vOrigin value="851"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni248B"/>
+      <vOrigin value="845"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni248C"/>
+      <vOrigin value="845"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni248D"/>
+      <vOrigin value="851"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni248E"/>
+      <vOrigin value="845"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni248F"/>
+      <vOrigin value="851"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2490"/>
+      <vOrigin value="851"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2170"/>
+      <vOrigin value="867"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2171"/>
+      <vOrigin value="867"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2172"/>
+      <vOrigin value="867"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2173"/>
+      <vOrigin value="867"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2174"/>
+      <vOrigin value="761"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2175"/>
+      <vOrigin value="867"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2176"/>
+      <vOrigin value="867"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2177"/>
+      <vOrigin value="867"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2178"/>
+      <vOrigin value="867"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2179"/>
+      <vOrigin value="761"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33CC"/>
+      <vOrigin value="869"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni339F"/>
+      <vOrigin value="934"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33A3"/>
+      <vOrigin value="934"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33A6"/>
+      <vOrigin value="934"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3388"/>
+      <vOrigin value="875"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3389"/>
+      <vOrigin value="875"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33C8"/>
+      <vOrigin value="875"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni216A"/>
+      <vOrigin value="860"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni216B"/>
+      <vOrigin value="860"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni217A"/>
+      <vOrigin value="867"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni217B"/>
+      <vOrigin value="867"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni210A"/>
+      <vOrigin value="641"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2109"/>
+      <vOrigin value="873"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni213B"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="Omega"/>
+      <vOrigin value="869"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33DA"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2100"/>
+      <vOrigin value="861"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33C2"/>
+      <vOrigin value="762"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2105"/>
+      <vOrigin value="861"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3371"/>
+      <vOrigin value="875"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni338D"/>
+      <vOrigin value="641"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni339B"/>
+      <vOrigin value="670"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33D7"/>
+      <vOrigin value="751"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33D8"/>
+      <vOrigin value="657"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni210F"/>
+      <vOrigin value="894"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2127"/>
+      <vOrigin value="854"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2491"/>
+      <vOrigin value="851"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2492"/>
+      <vOrigin value="845"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="glyph23172"/>
+      <vOrigin value="-120"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="glyph23173"/>
+      <vOrigin value="-120"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="glyph23277"/>
+      <vOrigin value="-120"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="glyph23278"/>
+      <vOrigin value="-120"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3031"/>
+      <vOrigin value="1380"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3032"/>
+      <vOrigin value="1380"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2493"/>
+      <vOrigin value="851"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2494"/>
+      <vOrigin value="851"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2495"/>
+      <vOrigin value="845"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2496"/>
+      <vOrigin value="845"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2497"/>
+      <vOrigin value="851"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2498"/>
+      <vOrigin value="845"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni2499"/>
+      <vOrigin value="851"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni249A"/>
+      <vOrigin value="851"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni249B"/>
+      <vOrigin value="851"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni32CC"/>
+      <vOrigin value="735"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni32CD"/>
+      <vOrigin value="641"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni32CE"/>
+      <vOrigin value="857"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni32CF"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3372"/>
+      <vOrigin value="875"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3373"/>
+      <vOrigin value="857"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3374"/>
+      <vOrigin value="875"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3375"/>
+      <vOrigin value="857"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3376"/>
+      <vOrigin value="657"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3377"/>
+      <vOrigin value="875"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3378"/>
+      <vOrigin value="927"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3379"/>
+      <vOrigin value="927"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni337A"/>
+      <vOrigin value="857"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3380"/>
+      <vOrigin value="751"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3381"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3382"/>
+      <vOrigin value="764"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3383"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni338A"/>
+      <vOrigin value="751"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni338B"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni338C"/>
+      <vOrigin value="764"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3392"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3393"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3394"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3395"/>
+      <vOrigin value="804"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni3399"/>
+      <vOrigin value="888"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni339A"/>
+      <vOrigin value="769"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33A7"/>
+      <vOrigin value="802"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33A8"/>
+      <vOrigin value="846"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33A9"/>
+      <vOrigin value="856"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33AA"/>
+      <vOrigin value="875"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33AB"/>
+      <vOrigin value="856"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33AC"/>
+      <vOrigin value="862"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33AD"/>
+      <vOrigin value="875"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33AE"/>
+      <vOrigin value="762"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33AF"/>
+      <vOrigin value="762"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33B4"/>
+      <vOrigin value="751"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33B5"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33B6"/>
+      <vOrigin value="764"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33B7"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33B9"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33BA"/>
+      <vOrigin value="751"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33BB"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33BC"/>
+      <vOrigin value="764"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33BD"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33BF"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33C1"/>
+      <vOrigin value="869"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33C3"/>
+      <vOrigin value="751"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33C5"/>
+      <vOrigin value="875"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33C6"/>
+      <vOrigin value="762"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33C7"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33C9"/>
+      <vOrigin value="757"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33CA"/>
+      <vOrigin value="875"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33CE"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33D0"/>
+      <vOrigin value="875"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33D1"/>
+      <vOrigin value="875"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33D2"/>
+      <vOrigin value="754"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33D3"/>
+      <vOrigin value="875"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33D5"/>
+      <vOrigin value="875"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33D6"/>
+      <vOrigin value="875"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33D9"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33DB"/>
+      <vOrigin value="763"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33DC"/>
+      <vOrigin value="863"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33DD"/>
+      <vOrigin value="875"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33DE"/>
+      <vOrigin value="802"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33DF"/>
+      <vOrigin value="802"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="uni33FF"/>
+      <vOrigin value="754"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="u1F101"/>
+      <vOrigin value="774"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="u1F102"/>
+      <vOrigin value="768"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="u1F103"/>
+      <vOrigin value="774"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="u1F104"/>
+      <vOrigin value="774"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="u1F105"/>
+      <vOrigin value="768"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="u1F106"/>
+      <vOrigin value="768"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="u1F107"/>
+      <vOrigin value="774"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="u1F108"/>
+      <vOrigin value="768"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="u1F109"/>
+      <vOrigin value="774"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="u1F10A"/>
+      <vOrigin value="774"/>
+    </VOriginRecord>
+    <VOriginRecord>
+      <glyphName value="u1F190"/>
+      <vOrigin value="857"/>
+    </VOriginRecord>
+  </VORG>
+
+</ttFont>

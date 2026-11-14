@@ -1,0 +1,466 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ttFont ttLibVersion="4.69">
+
+  <GDEF>
+    <Version value="0x00010003"/>
+    <GlyphClassDef>
+      <ClassDef glyph="acutecomb" class="3"/>
+      <ClassDef glyph="glyph08849" class="3"/>
+      <ClassDef glyph="glyph08850" class="3"/>
+      <ClassDef glyph="glyph08851" class="3"/>
+      <ClassDef glyph="glyph08854" class="3"/>
+      <ClassDef glyph="glyph08855" class="3"/>
+      <ClassDef glyph="glyph08856" class="3"/>
+      <ClassDef glyph="glyph09573" class="3"/>
+      <ClassDef glyph="glyph09574" class="3"/>
+      <ClassDef glyph="glyph09575" class="3"/>
+      <ClassDef glyph="glyph09578" class="3"/>
+      <ClassDef glyph="glyph09579" class="3"/>
+      <ClassDef glyph="glyph09580" class="3"/>
+      <ClassDef glyph="glyph13089" class="3"/>
+      <ClassDef glyph="glyph13090" class="3"/>
+      <ClassDef glyph="glyph13091" class="3"/>
+      <ClassDef glyph="glyph13094" class="3"/>
+      <ClassDef glyph="glyph13095" class="3"/>
+      <ClassDef glyph="glyph13096" class="3"/>
+      <ClassDef glyph="glyph16653" class="3"/>
+      <ClassDef glyph="glyph16661" class="3"/>
+      <ClassDef glyph="glyph16662" class="3"/>
+      <ClassDef glyph="glyph16663" class="3"/>
+      <ClassDef glyph="glyph16664" class="3"/>
+      <ClassDef glyph="glyph16665" class="3"/>
+      <ClassDef glyph="glyph16666" class="3"/>
+      <ClassDef glyph="glyph16667" class="3"/>
+      <ClassDef glyph="glyph16668" class="3"/>
+      <ClassDef glyph="glyph16669" class="3"/>
+      <ClassDef glyph="glyph16671" class="3"/>
+      <ClassDef glyph="glyph16672" class="3"/>
+      <ClassDef glyph="glyph16673" class="3"/>
+      <ClassDef glyph="glyph16674" class="3"/>
+      <ClassDef glyph="glyph16675" class="3"/>
+      <ClassDef glyph="glyph16676" class="3"/>
+      <ClassDef glyph="glyph16677" class="3"/>
+      <ClassDef glyph="glyph16678" class="3"/>
+      <ClassDef glyph="glyph16679" class="3"/>
+      <ClassDef glyph="glyph16680" class="3"/>
+      <ClassDef glyph="glyph16681" class="3"/>
+      <ClassDef glyph="glyph23164" class="3"/>
+      <ClassDef glyph="glyph23165" class="3"/>
+      <ClassDef glyph="glyph23166" class="3"/>
+      <ClassDef glyph="glyph23167" class="3"/>
+      <ClassDef glyph="glyph23168" class="3"/>
+      <ClassDef glyph="glyph23169" class="3"/>
+      <ClassDef glyph="glyph23224" class="3"/>
+      <ClassDef glyph="glyph23225" class="3"/>
+      <ClassDef glyph="glyph23226" class="3"/>
+      <ClassDef glyph="glyph23227" class="3"/>
+      <ClassDef glyph="glyph23228" class="3"/>
+      <ClassDef glyph="glyph23229" class="3"/>
+      <ClassDef glyph="glyph23261" class="3"/>
+      <ClassDef glyph="glyph23262" class="3"/>
+      <ClassDef glyph="glyph23263" class="3"/>
+      <ClassDef glyph="glyph23264" class="3"/>
+      <ClassDef glyph="glyph23265" class="3"/>
+      <ClassDef glyph="glyph23266" class="3"/>
+      <ClassDef glyph="gravecomb" class="3"/>
+      <ClassDef glyph="tildecomb" class="3"/>
+      <ClassDef glyph="uni0302" class="3"/>
+      <ClassDef glyph="uni0304" class="3"/>
+      <ClassDef glyph="uni0306" class="3"/>
+      <ClassDef glyph="uni0307" class="3"/>
+      <ClassDef glyph="uni0308" class="3"/>
+      <ClassDef glyph="uni030A" class="3"/>
+      <ClassDef glyph="uni030B" class="3"/>
+      <ClassDef glyph="uni030C" class="3"/>
+      <ClassDef glyph="uni030F" class="3"/>
+      <ClassDef glyph="uni0318" class="3"/>
+      <ClassDef glyph="uni0319" class="3"/>
+      <ClassDef glyph="uni031C" class="3"/>
+      <ClassDef glyph="uni031D" class="3"/>
+      <ClassDef glyph="uni031E" class="3"/>
+      <ClassDef glyph="uni031F" class="3"/>
+      <ClassDef glyph="uni0320" class="3"/>
+      <ClassDef glyph="uni0324" class="3"/>
+      <ClassDef glyph="uni0325" class="3"/>
+      <ClassDef glyph="uni0328" class="3"/>
+      <ClassDef glyph="uni0329" class="3"/>
+      <ClassDef glyph="uni032A" class="3"/>
+      <ClassDef glyph="uni032C" class="3"/>
+      <ClassDef glyph="uni032F" class="3"/>
+      <ClassDef glyph="uni0330" class="3"/>
+      <ClassDef glyph="uni0334" class="3"/>
+      <ClassDef glyph="uni0339" class="3"/>
+      <ClassDef glyph="uni033A" class="3"/>
+      <ClassDef glyph="uni033B" class="3"/>
+      <ClassDef glyph="uni033C" class="3"/>
+      <ClassDef glyph="uni033D" class="3"/>
+      <ClassDef glyph="uni1DC4" class="3"/>
+      <ClassDef glyph="uni1DC5" class="3"/>
+      <ClassDef glyph="uni1DC8" class="3"/>
+    </GlyphClassDef>
+    <MarkAttachClassDef>
+      <ClassDef glyph="acutecomb" class="1"/>
+      <ClassDef glyph="glyph08849" class="1"/>
+      <ClassDef glyph="glyph08850" class="1"/>
+      <ClassDef glyph="glyph08851" class="1"/>
+      <ClassDef glyph="glyph08854" class="1"/>
+      <ClassDef glyph="glyph08856" class="1"/>
+      <ClassDef glyph="glyph09573" class="1"/>
+      <ClassDef glyph="glyph09574" class="1"/>
+      <ClassDef glyph="glyph09575" class="1"/>
+      <ClassDef glyph="glyph09578" class="1"/>
+      <ClassDef glyph="glyph09580" class="1"/>
+      <ClassDef glyph="glyph13089" class="1"/>
+      <ClassDef glyph="glyph13090" class="1"/>
+      <ClassDef glyph="glyph13091" class="1"/>
+      <ClassDef glyph="glyph13094" class="1"/>
+      <ClassDef glyph="glyph13096" class="1"/>
+      <ClassDef glyph="glyph16653" class="1"/>
+      <ClassDef glyph="glyph16661" class="2"/>
+      <ClassDef glyph="glyph16662" class="2"/>
+      <ClassDef glyph="glyph16663" class="2"/>
+      <ClassDef glyph="glyph16664" class="2"/>
+      <ClassDef glyph="glyph16665" class="2"/>
+      <ClassDef glyph="glyph16666" class="2"/>
+      <ClassDef glyph="glyph16667" class="1"/>
+      <ClassDef glyph="glyph16668" class="2"/>
+      <ClassDef glyph="glyph16669" class="2"/>
+      <ClassDef glyph="glyph16671" class="2"/>
+      <ClassDef glyph="glyph16672" class="2"/>
+      <ClassDef glyph="glyph16673" class="2"/>
+      <ClassDef glyph="glyph16675" class="2"/>
+      <ClassDef glyph="glyph16676" class="2"/>
+      <ClassDef glyph="glyph16677" class="2"/>
+      <ClassDef glyph="glyph16678" class="2"/>
+      <ClassDef glyph="glyph16679" class="2"/>
+      <ClassDef glyph="glyph16680" class="2"/>
+      <ClassDef glyph="glyph16681" class="2"/>
+      <ClassDef glyph="glyph23154" class="1"/>
+      <ClassDef glyph="glyph23155" class="1"/>
+      <ClassDef glyph="glyph23156" class="1"/>
+      <ClassDef glyph="glyph23164" class="1"/>
+      <ClassDef glyph="glyph23165" class="1"/>
+      <ClassDef glyph="glyph23166" class="1"/>
+      <ClassDef glyph="glyph23167" class="1"/>
+      <ClassDef glyph="glyph23168" class="1"/>
+      <ClassDef glyph="glyph23169" class="1"/>
+      <ClassDef glyph="glyph23224" class="1"/>
+      <ClassDef glyph="glyph23225" class="1"/>
+      <ClassDef glyph="glyph23226" class="1"/>
+      <ClassDef glyph="glyph23227" class="1"/>
+      <ClassDef glyph="glyph23228" class="1"/>
+      <ClassDef glyph="glyph23229" class="1"/>
+      <ClassDef glyph="glyph23261" class="1"/>
+      <ClassDef glyph="glyph23262" class="1"/>
+      <ClassDef glyph="glyph23263" class="1"/>
+      <ClassDef glyph="glyph23264" class="1"/>
+      <ClassDef glyph="glyph23265" class="1"/>
+      <ClassDef glyph="glyph23266" class="1"/>
+      <ClassDef glyph="gravecomb" class="1"/>
+      <ClassDef glyph="tildecomb" class="1"/>
+      <ClassDef glyph="uni0302" class="1"/>
+      <ClassDef glyph="uni0304" class="1"/>
+      <ClassDef glyph="uni0306" class="1"/>
+      <ClassDef glyph="uni0307" class="1"/>
+      <ClassDef glyph="uni0308" class="1"/>
+      <ClassDef glyph="uni030A" class="1"/>
+      <ClassDef glyph="uni030B" class="1"/>
+      <ClassDef glyph="uni030C" class="1"/>
+      <ClassDef glyph="uni030F" class="1"/>
+      <ClassDef glyph="uni0318" class="2"/>
+      <ClassDef glyph="uni0319" class="2"/>
+      <ClassDef glyph="uni031C" class="2"/>
+      <ClassDef glyph="uni031D" class="2"/>
+      <ClassDef glyph="uni031E" class="2"/>
+      <ClassDef glyph="uni031F" class="2"/>
+      <ClassDef glyph="uni0320" class="2"/>
+      <ClassDef glyph="uni0324" class="2"/>
+      <ClassDef glyph="uni0325" class="2"/>
+      <ClassDef glyph="uni0329" class="2"/>
+      <ClassDef glyph="uni032A" class="2"/>
+      <ClassDef glyph="uni032C" class="2"/>
+      <ClassDef glyph="uni032F" class="2"/>
+      <ClassDef glyph="uni0330" class="2"/>
+      <ClassDef glyph="uni0339" class="2"/>
+      <ClassDef glyph="uni033A" class="2"/>
+      <ClassDef glyph="uni033B" class="2"/>
+      <ClassDef glyph="uni033C" class="2"/>
+      <ClassDef glyph="uni033D" class="1"/>
+      <ClassDef glyph="uni1DC4" class="1"/>
+      <ClassDef glyph="uni1DC5" class="1"/>
+      <ClassDef glyph="uni1DC8" class="1"/>
+    </MarkAttachClassDef>
+    <VarStore Format="1">
+      <Format value="1"/>
+      <VarRegionList>
+        <Region>
+          <VarRegionAxis>
+            <StartCoord value="0.0"/>
+            <PeakCoord value="1.0"/>
+            <EndCoord value="1.0"/>
+          </VarRegionAxis>
+        </Region>
+      </VarRegionList>
+      <VarData>
+        <NumShorts value="0"/>
+        <VarRegionIndex value="0"/>
+        <Item value="[-118]"/>
+        <Item value="[-117]"/>
+        <Item value="[-115]"/>
+        <Item value="[-114]"/>
+        <Item value="[-113]"/>
+        <Item value="[-112]"/>
+        <Item value="[-104]"/>
+        <Item value="[-101]"/>
+        <Item value="[-97]"/>
+        <Item value="[-94]"/>
+        <Item value="[-92]"/>
+        <Item value="[-91]"/>
+        <Item value="[-90]"/>
+        <Item value="[-89]"/>
+        <Item value="[-88]"/>
+        <Item value="[-86]"/>
+        <Item value="[-84]"/>
+        <Item value="[-83]"/>
+        <Item value="[-82]"/>
+        <Item value="[-81]"/>
+        <Item value="[-80]"/>
+        <Item value="[-79]"/>
+        <Item value="[-78]"/>
+        <Item value="[-76]"/>
+        <Item value="[-75]"/>
+        <Item value="[-74]"/>
+        <Item value="[-73]"/>
+        <Item value="[-72]"/>
+        <Item value="[-71]"/>
+        <Item value="[-70]"/>
+        <Item value="[-69]"/>
+        <Item value="[-68]"/>
+        <Item value="[-67]"/>
+        <Item value="[-66]"/>
+        <Item value="[-65]"/>
+        <Item value="[-64]"/>
+        <Item value="[-63]"/>
+        <Item value="[-62]"/>
+        <Item value="[-61]"/>
+        <Item value="[-60]"/>
+        <Item value="[-59]"/>
+        <Item value="[-58]"/>
+        <Item value="[-57]"/>
+        <Item value="[-56]"/>
+        <Item value="[-55]"/>
+        <Item value="[-54]"/>
+        <Item value="[-53]"/>
+        <Item value="[-52]"/>
+        <Item value="[-51]"/>
+        <Item value="[-50]"/>
+        <Item value="[-49]"/>
+        <Item value="[-48]"/>
+        <Item value="[-47]"/>
+        <Item value="[-46]"/>
+        <Item value="[-45]"/>
+        <Item value="[-44]"/>
+        <Item value="[-43]"/>
+        <Item value="[-42]"/>
+        <Item value="[-41]"/>
+        <Item value="[-40]"/>
+        <Item value="[-39]"/>
+        <Item value="[-38]"/>
+        <Item value="[-37]"/>
+        <Item value="[-36]"/>
+        <Item value="[-35]"/>
+        <Item value="[-34]"/>
+        <Item value="[-33]"/>
+        <Item value="[-32]"/>
+        <Item value="[-31]"/>
+        <Item value="[-30]"/>
+        <Item value="[-29]"/>
+        <Item value="[-28]"/>
+        <Item value="[-27]"/>
+        <Item value="[-26]"/>
+        <Item value="[-25]"/>
+        <Item value="[-24]"/>
+        <Item value="[-23]"/>
+        <Item value="[-22]"/>
+        <Item value="[-21]"/>
+        <Item value="[-20]"/>
+        <Item value="[-19]"/>
+        <Item value="[-18]"/>
+        <Item value="[-17]"/>
+        <Item value="[-16]"/>
+        <Item value="[-15]"/>
+        <Item value="[-14]"/>
+        <Item value="[-13]"/>
+        <Item value="[-12]"/>
+        <Item value="[-11]"/>
+        <Item value="[-10]"/>
+        <Item value="[-9]"/>
+        <Item value="[-8]"/>
+        <Item value="[-7]"/>
+        <Item value="[-6]"/>
+        <Item value="[-5]"/>
+        <Item value="[-4]"/>
+        <Item value="[-3]"/>
+        <Item value="[-2]"/>
+        <Item value="[-1]"/>
+        <Item value="[1]"/>
+        <Item value="[2]"/>
+        <Item value="[3]"/>
+        <Item value="[4]"/>
+        <Item value="[5]"/>
+        <Item value="[6]"/>
+        <Item value="[7]"/>
+        <Item value="[8]"/>
+        <Item value="[9]"/>
+        <Item value="[10]"/>
+        <Item value="[11]"/>
+        <Item value="[12]"/>
+        <Item value="[13]"/>
+        <Item value="[14]"/>
+        <Item value="[15]"/>
+        <Item value="[16]"/>
+        <Item value="[17]"/>
+        <Item value="[18]"/>
+        <Item value="[19]"/>
+        <Item value="[20]"/>
+        <Item value="[21]"/>
+        <Item value="[22]"/>
+        <Item value="[23]"/>
+        <Item value="[24]"/>
+        <Item value="[25]"/>
+        <Item value="[26]"/>
+        <Item value="[27]"/>
+        <Item value="[28]"/>
+        <Item value="[29]"/>
+        <Item value="[30]"/>
+        <Item value="[31]"/>
+        <Item value="[32]"/>
+        <Item value="[33]"/>
+        <Item value="[34]"/>
+        <Item value="[35]"/>
+        <Item value="[36]"/>
+        <Item value="[37]"/>
+        <Item value="[38]"/>
+        <Item value="[39]"/>
+        <Item value="[40]"/>
+        <Item value="[41]"/>
+        <Item value="[42]"/>
+        <Item value="[43]"/>
+        <Item value="[44]"/>
+        <Item value="[45]"/>
+        <Item value="[46]"/>
+        <Item value="[47]"/>
+        <Item value="[48]"/>
+        <Item value="[49]"/>
+        <Item value="[50]"/>
+        <Item value="[51]"/>
+        <Item value="[52]"/>
+        <Item value="[53]"/>
+        <Item value="[54]"/>
+        <Item value="[55]"/>
+        <Item value="[56]"/>
+        <Item value="[57]"/>
+        <Item value="[58]"/>
+        <Item value="[59]"/>
+        <Item value="[60]"/>
+        <Item value="[61]"/>
+        <Item value="[62]"/>
+        <Item value="[63]"/>
+        <Item value="[64]"/>
+        <Item value="[65]"/>
+        <Item value="[66]"/>
+        <Item value="[67]"/>
+        <Item value="[68]"/>
+        <Item value="[69]"/>
+        <Item value="[70]"/>
+        <Item value="[71]"/>
+        <Item value="[72]"/>
+        <Item value="[73]"/>
+        <Item value="[74]"/>
+        <Item value="[75]"/>
+        <Item value="[76]"/>
+        <Item value="[77]"/>
+        <Item value="[78]"/>
+        <Item value="[79]"/>
+        <Item value="[80]"/>
+        <Item value="[81]"/>
+        <Item value="[82]"/>
+        <Item value="[83]"/>
+        <Item value="[84]"/>
+        <Item value="[85]"/>
+        <Item value="[86]"/>
+        <Item value="[87]"/>
+        <Item value="[88]"/>
+        <Item value="[89]"/>
+        <Item value="[91]"/>
+        <Item value="[92]"/>
+        <Item value="[93]"/>
+        <Item value="[94]"/>
+        <Item value="[96]"/>
+        <Item value="[97]"/>
+        <Item value="[98]"/>
+        <Item value="[99]"/>
+        <Item value="[100]"/>
+        <Item value="[101]"/>
+        <Item value="[102]"/>
+        <Item value="[104]"/>
+        <Item value="[105]"/>
+        <Item value="[106]"/>
+        <Item value="[107]"/>
+        <Item value="[108]"/>
+        <Item value="[110]"/>
+        <Item value="[112]"/>
+        <Item value="[113]"/>
+        <Item value="[115]"/>
+        <Item value="[116]"/>
+        <Item value="[117]"/>
+        <Item value="[118]"/>
+        <Item value="[119]"/>
+        <Item value="[123]"/>
+        <Item value="[125]"/>
+        <Item value="[127]"/>
+      </VarData>
+      <VarData>
+        <NumShorts value="1"/>
+        <VarRegionIndex value="0"/>
+        <Item value="[-142]"/>
+        <Item value="[-135]"/>
+        <Item value="[128]"/>
+        <Item value="[129]"/>
+        <Item value="[130]"/>
+        <Item value="[131]"/>
+        <Item value="[132]"/>
+        <Item value="[133]"/>
+        <Item value="[135]"/>
+        <Item value="[136]"/>
+        <Item value="[137]"/>
+        <Item value="[138]"/>
+        <Item value="[142]"/>
+        <Item value="[143]"/>
+        <Item value="[144]"/>
+        <Item value="[145]"/>
+        <Item value="[146]"/>
+        <Item value="[147]"/>
+        <Item value="[148]"/>
+        <Item value="[150]"/>
+        <Item value="[152]"/>
+        <Item value="[156]"/>
+        <Item value="[161]"/>
+        <Item value="[165]"/>
+        <Item value="[166]"/>
+        <Item value="[168]"/>
+        <Item value="[170]"/>
+        <Item value="[172]"/>
+        <Item value="[182]"/>
+        <Item value="[185]"/>
+        <Item value="[188]"/>
+        <Item value="[196]"/>
+        <Item value="[202]"/>
+        <Item value="[203]"/>
+        <Item value="[214]"/>
+        <Item value="[250]"/>
+      </VarData>
+    </VarStore>
+  </GDEF>
+
+</ttFont>

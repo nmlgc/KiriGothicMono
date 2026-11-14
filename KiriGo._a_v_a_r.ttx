@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ttFont ttLibVersion="4.69">
+
+  <avar>
+    <version major="1" minor="0"/>
+    <segment axis="wght">
+      <mapping from="-1.0" to="-1.0"/>
+      <mapping from="0.0" to="0.0"/>
+      <mapping from="0.0769" to="0.16"/>
+      <mapping from="0.1539" to="0.32"/>
+      <mapping from="0.2308" to="0.39"/>
+      <mapping from="0.38464" to="0.56"/>
+      <mapping from="0.53845" to="0.67"/>
+      <mapping from="0.6923" to="0.78"/>
+      <mapping from="1.0" to="1.0"/>
+    </segment>
+  </avar>
+
+</ttFont>

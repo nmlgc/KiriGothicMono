@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ttFont sfntVersion="OTTO" ttLibVersion="4.69">
+  <GlyphOrder src="KiriGo.GlyphOrder.ttx"/>
+  <head src="KiriGo._h_e_a_d.ttx"/>
+  <hhea src="KiriGo._h_h_e_a.ttx"/>
+  <maxp src="KiriGo._m_a_x_p.ttx"/>
+  <OS_2 src="KiriGo.O_S_2f_2.ttx"/>
+  <hmtx src="KiriGo._h_m_t_x.ttx"/>
+  <cmap src="KiriGo._c_m_a_p.ttx"/>
+  <name src="KiriGo._n_a_m_e.ttx"/>
+  <post src="KiriGo._p_o_s_t.ttx"/>
+  <BASE src="KiriGo.B_A_S_E_.ttx"/>
+  <CFF2 src="KiriGo.C_F_F__2.ttx"/>
+  <GDEF src="KiriGo.G_D_E_F_.ttx"/>
+  <GPOS src="KiriGo.G_P_O_S_.ttx"/>
+  <GSUB src="KiriGo.G_S_U_B_.ttx"/>
+  <HVAR src="KiriGo.H_V_A_R_.ttx"/>
+  <STAT src="KiriGo.S_T_A_T_.ttx"/>
+  <VORG src="KiriGo.V_O_R_G_.ttx"/>
+  <VVAR src="KiriGo.V_V_A_R_.ttx"/>
+  <avar src="KiriGo._a_v_a_r.ttx"/>
+  <fvar src="KiriGo._f_v_a_r.ttx"/>
+  <vhea src="KiriGo._v_h_e_a.ttx"/>
+  <vmtx src="KiriGo._v_m_t_x.ttx"/>
+</ttFont>

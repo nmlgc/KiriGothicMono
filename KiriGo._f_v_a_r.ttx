@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ttFont ttLibVersion="4.69">
+
+  <fvar>
+
+    <!-- Weight -->
+    <Axis>
+      <AxisTag>wght</AxisTag>
+      <Flags>0x0</Flags>
+      <MinValue>250.0</MinValue>
+      <DefaultValue>250.0</DefaultValue>
+      <MaxValue>900.0</MaxValue>
+      <AxisNameID>257</AxisNameID>
+    </Axis>
+
+    <!-- ExtraLight -->
+    <!-- PostScript: KiriGoVF-ExtraLight -->
+    <NamedInstance flags="0x0" postscriptNameID="266" subfamilyNameID="17">
+      <coord axis="wght" value="250.0"/>
+    </NamedInstance>
+
+    <!-- Light -->
+    <!-- PostScript: KiriGoVF-Light -->
+    <NamedInstance flags="0x0" postscriptNameID="267" subfamilyNameID="259">
+      <coord axis="wght" value="300.0"/>
+    </NamedInstance>
+
+    <!-- Normal -->
+    <!-- PostScript: KiriGoVF-Normal -->
+    <NamedInstance flags="0x0" postscriptNameID="268" subfamilyNameID="260">
+      <coord axis="wght" value="350.0"/>
+    </NamedInstance>
+
+    <!-- Regular -->
+    <!-- PostScript: KiriGoVF-Regular -->
+    <NamedInstance flags="0x0" postscriptNameID="269" subfamilyNameID="256">
+      <coord axis="wght" value="400.0"/>
+    </NamedInstance>
+
+    <!-- Medium -->
+    <!-- PostScript: KiriGoVF-Medium -->
+    <NamedInstance flags="0x0" postscriptNameID="270" subfamilyNameID="262">
+      <coord axis="wght" value="500.0"/>
+    </NamedInstance>
+
+    <!-- Bold -->
+    <!-- PostScript: KiriGoVF-Bold -->
+    <NamedInstance flags="0x0" postscriptNameID="271" subfamilyNameID="264">
+      <coord axis="wght" value="700.0"/>
+    </NamedInstance>
+
+    <!-- Heavy -->
+    <!-- PostScript: KiriGoVF-Heavy -->
+    <NamedInstance flags="0x0" postscriptNameID="272" subfamilyNameID="265">
+      <coord axis="wght" value="900.0"/>
+    </NamedInstance>
+  </fvar>
+
+</ttFont>
