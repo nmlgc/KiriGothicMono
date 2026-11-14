@@ -2,121 +2,196 @@
 <ttFont ttLibVersion="4.69">
 
   <name>
+    <!-- Copyright Notice -->
     <namerecord nameID="0" platformID="3" platEncID="1" langID="0x409">
       © 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.&#13;
 Copyright © 2014-2021 akenotsuki.com/eyeben/fonts/.
     </namerecord>
+
+    <!-- Font Family -->
     <namerecord nameID="1" platformID="3" platEncID="1" langID="0x409">
       Kiri Gothic ExtraLight
     </namerecord>
+
+    <!-- Font Subfamily -->
     <namerecord nameID="2" platformID="3" platEncID="1" langID="0x409">
       Regular
     </namerecord>
+
+    <!-- Unique Font Identifier -->
     <namerecord nameID="3" platformID="3" platEncID="1" langID="0x409">
       4.120;    ;KiriGoVF-ExtraLight;ADOBE
     </namerecord>
+
+    <!-- Full Font Name -->
     <namerecord nameID="4" platformID="3" platEncID="1" langID="0x409">
       Kiri Gothic ExtraLight
     </namerecord>
+
+    <!-- Version String -->
     <namerecord nameID="5" platformID="3" platEncID="1" langID="0x409">
       Version 4.120;hotconv 1.1.1;makeotfexe 2.6.0
     </namerecord>
+
+    <!-- PostScript Name -->
     <namerecord nameID="6" platformID="3" platEncID="1" langID="0x409">
       KiriGoVF-ExtraLight
     </namerecord>
+
+    <!-- Trademark -->
     <namerecord nameID="7" platformID="3" platEncID="1" langID="0x409">
       Source is a trademark of Adobe in the United States and/or other countries.
     </namerecord>
+
+    <!-- Manufacturer -->
     <namerecord nameID="8" platformID="3" platEncID="1" langID="0x409">
       Adobe&#13;
 akenotsuki.com/eyeben/fonts/
     </namerecord>
+
+    <!-- Designer -->
     <namerecord nameID="9" platformID="3" platEncID="1" langID="0x409">
       Ryoko NISHIZUKA 西塚涼子 (kana, bopomofo &amp; ideographs); Paul D. Hunt (Latin, Greek &amp; Cyrillic);&#13;
 akenotsuki.com/eyeben/fonts/ (U+1B000, U+1B001 and modifications to hiragana KI and SA)
     </namerecord>
+
+    <!-- Description -->
     <namerecord nameID="10" platformID="3" platEncID="1" langID="0x409">
       Dr. Ken Lunde (project architect, glyph set definition &amp; overall production); Masataka HATTORI 服部正貴 (production &amp; ideograph elements); Zachary Quinn Scheuren (Variable font and overall production)&#13;
 akenotsuki.com/eyeben/fonts/ (addition of kana glyphs and modifications to hiragana KI and SA)
     </namerecord>
+
+    <!-- Vendor URL -->
     <namerecord nameID="11" platformID="3" platEncID="1" langID="0x409">
       http://www.adobe.com/type/
     </namerecord>
+
+    <!-- License Description -->
     <namerecord nameID="13" platformID="3" platEncID="1" langID="0x409">
       This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.
     </namerecord>
+
+    <!-- License Information URL -->
     <namerecord nameID="14" platformID="3" platEncID="1" langID="0x409">
       http://scripts.sil.org/OFL
     </namerecord>
+
+    <!-- Typographic Family -->
     <namerecord nameID="16" platformID="3" platEncID="1" langID="0x409">
       Kiri Gothic
     </namerecord>
+
+    <!-- Typographic Subfamily -->
     <namerecord nameID="17" platformID="3" platEncID="1" langID="0x409">
       ExtraLight
     </namerecord>
+
+    <!-- Elided Fallback Name -->
     <namerecord nameID="256" platformID="3" platEncID="1" langID="0x409">
       Regular
     </namerecord>
+
+    <!-- Weight Axis Name -->
     <namerecord nameID="257" platformID="3" platEncID="1" langID="0x409">
       Weight
     </namerecord>
+
+    <!-- Weight Axis Value: ExtraLight -->
     <namerecord nameID="258" platformID="3" platEncID="1" langID="0x409">
       ExtraLight
     </namerecord>
+
+    <!-- Weight Axis Value: Light -->
     <namerecord nameID="259" platformID="3" platEncID="1" langID="0x409">
       Light
     </namerecord>
+
+    <!-- Weight Axis Value: Normal -->
     <namerecord nameID="260" platformID="3" platEncID="1" langID="0x409">
       Normal
     </namerecord>
+
+    <!-- Weight Axis Value: Regular -->
     <namerecord nameID="261" platformID="3" platEncID="1" langID="0x409">
       Regular
     </namerecord>
+
+    <!-- Weight Axis Value: Medium -->
     <namerecord nameID="262" platformID="3" platEncID="1" langID="0x409">
       Medium
     </namerecord>
+
+    <!-- Weight Axis Value: SemiBold -->
     <namerecord nameID="263" platformID="3" platEncID="1" langID="0x409">
       SemiBold
     </namerecord>
+
+    <!-- Weight Axis Value: Bold -->
     <namerecord nameID="264" platformID="3" platEncID="1" langID="0x409">
       Bold
     </namerecord>
+
+    <!-- Weight Axis Value: Heavy -->
     <namerecord nameID="265" platformID="3" platEncID="1" langID="0x409">
       Heavy
     </namerecord>
+
+    <!-- PostScript Name: ExtraLight -->
     <namerecord nameID="266" platformID="3" platEncID="1" langID="0x409">
       KiriGoVF-ExtraLight
     </namerecord>
+
+    <!-- PostScript Name: Light -->
     <namerecord nameID="267" platformID="3" platEncID="1" langID="0x409">
       KiriGoVF-Light
     </namerecord>
+
+    <!-- PostScript Name: Normal -->
     <namerecord nameID="268" platformID="3" platEncID="1" langID="0x409">
       KiriGoVF-Normal
     </namerecord>
+
+    <!-- PostScript Name: Regular -->
     <namerecord nameID="269" platformID="3" platEncID="1" langID="0x409">
       KiriGoVF-Regular
     </namerecord>
+
+    <!-- PostScript Name: Medium -->
     <namerecord nameID="270" platformID="3" platEncID="1" langID="0x409">
       KiriGoVF-Medium
     </namerecord>
+
+    <!-- PostScript Name: Bold -->
     <namerecord nameID="271" platformID="3" platEncID="1" langID="0x409">
       KiriGoVF-Bold
     </namerecord>
+
+    <!-- PostScript Name: Heavy -->
     <namerecord nameID="272" platformID="3" platEncID="1" langID="0x409">
       KiriGoVF-Heavy
     </namerecord>
+
+    <!-- Font Family (Japanese) -->
     <namerecord nameID="1" platformID="3" platEncID="1" langID="0x411">
       霧ゴシックVF ExtraLight
     </namerecord>
+
+    <!-- Font Subfamily (Japanese) -->
     <namerecord nameID="2" platformID="3" platEncID="1" langID="0x411">
       Regular
     </namerecord>
+
+    <!-- Full Font Name (Japanese) -->
     <namerecord nameID="4" platformID="3" platEncID="1" langID="0x411">
       霧ゴシックVF ExtraLight
     </namerecord>
+
+    <!-- Typographic Family (Japanese) -->
     <namerecord nameID="16" platformID="3" platEncID="1" langID="0x411">
       霧ゴシックVF
     </namerecord>
+
+    <!-- Typographic Subfamily (Japanese) -->
     <namerecord nameID="17" platformID="3" platEncID="1" langID="0x411">
       ExtraLight
     </namerecord>
