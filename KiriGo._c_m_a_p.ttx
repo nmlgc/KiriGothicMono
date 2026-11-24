@@ -668,7 +668,7 @@
       <map code="0x2002" name="uni2002"/><!-- EN SPACE -->
       <map code="0x2003" name="uni2003"/><!-- EM SPACE -->
       <map code="0x2010" name="uni2010"/><!-- HYPHEN -->
-      <map code="0x2011" name="hyphen"/><!-- NON-BREAKING HYPHEN -->
+      <map code="0x2011" name="uni2010"/><!-- NON-BREAKING HYPHEN -->
       <map code="0x2012" name="figuredash"/><!-- FIGURE DASH -->
       <map code="0x2013" name="figuredash"/><!-- EN DASH -->
       <map code="0x2014" name="uni0336"/><!-- EM DASH -->
@@ -16553,7 +16553,7 @@
       <map code="0x2002" name="uni2002"/><!-- EN SPACE -->
       <map code="0x2003" name="uni2003"/><!-- EM SPACE -->
       <map code="0x2010" name="uni2010"/><!-- HYPHEN -->
-      <map code="0x2011" name="hyphen"/><!-- NON-BREAKING HYPHEN -->
+      <map code="0x2011" name="uni2010"/><!-- NON-BREAKING HYPHEN -->
       <map code="0x2012" name="figuredash"/><!-- FIGURE DASH -->
       <map code="0x2013" name="figuredash"/><!-- EN DASH -->
       <map code="0x2014" name="uni0336"/><!-- EM DASH -->
@@ -55897,7 +55897,7 @@
       <map code="0x2002" name="uni2002"/><!-- EN SPACE -->
       <map code="0x2003" name="uni2003"/><!-- EM SPACE -->
       <map code="0x2010" name="uni2010"/><!-- HYPHEN -->
-      <map code="0x2011" name="hyphen"/><!-- NON-BREAKING HYPHEN -->
+      <map code="0x2011" name="uni2010"/><!-- NON-BREAKING HYPHEN -->
       <map code="0x2012" name="figuredash"/><!-- FIGURE DASH -->
       <map code="0x2013" name="figuredash"/><!-- EN DASH -->
       <map code="0x2014" name="uni0336"/><!-- EM DASH -->
@@ -71782,7 +71782,7 @@
       <map code="0x2002" name="uni2002"/><!-- EN SPACE -->
       <map code="0x2003" name="uni2003"/><!-- EM SPACE -->
       <map code="0x2010" name="uni2010"/><!-- HYPHEN -->
-      <map code="0x2011" name="hyphen"/><!-- NON-BREAKING HYPHEN -->
+      <map code="0x2011" name="uni2010"/><!-- NON-BREAKING HYPHEN -->
       <map code="0x2012" name="figuredash"/><!-- FIGURE DASH -->
       <map code="0x2013" name="figuredash"/><!-- EN DASH -->
       <map code="0x2014" name="uni0336"/><!-- EM DASH -->
