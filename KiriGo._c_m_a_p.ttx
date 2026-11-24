@@ -732,7 +732,7 @@
       <map code="0x2116" name="uni2116"/><!-- NUMERO SIGN -->
       <map code="0x2121" name="uni2121"/><!-- TELEPHONE SIGN -->
       <map code="0x2122" name="trademark"/><!-- TRADE MARK SIGN -->
-      <map code="0x2126" name="Omega"/><!-- OHM SIGN -->
+      <map code="0x2126" name="uni03A9"/><!-- OHM SIGN -->
       <map code="0x2127" name="uni2127"/><!-- INVERTED OHM SIGN -->
       <map code="0x212b" name="uni212B"/><!-- ANGSTROM SIGN -->
       <map code="0x212e" name="estimated"/><!-- ESTIMATED SYMBOL -->
@@ -16616,7 +16616,7 @@
       <map code="0x2116" name="uni2116"/><!-- NUMERO SIGN -->
       <map code="0x2121" name="uni2121"/><!-- TELEPHONE SIGN -->
       <map code="0x2122" name="trademark"/><!-- TRADE MARK SIGN -->
-      <map code="0x2126" name="Omega"/><!-- OHM SIGN -->
+      <map code="0x2126" name="uni03A9"/><!-- OHM SIGN -->
       <map code="0x2127" name="uni2127"/><!-- INVERTED OHM SIGN -->
       <map code="0x212b" name="uni212B"/><!-- ANGSTROM SIGN -->
       <map code="0x212e" name="estimated"/><!-- ESTIMATED SYMBOL -->
@@ -55958,7 +55958,7 @@
       <map code="0x2116" name="uni2116"/><!-- NUMERO SIGN -->
       <map code="0x2121" name="uni2121"/><!-- TELEPHONE SIGN -->
       <map code="0x2122" name="trademark"/><!-- TRADE MARK SIGN -->
-      <map code="0x2126" name="Omega"/><!-- OHM SIGN -->
+      <map code="0x2126" name="uni03A9"/><!-- OHM SIGN -->
       <map code="0x2127" name="uni2127"/><!-- INVERTED OHM SIGN -->
       <map code="0x212b" name="uni212B"/><!-- ANGSTROM SIGN -->
       <map code="0x212e" name="estimated"/><!-- ESTIMATED SYMBOL -->
@@ -71842,7 +71842,7 @@
       <map code="0x2116" name="uni2116"/><!-- NUMERO SIGN -->
       <map code="0x2121" name="uni2121"/><!-- TELEPHONE SIGN -->
       <map code="0x2122" name="trademark"/><!-- TRADE MARK SIGN -->
-      <map code="0x2126" name="Omega"/><!-- OHM SIGN -->
+      <map code="0x2126" name="uni03A9"/><!-- OHM SIGN -->
       <map code="0x2127" name="uni2127"/><!-- INVERTED OHM SIGN -->
       <map code="0x212b" name="uni212B"/><!-- ANGSTROM SIGN -->
       <map code="0x212e" name="estimated"/><!-- ESTIMATED SYMBOL -->

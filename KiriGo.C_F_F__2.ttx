@@ -3809,23 +3809,6 @@
           300 36 15.99565 27.99954 33.99957 37.99979 41.9997 46 52.01259 1 blend
           -300 hlineto
         </CharString>
-        <CharString name="Omega" fdSelectIndex="11">
-          51 hmoveto
-          227 28 83 101 2 blend
-          hlineto
-          -90 62 -85 112 181 14 10 51 -32 -70 5 blend
-          vvcurveto
-          182 94 139 162 162 95 -139 -182 -181 -86 -112 -90 -62 -57 -34 -51 -64 -63 -35 51 57 70 51 32 14 -10 13 blend
-          vhcurveto
-          -28 228 33 -162 4 -101 83 110 39 1 5 blend
-          vlineto
-          74 70 75 108 166 -26 -21 -18 -14 -47 5 blend
-          vvcurveto
-          205 -115 154 -181 -180 -115 -154 -205 -166 75 -108 74 -70 1 -22 -12 -23 -24 -22 12 -1 47 -17 14 -27 21 13 blend
-          vhcurveto
-          -4 -162 -1 40 2 blend
-          vlineto
-        </CharString>
         <CharString name="Omegatonos" fdSelectIndex="11">
           199 hmoveto
           227 28 83 101 2 blend

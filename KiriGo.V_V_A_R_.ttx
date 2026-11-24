@@ -159,7 +159,6 @@
       <Map glyph="Ograve" outer="0" inner="7"/>
       <Map glyph="Ohungarumlaut" outer="0" inner="7"/>
       <Map glyph="Omacron" outer="0" inner="7"/>
-      <Map glyph="Omega" outer="0" inner="7"/>
       <Map glyph="Omegatonos" outer="0" inner="7"/>
       <Map glyph="Omicron" outer="0" inner="7"/>
       <Map glyph="Omicrontonos" outer="0" inner="7"/>
@@ -22230,7 +22229,6 @@
       <Map glyph="Ograve" outer="0" inner="7"/>
       <Map glyph="Ohungarumlaut" outer="0" inner="7"/>
       <Map glyph="Omacron" outer="0" inner="7"/>
-      <Map glyph="Omega" outer="0" inner="17"/>
       <Map glyph="Omegatonos" outer="0" inner="7"/>
       <Map glyph="Omicron" outer="0" inner="7"/>
       <Map glyph="Omicrontonos" outer="0" inner="7"/>

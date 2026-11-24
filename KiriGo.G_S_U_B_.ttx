@@ -6593,11 +6593,6 @@
             <AlternateSet glyph="OE">
               <Alternate glyph="uni0276"/>
             </AlternateSet>
-            <AlternateSet glyph="Omega">
-              <Alternate glyph="uni03A9"/>
-              <Alternate glyph="uni330A"/>
-              <Alternate glyph="glyph11966"/>
-            </AlternateSet>
             <AlternateSet glyph="P">
               <Alternate glyph="glyph00279"/>
               <Alternate glyph="uniFF30"/>
@@ -8802,7 +8797,6 @@
             <AlternateSet glyph="glyph11966">
               <Alternate glyph="uni03A9"/>
               <Alternate glyph="omega"/>
-              <Alternate glyph="Omega"/>
               <Alternate glyph="uni330A"/>
             </AlternateSet>
             <AlternateSet glyph="glyph11970">
@@ -13757,7 +13751,6 @@
               <Alternate glyph="uni2296"/>
             </AlternateSet>
             <AlternateSet glyph="uni03A9">
-              <Alternate glyph="Omega"/>
               <Alternate glyph="uni330A"/>
               <Alternate glyph="glyph11966"/>
             </AlternateSet>
@@ -16695,7 +16688,6 @@
             <AlternateSet glyph="uni330A">
               <Alternate glyph="uni03A9"/>
               <Alternate glyph="omega"/>
-              <Alternate glyph="Omega"/>
               <Alternate glyph="glyph11966"/>
             </AlternateSet>
             <AlternateSet glyph="uni330B">
@@ -27915,7 +27907,6 @@
             <Substitution in="M" out="uniFF2D"/>
             <Substitution in="N" out="uniFF2E"/>
             <Substitution in="O" out="uniFF2F"/>
-            <Substitution in="Omega" out="uni03A9"/>
             <Substitution in="P" out="uniFF30"/>
             <Substitution in="Q" out="uniFF31"/>
             <Substitution in="R" out="uniFF32"/>
@@ -31457,7 +31448,6 @@
             <Substitution in="perthousand" out="glyph00125"/>
             <Substitution in="plusminus" out="glyph00156"/>
             <Substitution in="section" out="glyph00106"/>
-            <Substitution in="uni03A9" out="Omega"/>
             <Substitution in="uni03BC" out="mu"/>
             <Substitution in="uni2002" out="space"/>
             <Substitution in="uni2003" out="space"/>

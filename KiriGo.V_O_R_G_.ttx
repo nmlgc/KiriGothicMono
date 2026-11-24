@@ -5,7 +5,7 @@
     <majorVersion value="1"/>
     <minorVersion value="0"/>
     <defaultVertOriginY value="880"/>
-    <numVertOriginYMetrics value="246"/>
+    <numVertOriginYMetrics value="245"/>
     <VOriginRecord>
       <glyphName value="uni2035"/>
       <vOrigin value="980"/>
@@ -565,10 +565,6 @@
     <VOriginRecord>
       <glyphName value="uni213B"/>
       <vOrigin value="863"/>
-    </VOriginRecord>
-    <VOriginRecord>
-      <glyphName value="Omega"/>
-      <vOrigin value="869"/>
     </VOriginRecord>
     <VOriginRecord>
       <glyphName value="uni33DA"/>
