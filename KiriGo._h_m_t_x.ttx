@@ -7555,7 +7555,7 @@
     <mtx name="uni210A" width="1000" lsb="235"/>
     <mtx name="uni210F" width="1000" lsb="273"/>
     <mtx name="uni2113" width="399" lsb="33"/>
-    <mtx name="uni2116" width="919" lsb="77"/>
+    <mtx name="uni2116" width="1000" lsb="0"/>
     <mtx name="uni2121" width="1000" lsb="27"/>
     <mtx name="uni2127" width="1000" lsb="192"/>
     <mtx name="uni212B" width="1000" lsb="224"/>
