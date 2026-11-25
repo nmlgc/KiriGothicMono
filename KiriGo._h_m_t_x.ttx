@@ -270,7 +270,7 @@
     <mtx name="degree" width="1000" lsb="46"/>
     <mtx name="delta" width="1000" lsb="282"/>
     <mtx name="diamond" width="1000" lsb="139"/>
-    <mtx name="dieresis" width="586" lsb="162"/>
+    <mtx name="dieresis" width="1000" lsb="280"/>
     <mtx name="dieresistonos" width="586" lsb="162"/>
     <mtx name="divide" width="1000" lsb="128"/>
     <mtx name="dkshade" width="1000" lsb="0"/>
