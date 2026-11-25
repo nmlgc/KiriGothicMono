@@ -1223620,20 +1223620,6 @@
           21 -12 110 -70 30 -18 2 blend
           19 -15 rlinecurve
         </CharString>
-        <CharString name="uniE002" fdSelectIndex="11">
-          276 -13 40 -1 2 blend
-          rmoveto
-          128 73 121 292 258 -73 150 -128 -128 -73 -150 -258 -292 73 -121 128 29 33 17 -14 21 -33 -18 -29 -29 -32 19 -22 14 32 -17 29 16 blend
-          hvcurveto
-          33 111 1 blend
-          vmoveto
-          -97 -68 107 273 244 68 131 97 96 68 -131 -244 -273 -68 -107 -96 47 28 -56 -52 -18 -28 -89 -47 -46 -27 89 18 52 27 56 46 16 blend
-          hvcurveto
-          -181 366 14 -152 2 blend
-          rmoveto
-          361 33 -361 -26 84 26 3 blend
-          hlineto
-        </CharString>
         <CharString name="uniF907" fdSelectIndex="8">
           375 828 39 5 2 blend
           rmoveto

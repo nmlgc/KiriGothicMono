@@ -21732,7 +21732,6 @@
     <mtx name="uniAB53" width="500" lsb="49"/>
     <mtx name="uniE000" width="1000" lsb="160"/>
     <mtx name="uniE001" width="1000" lsb="120"/>
-    <mtx name="uniE002" width="551" lsb="75"/>
     <mtx name="uniF907" width="1000" lsb="67"/>
     <mtx name="uniF909" width="1000" lsb="47"/>
     <mtx name="uniF91D" width="1000" lsb="40"/>

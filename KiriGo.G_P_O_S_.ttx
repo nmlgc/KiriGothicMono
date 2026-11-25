@@ -250,7 +250,6 @@
             <Glyph value="glyph09431"/>
             <Glyph value="glyph09439"/>
             <Glyph value="glyph09440"/>
-            <Glyph value="uniE002"/>
             <Glyph value="glyph23067"/>
             <Glyph value="glyph23071"/>
             <Glyph value="glyph23073"/>
@@ -651,22 +650,6 @@
             </BaseRecord>
             <BaseRecord>
               <BaseAnchor Format="3">
-                <XCoordinate value="276"/>
-                <YCoordinate value="804"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="93"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="74"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
                 <XCoordinate value="247"/>
                 <YCoordinate value="793"/>
                 <XDeviceTable>
@@ -941,7 +924,6 @@
             <Glyph value="glyph09431"/>
             <Glyph value="glyph09439"/>
             <Glyph value="glyph09440"/>
-            <Glyph value="uniE002"/>
             <Glyph value="glyph23067"/>
             <Glyph value="glyph23071"/>
             <Glyph value="glyph23073"/>
@@ -1354,22 +1336,6 @@
                 <XDeviceTable>
                   <StartSize value="0"/>
                   <EndSize value="124"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="53"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="276"/>
-                <YCoordinate value="-24"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="93"/>
                   <DeltaFormat value="32768"/>
                 </XDeviceTable>
                 <YDeviceTable>

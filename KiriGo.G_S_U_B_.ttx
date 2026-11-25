@@ -12291,9 +12291,6 @@
               <Alternate glyph="uni24AF"/>
               <Alternate glyph="uni24E3"/>
             </AlternateSet>
-            <AlternateSet glyph="theta">
-              <Alternate glyph="uniE002"/>
-            </AlternateSet>
             <AlternateSet glyph="three">
               <Alternate glyph="uni00B3"/>
               <Alternate glyph="glyph00250"/>
@@ -24677,9 +24674,6 @@
             </AlternateSet>
             <AlternateSet glyph="uniAB53">
               <Alternate glyph="chi"/>
-            </AlternateSet>
-            <AlternateSet glyph="uniE002">
-              <Alternate glyph="theta"/>
             </AlternateSet>
             <AlternateSet glyph="uniF907">
               <Alternate glyph="uni2EF2"/>
