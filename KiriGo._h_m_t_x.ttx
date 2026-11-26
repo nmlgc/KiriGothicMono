@@ -3,119 +3,119 @@
 
   <hmtx>
     <mtx name=".notdef" width="1000" lsb="107"/>
-    <mtx name="A" width="573" lsb="11"/>
-    <mtx name="AE" width="886" lsb="28"/>
-    <mtx name="AEacute" width="886" lsb="28"/>
-    <mtx name="Aacute" width="573" lsb="11"/>
-    <mtx name="Abreve" width="573" lsb="11"/>
-    <mtx name="Acircumflex" width="573" lsb="11"/>
-    <mtx name="Adieresis" width="573" lsb="11"/>
-    <mtx name="Agrave" width="573" lsb="11"/>
+    <mtx name="A" width="500" lsb="44"/>
+    <mtx name="AE" width="500" lsb="35"/>
+    <mtx name="AEacute" width="500" lsb="35"/>
+    <mtx name="Aacute" width="500" lsb="44"/>
+    <mtx name="Abreve" width="500" lsb="44"/>
+    <mtx name="Acircumflex" width="500" lsb="44"/>
+    <mtx name="Adieresis" width="500" lsb="44"/>
+    <mtx name="Agrave" width="500" lsb="44"/>
     <mtx name="Alpha" width="1000" lsb="224"/>
     <mtx name="Alphatonos" width="1000" lsb="225"/>
-    <mtx name="Amacron" width="573" lsb="11"/>
-    <mtx name="Aogonek" width="573" lsb="11"/>
-    <mtx name="Aring" width="573" lsb="11"/>
-    <mtx name="Atilde" width="573" lsb="11"/>
-    <mtx name="B" width="632" lsb="110"/>
+    <mtx name="Amacron" width="500" lsb="44"/>
+    <mtx name="Aogonek" width="500" lsb="46"/>
+    <mtx name="Aring" width="500" lsb="44"/>
+    <mtx name="Atilde" width="500" lsb="47"/>
+    <mtx name="B" width="500" lsb="64"/>
     <mtx name="Beta" width="1000" lsb="294"/>
-    <mtx name="C" width="619" lsb="62"/>
-    <mtx name="Cacute" width="619" lsb="62"/>
-    <mtx name="Ccaron" width="619" lsb="62"/>
-    <mtx name="Ccedilla" width="619" lsb="62"/>
-    <mtx name="Ccircumflex" width="619" lsb="62"/>
-    <mtx name="Cdotaccent" width="619" lsb="62"/>
+    <mtx name="C" width="500" lsb="55"/>
+    <mtx name="Cacute" width="500" lsb="55"/>
+    <mtx name="Ccaron" width="500" lsb="55"/>
+    <mtx name="Ccedilla" width="500" lsb="56"/>
+    <mtx name="Ccircumflex" width="500" lsb="55"/>
+    <mtx name="Cdotaccent" width="500" lsb="55"/>
     <mtx name="Chi" width="1000" lsb="260"/>
-    <mtx name="D" width="661" lsb="110"/>
-    <mtx name="Dcaron" width="661" lsb="110"/>
-    <mtx name="Dcroat" width="683" lsb="42"/>
-    <mtx name="Delta" width="603" lsb="29"/>
-    <mtx name="E" width="562" lsb="110"/>
-    <mtx name="Eacute" width="562" lsb="110"/>
-    <mtx name="Ebreve" width="562" lsb="110"/>
-    <mtx name="Ecaron" width="562" lsb="110"/>
-    <mtx name="Ecircumflex" width="562" lsb="110"/>
-    <mtx name="Edieresis" width="562" lsb="110"/>
-    <mtx name="Edotaccent" width="562" lsb="110"/>
-    <mtx name="Egrave" width="562" lsb="110"/>
-    <mtx name="Emacron" width="562" lsb="110"/>
-    <mtx name="Eng" width="672" lsb="110"/>
-    <mtx name="Eogonek" width="562" lsb="110"/>
+    <mtx name="D" width="500" lsb="64"/>
+    <mtx name="Dcaron" width="500" lsb="64"/>
+    <mtx name="Dcroat" width="500" lsb="18"/>
+    <mtx name="Delta" width="500" lsb="44"/>
+    <mtx name="E" width="500" lsb="72"/>
+    <mtx name="Eacute" width="500" lsb="72"/>
+    <mtx name="Ebreve" width="500" lsb="72"/>
+    <mtx name="Ecaron" width="500" lsb="72"/>
+    <mtx name="Ecircumflex" width="500" lsb="72"/>
+    <mtx name="Edieresis" width="500" lsb="72"/>
+    <mtx name="Edotaccent" width="500" lsb="72"/>
+    <mtx name="Egrave" width="500" lsb="72"/>
+    <mtx name="Emacron" width="500" lsb="72"/>
+    <mtx name="Eng" width="500" lsb="64"/>
+    <mtx name="Eogonek" width="500" lsb="72"/>
     <mtx name="Epsilon" width="1000" lsb="329"/>
     <mtx name="Epsilontonos" width="1000" lsb="181"/>
     <mtx name="Eta" width="1000" lsb="260"/>
     <mtx name="Etatonos" width="1000" lsb="113"/>
-    <mtx name="Eth" width="683" lsb="42"/>
-    <mtx name="Euro" width="520" lsb="26"/>
-    <mtx name="F" width="518" lsb="110"/>
-    <mtx name="G" width="661" lsb="62"/>
+    <mtx name="Eth" width="500" lsb="18"/>
+    <mtx name="Euro" width="500" lsb="18"/>
+    <mtx name="F" width="500" lsb="96"/>
+    <mtx name="G" width="500" lsb="56"/>
     <mtx name="Gamma" width="1000" lsb="345"/>
-    <mtx name="Gbreve" width="661" lsb="62"/>
-    <mtx name="Gcircumflex" width="661" lsb="62"/>
-    <mtx name="Gdotaccent" width="661" lsb="62"/>
-    <mtx name="H" width="699" lsb="110"/>
+    <mtx name="Gbreve" width="500" lsb="56"/>
+    <mtx name="Gcircumflex" width="500" lsb="56"/>
+    <mtx name="Gdotaccent" width="500" lsb="56"/>
+    <mtx name="H" width="500" lsb="64"/>
     <mtx name="H18533" width="1000" lsb="50"/>
     <mtx name="H18543" width="1000" lsb="364"/>
     <mtx name="H18551" width="1000" lsb="364"/>
     <mtx name="H22073" width="1000" lsb="100"/>
-    <mtx name="Hbar" width="734" lsb="42"/>
-    <mtx name="Hcircumflex" width="699" lsb="110"/>
-    <mtx name="I" width="256" lsb="110"/>
-    <mtx name="IJ" width="513" lsb="110"/>
-    <mtx name="Iacute" width="256" lsb="88"/>
-    <mtx name="Ibreve" width="256" lsb="-18"/>
-    <mtx name="Icircumflex" width="256" lsb="-16"/>
-    <mtx name="Idieresis" width="256" lsb="-14"/>
-    <mtx name="Idotaccent" width="256" lsb="90"/>
-    <mtx name="Igrave" width="256" lsb="12"/>
-    <mtx name="Imacron" width="256" lsb="-5"/>
-    <mtx name="Iogonek" width="256" lsb="48"/>
+    <mtx name="Hbar" width="500" lsb="19"/>
+    <mtx name="Hcircumflex" width="500" lsb="64"/>
+    <mtx name="I" width="500" lsb="75"/>
+    <mtx name="IJ" width="500" lsb="18"/>
+    <mtx name="Iacute" width="500" lsb="75"/>
+    <mtx name="Ibreve" width="500" lsb="75"/>
+    <mtx name="Icircumflex" width="500" lsb="75"/>
+    <mtx name="Idieresis" width="500" lsb="75"/>
+    <mtx name="Idotaccent" width="500" lsb="75"/>
+    <mtx name="Igrave" width="500" lsb="75"/>
+    <mtx name="Imacron" width="500" lsb="75"/>
+    <mtx name="Iogonek" width="500" lsb="75"/>
     <mtx name="Iota" width="1000" lsb="482"/>
     <mtx name="Iotadieresis" width="1000" lsb="358"/>
     <mtx name="Iotatonos" width="1000" lsb="334"/>
-    <mtx name="Itilde" width="256" lsb="-49"/>
-    <mtx name="J" width="503" lsb="48"/>
-    <mtx name="Jcircumflex" width="503" lsb="48"/>
-    <mtx name="K" width="606" lsb="110"/>
+    <mtx name="Itilde" width="500" lsb="71"/>
+    <mtx name="J" width="500" lsb="46"/>
+    <mtx name="Jcircumflex" width="500" lsb="46"/>
+    <mtx name="K" width="500" lsb="80"/>
     <mtx name="Kappa" width="1000" lsb="307"/>
-    <mtx name="L" width="507" lsb="110"/>
-    <mtx name="Lacute" width="507" lsb="88"/>
+    <mtx name="L" width="500" lsb="96"/>
+    <mtx name="Lacute" width="500" lsb="77"/>
     <mtx name="Lambda" width="1000" lsb="240"/>
-    <mtx name="Lcaron" width="507" lsb="110"/>
-    <mtx name="Ldot" width="507" lsb="110"/>
-    <mtx name="Lslash" width="507" lsb="8"/>
-    <mtx name="M" width="769" lsb="110"/>
+    <mtx name="Lcaron" width="500" lsb="96"/>
+    <mtx name="Ldot" width="500" lsb="96"/>
+    <mtx name="Lslash" width="500" lsb="17"/>
+    <mtx name="M" width="500" lsb="51"/>
     <mtx name="Mu" width="1000" lsb="225"/>
-    <mtx name="N" width="696" lsb="110"/>
-    <mtx name="Nacute" width="696" lsb="110"/>
-    <mtx name="Ncaron" width="696" lsb="110"/>
-    <mtx name="Ntilde" width="696" lsb="110"/>
+    <mtx name="N" width="500" lsb="64"/>
+    <mtx name="Nacute" width="500" lsb="64"/>
+    <mtx name="Ncaron" width="500" lsb="64"/>
+    <mtx name="Ntilde" width="500" lsb="64"/>
     <mtx name="Nu" width="1000" lsb="262"/>
-    <mtx name="O" width="714" lsb="62"/>
-    <mtx name="OE" width="912" lsb="62"/>
-    <mtx name="Oacute" width="714" lsb="62"/>
-    <mtx name="Obreve" width="714" lsb="62"/>
-    <mtx name="Ocircumflex" width="714" lsb="62"/>
-    <mtx name="Odieresis" width="714" lsb="62"/>
-    <mtx name="Ograve" width="714" lsb="62"/>
-    <mtx name="Ohungarumlaut" width="714" lsb="62"/>
-    <mtx name="Omacron" width="714" lsb="62"/>
+    <mtx name="O" width="500" lsb="56"/>
+    <mtx name="OE" width="500" lsb="42"/>
+    <mtx name="Oacute" width="500" lsb="56"/>
+    <mtx name="Obreve" width="500" lsb="56"/>
+    <mtx name="Ocircumflex" width="500" lsb="56"/>
+    <mtx name="Odieresis" width="500" lsb="56"/>
+    <mtx name="Ograve" width="500" lsb="56"/>
+    <mtx name="Ohungarumlaut" width="500" lsb="56"/>
+    <mtx name="Omacron" width="500" lsb="56"/>
     <mtx name="Omega" width="719" lsb="51"/>
     <mtx name="Omegatonos" width="1000" lsb="110"/>
     <mtx name="Omicron" width="1000" lsb="205"/>
     <mtx name="Omicrontonos" width="1000" lsb="111"/>
-    <mtx name="Oslash" width="714" lsb="64"/>
-    <mtx name="Otilde" width="714" lsb="62"/>
-    <mtx name="P" width="598" lsb="110"/>
+    <mtx name="Oslash" width="500" lsb="55"/>
+    <mtx name="Otilde" width="500" lsb="56"/>
+    <mtx name="P" width="500" lsb="80"/>
     <mtx name="Phi" width="1000" lsb="175"/>
     <mtx name="Pi" width="1000" lsb="263"/>
     <mtx name="Psi" width="1000" lsb="217"/>
-    <mtx name="Q" width="714" lsb="62"/>
-    <mtx name="R" width="589" lsb="110"/>
-    <mtx name="Racute" width="589" lsb="110"/>
-    <mtx name="Rcaron" width="589" lsb="110"/>
+    <mtx name="Q" width="500" lsb="56"/>
+    <mtx name="R" width="500" lsb="64"/>
+    <mtx name="Racute" width="500" lsb="64"/>
+    <mtx name="Rcaron" width="500" lsb="64"/>
     <mtx name="Rho" width="1000" lsb="311"/>
-    <mtx name="S" width="569" lsb="53"/>
+    <mtx name="S" width="500" lsb="54"/>
     <mtx name="SF010000" width="1000" lsb="480"/>
     <mtx name="SF020000" width="1000" lsb="480"/>
     <mtx name="SF030000" width="1000" lsb="0"/>
@@ -156,66 +156,66 @@
     <mtx name="SF520000" width="1000" lsb="440"/>
     <mtx name="SF530000" width="1000" lsb="0"/>
     <mtx name="SF540000" width="1000" lsb="0"/>
-    <mtx name="Sacute" width="569" lsb="53"/>
-    <mtx name="Scaron" width="569" lsb="53"/>
-    <mtx name="Scedilla" width="569" lsb="53"/>
-    <mtx name="Scircumflex" width="569" lsb="53"/>
+    <mtx name="Sacute" width="500" lsb="54"/>
+    <mtx name="Scaron" width="500" lsb="54"/>
+    <mtx name="Scedilla" width="500" lsb="55"/>
+    <mtx name="Scircumflex" width="500" lsb="54"/>
     <mtx name="Sigma" width="1000" lsb="262"/>
-    <mtx name="T" width="573" lsb="33"/>
+    <mtx name="T" width="500" lsb="58"/>
     <mtx name="Tau" width="1000" lsb="246"/>
-    <mtx name="Tbar" width="573" lsb="33"/>
-    <mtx name="Tcaron" width="573" lsb="33"/>
+    <mtx name="Tbar" width="500" lsb="58"/>
+    <mtx name="Tcaron" width="500" lsb="58"/>
     <mtx name="Theta" width="1000" lsb="205"/>
-    <mtx name="Thorn" width="613" lsb="110"/>
-    <mtx name="U" width="694" lsb="108"/>
-    <mtx name="Uacute" width="694" lsb="108"/>
-    <mtx name="Ubreve" width="694" lsb="108"/>
-    <mtx name="Ucircumflex" width="694" lsb="108"/>
-    <mtx name="Udieresis" width="694" lsb="108"/>
-    <mtx name="Ugrave" width="694" lsb="108"/>
-    <mtx name="Uhungarumlaut" width="694" lsb="108"/>
-    <mtx name="Umacron" width="694" lsb="108"/>
-    <mtx name="Uogonek" width="694" lsb="108"/>
+    <mtx name="Thorn" width="500" lsb="80"/>
+    <mtx name="U" width="500" lsb="64"/>
+    <mtx name="Uacute" width="500" lsb="64"/>
+    <mtx name="Ubreve" width="500" lsb="64"/>
+    <mtx name="Ucircumflex" width="500" lsb="64"/>
+    <mtx name="Udieresis" width="500" lsb="64"/>
+    <mtx name="Ugrave" width="500" lsb="64"/>
+    <mtx name="Uhungarumlaut" width="500" lsb="64"/>
+    <mtx name="Umacron" width="500" lsb="64"/>
+    <mtx name="Uogonek" width="500" lsb="64"/>
     <mtx name="Upsilon" width="1000" lsb="263"/>
     <mtx name="Upsilondieresis" width="1000" lsb="263"/>
     <mtx name="Upsilontonos" width="1000" lsb="188"/>
-    <mtx name="Uring" width="694" lsb="108"/>
-    <mtx name="Utilde" width="694" lsb="108"/>
-    <mtx name="V" width="532" lsb="6"/>
-    <mtx name="W" width="842" lsb="33"/>
-    <mtx name="Wcircumflex" width="842" lsb="33"/>
-    <mtx name="X" width="519" lsb="20"/>
+    <mtx name="Uring" width="500" lsb="64"/>
+    <mtx name="Utilde" width="500" lsb="64"/>
+    <mtx name="V" width="500" lsb="44"/>
+    <mtx name="W" width="500" lsb="35"/>
+    <mtx name="Wcircumflex" width="500" lsb="35"/>
+    <mtx name="X" width="500" lsb="49"/>
     <mtx name="Xi" width="1000" lsb="274"/>
-    <mtx name="Y" width="481" lsb="4"/>
-    <mtx name="Yacute" width="481" lsb="4"/>
-    <mtx name="Ycircumflex" width="481" lsb="4"/>
-    <mtx name="Ydieresis" width="481" lsb="4"/>
-    <mtx name="Z" width="592" lsb="57"/>
-    <mtx name="Zacute" width="592" lsb="57"/>
-    <mtx name="Zcaron" width="592" lsb="57"/>
-    <mtx name="Zdotaccent" width="592" lsb="57"/>
+    <mtx name="Y" width="500" lsb="46"/>
+    <mtx name="Yacute" width="500" lsb="46"/>
+    <mtx name="Ycircumflex" width="500" lsb="46"/>
+    <mtx name="Ydieresis" width="500" lsb="46"/>
+    <mtx name="Z" width="500" lsb="64"/>
+    <mtx name="Zacute" width="500" lsb="64"/>
+    <mtx name="Zcaron" width="500" lsb="64"/>
+    <mtx name="Zdotaccent" width="500" lsb="64"/>
     <mtx name="Zeta" width="1000" lsb="261"/>
-    <mtx name="a" width="536" lsb="66"/>
-    <mtx name="aacute" width="536" lsb="66"/>
-    <mtx name="abreve" width="536" lsb="66"/>
-    <mtx name="acircumflex" width="536" lsb="66"/>
+    <mtx name="a" width="500" lsb="57"/>
+    <mtx name="aacute" width="500" lsb="57"/>
+    <mtx name="abreve" width="500" lsb="57"/>
+    <mtx name="acircumflex" width="500" lsb="57"/>
     <mtx name="acute" width="1000" lsb="443"/>
-    <mtx name="acutecomb" width="0" lsb="-57"/>
-    <mtx name="adieresis" width="536" lsb="66"/>
-    <mtx name="ae" width="863" lsb="75"/>
-    <mtx name="aeacute" width="863" lsb="75"/>
-    <mtx name="agrave" width="536" lsb="66"/>
-    <mtx name="aleph" width="1000" lsb="185"/>
+    <mtx name="acutecomb" width="0" lsb="-308"/>
+    <mtx name="adieresis" width="500" lsb="57"/>
+    <mtx name="ae" width="500" lsb="43"/>
+    <mtx name="aeacute" width="500" lsb="43"/>
+    <mtx name="agrave" width="500" lsb="57"/>
+    <mtx name="aleph" width="500" lsb="49"/>
     <mtx name="alpha" width="1000" lsb="265"/>
     <mtx name="alphatonos" width="1000" lsb="265"/>
-    <mtx name="amacron" width="536" lsb="66"/>
-    <mtx name="ampersand" width="620" lsb="42"/>
+    <mtx name="amacron" width="500" lsb="57"/>
+    <mtx name="ampersand" width="500" lsb="56"/>
     <mtx name="angle" width="1000" lsb="107"/>
     <mtx name="angleleft" width="1000" lsb="615"/>
     <mtx name="angleright" width="1000" lsb="50"/>
-    <mtx name="aogonek" width="536" lsb="66"/>
+    <mtx name="aogonek" width="500" lsb="57"/>
     <mtx name="approxequal" width="1000" lsb="121"/>
-    <mtx name="aring" width="536" lsb="66"/>
+    <mtx name="aring" width="500" lsb="57"/>
     <mtx name="arrowboth" width="1000" lsb="35"/>
     <mtx name="arrowdblboth" width="1000" lsb="27"/>
     <mtx name="arrowdblleft" width="1000" lsb="27"/>
@@ -225,101 +225,101 @@
     <mtx name="arrowright" width="1000" lsb="40"/>
     <mtx name="arrowup" width="1000" lsb="272"/>
     <mtx name="arrowupdn" width="1000" lsb="272"/>
-    <mtx name="asciicircum" width="520" lsb="75"/>
-    <mtx name="asciitilde" width="520" lsb="46"/>
-    <mtx name="asterisk" width="426" lsb="81"/>
-    <mtx name="at" width="884" lsb="57"/>
-    <mtx name="atilde" width="536" lsb="66"/>
-    <mtx name="b" width="593" lsb="105"/>
-    <mtx name="backslash" width="396" lsb="3"/>
-    <mtx name="bar" width="243" lsb="106"/>
+    <mtx name="asciicircum" width="500" lsb="39"/>
+    <mtx name="asciitilde" width="500" lsb="34"/>
+    <mtx name="asterisk" width="500" lsb="38"/>
+    <mtx name="at" width="500" lsb="64"/>
+    <mtx name="atilde" width="500" lsb="56"/>
+    <mtx name="b" width="500" lsb="64"/>
+    <mtx name="backslash" width="500" lsb="59"/>
+    <mtx name="bar" width="500" lsb="211"/>
     <mtx name="beta" width="1000" lsb="305"/>
     <mtx name="block" width="1000" lsb="0"/>
-    <mtx name="braceleft" width="298" lsb="40"/>
-    <mtx name="braceright" width="298" lsb="20"/>
-    <mtx name="bracketleft" width="298" lsb="110"/>
-    <mtx name="bracketright" width="298" lsb="20"/>
-    <mtx name="breve" width="586" lsb="132"/>
-    <mtx name="brokenbar" width="243" lsb="106"/>
-    <mtx name="bullet" width="301" lsb="44"/>
-    <mtx name="c" width="491" lsb="59"/>
-    <mtx name="cacute" width="491" lsb="59"/>
-    <mtx name="caron" width="586" lsb="147"/>
-    <mtx name="ccaron" width="491" lsb="59"/>
-    <mtx name="ccedilla" width="491" lsb="59"/>
-    <mtx name="ccircumflex" width="491" lsb="59"/>
-    <mtx name="cdotaccent" width="491" lsb="59"/>
-    <mtx name="cedilla" width="586" lsb="215"/>
-    <mtx name="cent" width="520" lsb="68"/>
+    <mtx name="braceleft" width="500" lsb="83"/>
+    <mtx name="braceright" width="500" lsb="101"/>
+    <mtx name="bracketleft" width="500" lsb="123"/>
+    <mtx name="bracketright" width="500" lsb="101"/>
+    <mtx name="breve" width="500" lsb="118"/>
+    <mtx name="brokenbar" width="500" lsb="211"/>
+    <mtx name="bullet" width="500" lsb="99"/>
+    <mtx name="c" width="500" lsb="55"/>
+    <mtx name="cacute" width="500" lsb="55"/>
+    <mtx name="caron" width="500" lsb="109"/>
+    <mtx name="ccaron" width="500" lsb="55"/>
+    <mtx name="ccedilla" width="500" lsb="56"/>
+    <mtx name="ccircumflex" width="500" lsb="55"/>
+    <mtx name="cdotaccent" width="500" lsb="55"/>
+    <mtx name="cedilla" width="500" lsb="150"/>
+    <mtx name="cent" width="500" lsb="56"/>
     <mtx name="chi" width="1000" lsb="266"/>
     <mtx name="circle" width="1000" lsb="50"/>
     <mtx name="circlemultiply" width="1000" lsb="130"/>
     <mtx name="circleplus" width="1000" lsb="130"/>
-    <mtx name="circumflex" width="586" lsb="147"/>
+    <mtx name="circumflex" width="500" lsb="109"/>
     <mtx name="club" width="1000" lsb="64"/>
-    <mtx name="colon" width="230" lsb="75"/>
-    <mtx name="comma" width="230" lsb="53"/>
+    <mtx name="colon" width="500" lsb="172"/>
+    <mtx name="comma" width="500" lsb="156"/>
     <mtx name="congruent" width="1000" lsb="121"/>
-    <mtx name="copyright" width="815" lsb="57"/>
-    <mtx name="currency" width="520" lsb="35"/>
-    <mtx name="d" width="595" lsb="59"/>
+    <mtx name="copyright" width="500" lsb="32"/>
+    <mtx name="currency" width="500" lsb="40"/>
+    <mtx name="d" width="500" lsb="56"/>
     <mtx name="dagger" width="1000" lsb="270"/>
     <mtx name="daggerdbl" width="1000" lsb="270"/>
-    <mtx name="dcaron" width="596" lsb="59"/>
-    <mtx name="dcroat" width="595" lsb="59"/>
+    <mtx name="dcaron" width="500" lsb="56"/>
+    <mtx name="dcroat" width="500" lsb="56"/>
     <mtx name="degree" width="1000" lsb="46"/>
     <mtx name="delta" width="1000" lsb="282"/>
     <mtx name="diamond" width="1000" lsb="139"/>
     <mtx name="dieresis" width="1000" lsb="280"/>
-    <mtx name="dieresistonos" width="586" lsb="162"/>
+    <mtx name="dieresistonos" width="500" lsb="77"/>
     <mtx name="divide" width="1000" lsb="128"/>
     <mtx name="dkshade" width="1000" lsb="0"/>
     <mtx name="dnblock" width="1000" lsb="0"/>
-    <mtx name="dollar" width="520" lsb="68"/>
-    <mtx name="dotaccent" width="586" lsb="257"/>
-    <mtx name="dotlessi" width="245" lsb="105"/>
-    <mtx name="e" width="527" lsb="59"/>
-    <mtx name="eacute" width="527" lsb="59"/>
-    <mtx name="ebreve" width="527" lsb="59"/>
-    <mtx name="ecaron" width="527" lsb="59"/>
-    <mtx name="ecircumflex" width="527" lsb="59"/>
-    <mtx name="edieresis" width="527" lsb="59"/>
-    <mtx name="edotaccent" width="527" lsb="59"/>
-    <mtx name="egrave" width="527" lsb="59"/>
-    <mtx name="eight" width="520" lsb="44"/>
+    <mtx name="dollar" width="500" lsb="54"/>
+    <mtx name="dotaccent" width="500" lsb="188"/>
+    <mtx name="dotlessi" width="500" lsb="75"/>
+    <mtx name="e" width="500" lsb="56"/>
+    <mtx name="eacute" width="500" lsb="56"/>
+    <mtx name="ebreve" width="500" lsb="56"/>
+    <mtx name="ecaron" width="500" lsb="56"/>
+    <mtx name="ecircumflex" width="500" lsb="56"/>
+    <mtx name="edieresis" width="500" lsb="56"/>
+    <mtx name="edotaccent" width="500" lsb="56"/>
+    <mtx name="egrave" width="500" lsb="56"/>
+    <mtx name="eight" width="500" lsb="56"/>
     <mtx name="element" width="1000" lsb="128"/>
     <mtx name="ellipsis" width="1000" lsb="117"/>
-    <mtx name="emacron" width="527" lsb="59"/>
+    <mtx name="emacron" width="500" lsb="56"/>
     <mtx name="emptyset" width="1000" lsb="130"/>
-    <mtx name="eng" width="580" lsb="105"/>
-    <mtx name="eogonek" width="527" lsb="59"/>
+    <mtx name="eng" width="500" lsb="64"/>
+    <mtx name="eogonek" width="500" lsb="56"/>
     <mtx name="epsilon" width="1000" lsb="322"/>
     <mtx name="epsilontonos" width="1000" lsb="322"/>
-    <mtx name="equal" width="520" lsb="37"/>
+    <mtx name="equal" width="500" lsb="64"/>
     <mtx name="equivalence" width="1000" lsb="128"/>
-    <mtx name="estimated" width="881" lsb="51"/>
+    <mtx name="estimated" width="1000" lsb="92"/>
     <mtx name="eta" width="1000" lsb="312"/>
     <mtx name="etatonos" width="1000" lsb="312"/>
-    <mtx name="eth" width="586" lsb="68"/>
-    <mtx name="exclam" width="274" lsb="97"/>
+    <mtx name="eth" width="500" lsb="57"/>
+    <mtx name="exclam" width="500" lsb="180"/>
     <mtx name="exclamdbl" width="1000" lsb="323"/>
-    <mtx name="exclamdown" width="274" lsb="97"/>
+    <mtx name="exclamdown" width="500" lsb="180"/>
     <mtx name="existential" width="1000" lsb="201"/>
-    <mtx name="f" width="279" lsb="37"/>
+    <mtx name="f" width="500" lsb="64"/>
     <mtx name="female" width="1000" lsb="184"/>
-    <mtx name="figuredash" width="528" lsb="44"/>
+    <mtx name="figuredash" width="500" lsb="64"/>
     <mtx name="filledbox" width="1000" lsb="100"/>
-    <mtx name="five" width="520" lsb="29"/>
-    <mtx name="fiveeighths" width="879" lsb="46"/>
-    <mtx name="florin" width="520" lsb="9"/>
-    <mtx name="four" width="520" lsb="18"/>
-    <mtx name="fraction" width="86" lsb="-181"/>
-    <mtx name="g" width="529" lsb="59"/>
+    <mtx name="five" width="500" lsb="62"/>
+    <mtx name="fiveeighths" width="500" lsb="64"/>
+    <mtx name="florin" width="500" lsb="64"/>
+    <mtx name="four" width="500" lsb="56"/>
+    <mtx name="fraction" width="500" lsb="59"/>
+    <mtx name="g" width="500" lsb="56"/>
     <mtx name="gamma" width="1000" lsb="268"/>
-    <mtx name="gbreve" width="529" lsb="59"/>
-    <mtx name="gcircumflex" width="529" lsb="59"/>
-    <mtx name="gdotaccent" width="529" lsb="59"/>
-    <mtx name="germandbls" width="585" lsb="105"/>
+    <mtx name="gbreve" width="500" lsb="56"/>
+    <mtx name="gcircumflex" width="500" lsb="56"/>
+    <mtx name="gdotaccent" width="500" lsb="56"/>
+    <mtx name="germandbls" width="500" lsb="64"/>
     <mtx name="glyph00106" width="520" lsb="57"/>
     <mtx name="glyph00115" width="451" lsb="68"/>
     <mtx name="glyph00116" width="451" lsb="68"/>
@@ -332,12 +332,12 @@
     <mtx name="glyph00215" width="520" lsb="37"/>
     <mtx name="glyph00230" width="520" lsb="55"/>
     <mtx name="glyph00232" width="500" lsb="210"/>
-    <mtx name="glyph00233" width="1000" lsb="0"/>
+    <mtx name="glyph00233" width="0" lsb="-350"/>
     <mtx name="glyph00234" width="500" lsb="46"/>
     <mtx name="glyph00235" width="500" lsb="68"/>
     <mtx name="glyph00236" width="500" lsb="21"/>
     <mtx name="glyph00237" width="500" lsb="41"/>
-    <mtx name="glyph00238" width="1000" lsb="0"/>
+    <mtx name="glyph00238" width="500" lsb="180"/>
     <mtx name="glyph00239" width="500" lsb="164"/>
     <mtx name="glyph00240" width="500" lsb="92"/>
     <mtx name="glyph00241" width="500" lsb="120"/>
@@ -394,7 +394,7 @@
     <mtx name="glyph00292" width="500" lsb="78"/>
     <mtx name="glyph00293" width="500" lsb="74"/>
     <mtx name="glyph00294" width="500" lsb="50"/>
-    <mtx name="glyph00295" width="1000" lsb="0"/>
+    <mtx name="glyph00295" width="500" lsb="32"/>
     <mtx name="glyph00296" width="500" lsb="75"/>
     <mtx name="glyph00297" width="500" lsb="88"/>
     <mtx name="glyph00298" width="500" lsb="69"/>
@@ -423,66 +423,66 @@
     <mtx name="glyph00321" width="500" lsb="60"/>
     <mtx name="glyph00322" width="500" lsb="108"/>
     <mtx name="glyph00324" width="500" lsb="78"/>
-    <mtx name="glyph00325" width="1000" lsb="0"/>
-    <mtx name="glyph00326" width="1000" lsb="0"/>
+    <mtx name="glyph00325" width="500" lsb="133"/>
+    <mtx name="glyph00326" width="500" lsb="100"/>
     <mtx name="glyph00390" width="500" lsb="171"/>
-    <mtx name="glyph00391" width="1000" lsb="0"/>
-    <mtx name="glyph00392" width="1000" lsb="0"/>
-    <mtx name="glyph00393" width="1000" lsb="0"/>
-    <mtx name="glyph00394" width="1000" lsb="0"/>
-    <mtx name="glyph00395" width="1000" lsb="0"/>
-    <mtx name="glyph00396" width="1000" lsb="0"/>
-    <mtx name="glyph00397" width="1000" lsb="0"/>
-    <mtx name="glyph00398" width="1000" lsb="0"/>
-    <mtx name="glyph00399" width="1000" lsb="0"/>
-    <mtx name="glyph00400" width="1000" lsb="0"/>
-    <mtx name="glyph00401" width="1000" lsb="0"/>
-    <mtx name="glyph00402" width="1000" lsb="0"/>
-    <mtx name="glyph00403" width="1000" lsb="0"/>
-    <mtx name="glyph00404" width="1000" lsb="0"/>
-    <mtx name="glyph00405" width="1000" lsb="0"/>
-    <mtx name="glyph00406" width="1000" lsb="0"/>
-    <mtx name="glyph00407" width="1000" lsb="0"/>
-    <mtx name="glyph00408" width="1000" lsb="0"/>
-    <mtx name="glyph00409" width="1000" lsb="0"/>
-    <mtx name="glyph00410" width="1000" lsb="0"/>
-    <mtx name="glyph00411" width="1000" lsb="0"/>
-    <mtx name="glyph00412" width="1000" lsb="0"/>
-    <mtx name="glyph00413" width="1000" lsb="0"/>
-    <mtx name="glyph00414" width="1000" lsb="0"/>
-    <mtx name="glyph00415" width="1000" lsb="0"/>
-    <mtx name="glyph00416" width="1000" lsb="0"/>
-    <mtx name="glyph00417" width="1000" lsb="0"/>
-    <mtx name="glyph00418" width="1000" lsb="0"/>
-    <mtx name="glyph00419" width="1000" lsb="0"/>
-    <mtx name="glyph00420" width="1000" lsb="0"/>
-    <mtx name="glyph00421" width="1000" lsb="0"/>
-    <mtx name="glyph00422" width="1000" lsb="0"/>
-    <mtx name="glyph00423" width="1000" lsb="0"/>
-    <mtx name="glyph00424" width="1000" lsb="0"/>
-    <mtx name="glyph00425" width="1000" lsb="0"/>
-    <mtx name="glyph00426" width="1000" lsb="0"/>
-    <mtx name="glyph00427" width="1000" lsb="0"/>
-    <mtx name="glyph00428" width="1000" lsb="0"/>
-    <mtx name="glyph00429" width="1000" lsb="0"/>
-    <mtx name="glyph00430" width="1000" lsb="0"/>
-    <mtx name="glyph00431" width="1000" lsb="0"/>
-    <mtx name="glyph00432" width="1000" lsb="0"/>
-    <mtx name="glyph00433" width="1000" lsb="0"/>
-    <mtx name="glyph00434" width="1000" lsb="0"/>
-    <mtx name="glyph00435" width="1000" lsb="0"/>
-    <mtx name="glyph00436" width="1000" lsb="0"/>
-    <mtx name="glyph00437" width="1000" lsb="0"/>
-    <mtx name="glyph00438" width="1000" lsb="0"/>
-    <mtx name="glyph00439" width="1000" lsb="0"/>
-    <mtx name="glyph00440" width="1000" lsb="0"/>
-    <mtx name="glyph00441" width="1000" lsb="0"/>
-    <mtx name="glyph00442" width="1000" lsb="0"/>
-    <mtx name="glyph00443" width="1000" lsb="0"/>
-    <mtx name="glyph00444" width="1000" lsb="0"/>
-    <mtx name="glyph00445" width="1000" lsb="0"/>
-    <mtx name="glyph00446" width="1000" lsb="0"/>
-    <mtx name="glyph00447" width="1000" lsb="0"/>
+    <mtx name="glyph00391" width="0" lsb="-500"/>
+    <mtx name="glyph00392" width="0" lsb="-500"/>
+    <mtx name="glyph00393" width="0" lsb="-500"/>
+    <mtx name="glyph00394" width="0" lsb="-391"/>
+    <mtx name="glyph00395" width="0" lsb="0"/>
+    <mtx name="glyph00396" width="0" lsb="-337"/>
+    <mtx name="glyph00397" width="0" lsb="-312"/>
+    <mtx name="glyph00398" width="0" lsb="0"/>
+    <mtx name="glyph00399" width="0" lsb="-342"/>
+    <mtx name="glyph00400" width="0" lsb="0"/>
+    <mtx name="glyph00401" width="0" lsb="-367"/>
+    <mtx name="glyph00402" width="0" lsb="0"/>
+    <mtx name="glyph00403" width="0" lsb="-308"/>
+    <mtx name="glyph00404" width="0" lsb="0"/>
+    <mtx name="glyph00405" width="0" lsb="-391"/>
+    <mtx name="glyph00406" width="0" lsb="0"/>
+    <mtx name="glyph00407" width="0" lsb="-391"/>
+    <mtx name="glyph00408" width="0" lsb="0"/>
+    <mtx name="glyph00409" width="0" lsb="-382"/>
+    <mtx name="glyph00410" width="0" lsb="0"/>
+    <mtx name="glyph00411" width="0" lsb="-350"/>
+    <mtx name="glyph00412" width="0" lsb="0"/>
+    <mtx name="glyph00413" width="0" lsb="-296"/>
+    <mtx name="glyph00414" width="0" lsb="0"/>
+    <mtx name="glyph00415" width="0" lsb="-342"/>
+    <mtx name="glyph00416" width="0" lsb="0"/>
+    <mtx name="glyph00417" width="0" lsb="-282"/>
+    <mtx name="glyph00418" width="0" lsb="0"/>
+    <mtx name="glyph00419" width="0" lsb="-391"/>
+    <mtx name="glyph00420" width="0" lsb="0"/>
+    <mtx name="glyph00421" width="0" lsb="-382"/>
+    <mtx name="glyph00422" width="0" lsb="0"/>
+    <mtx name="glyph00423" width="0" lsb="-296"/>
+    <mtx name="glyph00424" width="0" lsb="0"/>
+    <mtx name="glyph00425" width="500" lsb="75"/>
+    <mtx name="glyph00426" width="500" lsb="-49"/>
+    <mtx name="glyph00427" width="500" lsb="56"/>
+    <mtx name="glyph00428" width="500" lsb="53"/>
+    <mtx name="glyph00429" width="500" lsb="-24"/>
+    <mtx name="glyph00430" width="500" lsb="-24"/>
+    <mtx name="glyph00431" width="500" lsb="-49"/>
+    <mtx name="glyph00432" width="500" lsb="2"/>
+    <mtx name="glyph00433" width="500" lsb="2"/>
+    <mtx name="glyph00434" width="500" lsb="-24"/>
+    <mtx name="glyph00435" width="500" lsb="54"/>
+    <mtx name="glyph00436" width="500" lsb="38"/>
+    <mtx name="glyph00437" width="500" lsb="64"/>
+    <mtx name="glyph00438" width="500" lsb="56"/>
+    <mtx name="glyph00439" width="500" lsb="64"/>
+    <mtx name="glyph00440" width="500" lsb="-26"/>
+    <mtx name="glyph00441" width="500" lsb="128"/>
+    <mtx name="glyph00442" width="500" lsb="49"/>
+    <mtx name="glyph00443" width="500" lsb="75"/>
+    <mtx name="glyph00444" width="500" lsb="99"/>
+    <mtx name="glyph00445" width="500" lsb="80"/>
+    <mtx name="glyph00446" width="500" lsb="75"/>
+    <mtx name="glyph00447" width="500" lsb="82"/>
     <mtx name="glyph00448" width="1000" lsb="0"/>
     <mtx name="glyph00449" width="1000" lsb="0"/>
     <mtx name="glyph00450" width="1000" lsb="0"/>
@@ -6433,180 +6433,180 @@
     <mtx name="glyph23314" width="1000" lsb="94"/>
     <mtx name="glyph23714" width="1000" lsb="103"/>
     <mtx name="gradient" width="1000" lsb="163"/>
-    <mtx name="grave" width="586" lsb="177"/>
-    <mtx name="gravecomb" width="0" lsb="-116"/>
-    <mtx name="greater" width="520" lsb="37"/>
-    <mtx name="greaterequal" width="520" lsb="37"/>
-    <mtx name="guillemotleft" width="429" lsb="46"/>
-    <mtx name="guillemotright" width="429" lsb="59"/>
-    <mtx name="guilsinglleft" width="280" lsb="46"/>
-    <mtx name="guilsinglright" width="280" lsb="59"/>
-    <mtx name="h" width="575" lsb="105"/>
-    <mtx name="hbar" width="575" lsb="20"/>
-    <mtx name="hcircumflex" width="575" lsb="105"/>
+    <mtx name="grave" width="500" lsb="92"/>
+    <mtx name="gravecomb" width="0" lsb="-367"/>
+    <mtx name="greater" width="500" lsb="45"/>
+    <mtx name="greaterequal" width="500" lsb="46"/>
+    <mtx name="guillemotleft" width="500" lsb="36"/>
+    <mtx name="guillemotright" width="500" lsb="43"/>
+    <mtx name="guilsinglleft" width="500" lsb="129"/>
+    <mtx name="guilsinglright" width="500" lsb="136"/>
+    <mtx name="h" width="500" lsb="64"/>
+    <mtx name="hbar" width="500" lsb="19"/>
+    <mtx name="hcircumflex" width="500" lsb="-38"/>
     <mtx name="heart" width="1000" lsb="79"/>
-    <mtx name="hungarumlaut" width="586" lsb="215"/>
-    <mtx name="hyphen" width="324" lsb="44"/>
-    <mtx name="i" width="245" lsb="88"/>
-    <mtx name="iacute" width="245" lsb="67"/>
-    <mtx name="ibreve" width="245" lsb="-37"/>
-    <mtx name="icircumflex" width="245" lsb="-22"/>
-    <mtx name="idieresis" width="245" lsb="-7"/>
-    <mtx name="igrave" width="245" lsb="8"/>
-    <mtx name="ij" width="490" lsb="88"/>
-    <mtx name="imacron" width="245" lsb="-9"/>
+    <mtx name="hungarumlaut" width="500" lsb="108"/>
+    <mtx name="hyphen" width="500" lsb="64"/>
+    <mtx name="i" width="500" lsb="75"/>
+    <mtx name="iacute" width="500" lsb="75"/>
+    <mtx name="ibreve" width="500" lsb="75"/>
+    <mtx name="icircumflex" width="500" lsb="75"/>
+    <mtx name="idieresis" width="500" lsb="75"/>
+    <mtx name="igrave" width="500" lsb="75"/>
+    <mtx name="ij" width="500" lsb="18"/>
+    <mtx name="imacron" width="500" lsb="75"/>
     <mtx name="infinity" width="1000" lsb="40"/>
     <mtx name="integral" width="1000" lsb="327"/>
     <mtx name="intersection" width="1000" lsb="177"/>
-    <mtx name="iogonek" width="245" lsb="40"/>
+    <mtx name="iogonek" width="500" lsb="75"/>
     <mtx name="iota" width="1000" lsb="478"/>
     <mtx name="iotadieresis" width="1000" lsb="366"/>
     <mtx name="iotadieresistonos" width="1000" lsb="355"/>
     <mtx name="iotatonos" width="1000" lsb="478"/>
-    <mtx name="itilde" width="245" lsb="-53"/>
-    <mtx name="j" width="245" lsb="-33"/>
-    <mtx name="jcircumflex" width="245" lsb="-33"/>
-    <mtx name="k" width="499" lsb="105"/>
+    <mtx name="itilde" width="500" lsb="71"/>
+    <mtx name="j" width="500" lsb="20"/>
+    <mtx name="jcircumflex" width="500" lsb="20"/>
+    <mtx name="k" width="500" lsb="80"/>
     <mtx name="kappa" width="1000" lsb="346"/>
-    <mtx name="kgreenlandic" width="499" lsb="105"/>
-    <mtx name="l" width="254" lsb="105"/>
-    <mtx name="lacute" width="254" lsb="82"/>
+    <mtx name="kgreenlandic" width="500" lsb="80"/>
+    <mtx name="l" width="500" lsb="75"/>
+    <mtx name="lacute" width="500" lsb="75"/>
     <mtx name="lambda" width="1000" lsb="270"/>
-    <mtx name="lcaron" width="246" lsb="105"/>
-    <mtx name="ldot" width="320" lsb="105"/>
-    <mtx name="less" width="520" lsb="37"/>
-    <mtx name="lessequal" width="520" lsb="37"/>
+    <mtx name="lcaron" width="500" lsb="75"/>
+    <mtx name="ldot" width="500" lsb="44"/>
+    <mtx name="less" width="500" lsb="64"/>
+    <mtx name="lessequal" width="500" lsb="64"/>
     <mtx name="lfblock" width="1000" lsb="0"/>
     <mtx name="logicaland" width="1000" lsb="115"/>
-    <mtx name="logicalnot" width="520" lsb="37"/>
+    <mtx name="logicalnot" width="500" lsb="64"/>
     <mtx name="logicalor" width="1000" lsb="115"/>
-    <mtx name="longs" width="261" lsb="110"/>
-    <mtx name="lozenge" width="543" lsb="66"/>
-    <mtx name="lslash" width="255" lsb="0"/>
+    <mtx name="longs" width="500" lsb="148"/>
+    <mtx name="lozenge" width="1000" lsb="286"/>
+    <mtx name="lslash" width="500" lsb="75"/>
     <mtx name="ltshade" width="1000" lsb="0"/>
-    <mtx name="m" width="888" lsb="105"/>
-    <mtx name="macron" width="586" lsb="160"/>
+    <mtx name="m" width="500" lsb="51"/>
+    <mtx name="macron" width="500" lsb="64"/>
     <mtx name="male" width="1000" lsb="121"/>
-    <mtx name="minus" width="324" lsb="44"/>
+    <mtx name="minus" width="500" lsb="64"/>
     <mtx name="minute" width="1000" lsb="90"/>
-    <mtx name="mu" width="591" lsb="105"/>
+    <mtx name="mu" width="500" lsb="64"/>
     <mtx name="multiply" width="1000" lsb="185"/>
     <mtx name="musicalnote" width="1000" lsb="250"/>
     <mtx name="musicalnotedbl" width="1000" lsb="24"/>
-    <mtx name="n" width="580" lsb="105"/>
-    <mtx name="nacute" width="580" lsb="105"/>
-    <mtx name="napostrophe" width="776" lsb="62"/>
-    <mtx name="ncaron" width="580" lsb="105"/>
-    <mtx name="nine" width="520" lsb="48"/>
+    <mtx name="n" width="500" lsb="64"/>
+    <mtx name="nacute" width="500" lsb="64"/>
+    <mtx name="napostrophe" width="500" lsb="-46"/>
+    <mtx name="ncaron" width="500" lsb="64"/>
+    <mtx name="nine" width="500" lsb="56"/>
     <mtx name="notelement" width="1000" lsb="128"/>
     <mtx name="notequal" width="1000" lsb="128"/>
     <mtx name="notsubset" width="1000" lsb="128"/>
-    <mtx name="ntilde" width="580" lsb="105"/>
+    <mtx name="ntilde" width="500" lsb="64"/>
     <mtx name="nu" width="1000" lsb="273"/>
-    <mtx name="numbersign" width="520" lsb="40"/>
-    <mtx name="o" width="586" lsb="59"/>
-    <mtx name="oacute" width="586" lsb="59"/>
-    <mtx name="obreve" width="586" lsb="59"/>
-    <mtx name="ocircumflex" width="586" lsb="59"/>
-    <mtx name="odieresis" width="586" lsb="59"/>
-    <mtx name="oe" width="938" lsb="59"/>
-    <mtx name="ogonek" width="586" lsb="220"/>
-    <mtx name="ograve" width="586" lsb="59"/>
-    <mtx name="ohungarumlaut" width="586" lsb="59"/>
-    <mtx name="omacron" width="586" lsb="59"/>
+    <mtx name="numbersign" width="500" lsb="31"/>
+    <mtx name="o" width="500" lsb="56"/>
+    <mtx name="oacute" width="500" lsb="56"/>
+    <mtx name="obreve" width="500" lsb="56"/>
+    <mtx name="ocircumflex" width="500" lsb="56"/>
+    <mtx name="odieresis" width="500" lsb="56"/>
+    <mtx name="oe" width="500" lsb="42"/>
+    <mtx name="ogonek" width="500" lsb="162"/>
+    <mtx name="ograve" width="500" lsb="56"/>
+    <mtx name="ohungarumlaut" width="500" lsb="56"/>
+    <mtx name="omacron" width="500" lsb="56"/>
     <mtx name="omega" width="1000" lsb="200"/>
     <mtx name="omegatonos" width="1000" lsb="200"/>
     <mtx name="omicron" width="1000" lsb="272"/>
     <mtx name="omicrontonos" width="1000" lsb="272"/>
-    <mtx name="one" width="520" lsb="94"/>
-    <mtx name="oneeighth" width="857" lsb="83"/>
-    <mtx name="onehalf" width="858" lsb="83"/>
-    <mtx name="onequarter" width="835" lsb="83"/>
-    <mtx name="onethird" width="857" lsb="83"/>
+    <mtx name="one" width="500" lsb="58"/>
+    <mtx name="oneeighth" width="500" lsb="64"/>
+    <mtx name="onehalf" width="500" lsb="64"/>
+    <mtx name="onequarter" width="500" lsb="64"/>
+    <mtx name="onethird" width="500" lsb="64"/>
     <mtx name="openbullet" width="1000" lsb="350"/>
-    <mtx name="ordfeminine" width="368" lsb="48"/>
-    <mtx name="ordmasculine" width="394" lsb="37"/>
+    <mtx name="ordfeminine" width="500" lsb="103"/>
+    <mtx name="ordmasculine" width="500" lsb="103"/>
     <mtx name="orthogonal" width="1000" lsb="161"/>
-    <mtx name="oslash" width="586" lsb="51"/>
-    <mtx name="otilde" width="586" lsb="59"/>
-    <mtx name="p" width="595" lsb="105"/>
+    <mtx name="oslash" width="500" lsb="56"/>
+    <mtx name="otilde" width="500" lsb="56"/>
+    <mtx name="p" width="500" lsb="64"/>
     <mtx name="paragraph" width="1000" lsb="247"/>
-    <mtx name="parenleft" width="298" lsb="99"/>
-    <mtx name="parenright" width="298" lsb="33"/>
+    <mtx name="parenleft" width="500" lsb="115"/>
+    <mtx name="parenright" width="500" lsb="90"/>
     <mtx name="partialdiff" width="1000" lsb="240"/>
-    <mtx name="percent" width="879" lsb="46"/>
-    <mtx name="period" width="230" lsb="75"/>
-    <mtx name="periodcentered" width="230" lsb="75"/>
+    <mtx name="percent" width="500" lsb="24"/>
+    <mtx name="period" width="500" lsb="172"/>
+    <mtx name="periodcentered" width="500" lsb="172"/>
     <mtx name="perpendicular" width="1000" lsb="115"/>
     <mtx name="perthousand" width="1000" lsb="38"/>
     <mtx name="phi" width="1000" lsb="209"/>
     <mtx name="pi" width="1000" lsb="228"/>
-    <mtx name="plus" width="520" lsb="37"/>
+    <mtx name="plus" width="500" lsb="64"/>
     <mtx name="plusminus" width="1000" lsb="128"/>
-    <mtx name="product" width="710" lsb="105"/>
+    <mtx name="product" width="1000" lsb="128"/>
     <mtx name="propersubset" width="1000" lsb="128"/>
     <mtx name="propersuperset" width="1000" lsb="128"/>
     <mtx name="proportional" width="1000" lsb="40"/>
     <mtx name="psi" width="1000" lsb="229"/>
-    <mtx name="q" width="595" lsb="59"/>
-    <mtx name="question" width="435" lsb="40"/>
-    <mtx name="questiondown" width="435" lsb="57"/>
-    <mtx name="quotedbl" width="373" lsb="92"/>
-    <mtx name="quotedblbase" width="373" lsb="62"/>
+    <mtx name="q" width="500" lsb="56"/>
+    <mtx name="question" width="500" lsb="62"/>
+    <mtx name="questiondown" width="500" lsb="64"/>
+    <mtx name="quotedbl" width="500" lsb="107"/>
+    <mtx name="quotedblbase" width="500" lsb="45"/>
     <mtx name="quotedblleft" width="373" lsb="64"/>
     <mtx name="quotedblright" width="373" lsb="62"/>
-    <mtx name="quotesinglbase" width="230" lsb="62"/>
-    <mtx name="quotesingle" width="230" lsb="92"/>
-    <mtx name="r" width="338" lsb="105"/>
-    <mtx name="racute" width="338" lsb="105"/>
+    <mtx name="quotesinglbase" width="500" lsb="157"/>
+    <mtx name="quotesingle" width="500" lsb="207"/>
+    <mtx name="r" width="500" lsb="124"/>
+    <mtx name="racute" width="500" lsb="124"/>
     <mtx name="radical" width="1000" lsb="40"/>
-    <mtx name="rcaron" width="338" lsb="75"/>
+    <mtx name="rcaron" width="500" lsb="124"/>
     <mtx name="reflexsubset" width="1000" lsb="128"/>
     <mtx name="reflexsuperset" width="1000" lsb="128"/>
-    <mtx name="registered" width="433" lsb="18"/>
+    <mtx name="registered" width="500" lsb="18"/>
     <mtx name="rho" width="1000" lsb="307"/>
-    <mtx name="ring" width="586" lsb="191"/>
+    <mtx name="ring" width="500" lsb="158"/>
     <mtx name="rtblock" width="1000" lsb="500"/>
-    <mtx name="s" width="441" lsb="37"/>
-    <mtx name="sacute" width="441" lsb="37"/>
-    <mtx name="scaron" width="441" lsb="37"/>
-    <mtx name="scedilla" width="441" lsb="37"/>
-    <mtx name="scircumflex" width="441" lsb="37"/>
+    <mtx name="s" width="500" lsb="62"/>
+    <mtx name="sacute" width="500" lsb="62"/>
+    <mtx name="scaron" width="500" lsb="62"/>
+    <mtx name="scedilla" width="500" lsb="62"/>
+    <mtx name="scircumflex" width="500" lsb="62"/>
     <mtx name="second" width="1000" lsb="90"/>
     <mtx name="section" width="1000" lsb="289"/>
-    <mtx name="semicolon" width="230" lsb="53"/>
-    <mtx name="seven" width="520" lsb="48"/>
-    <mtx name="seveneighths" width="857" lsb="33"/>
+    <mtx name="semicolon" width="500" lsb="156"/>
+    <mtx name="seven" width="500" lsb="64"/>
+    <mtx name="seveneighths" width="500" lsb="64"/>
     <mtx name="shade" width="1000" lsb="0"/>
     <mtx name="sigma" width="1000" lsb="270"/>
     <mtx name="sigma1" width="1000" lsb="327"/>
-    <mtx name="six" width="520" lsb="61"/>
-    <mtx name="slash" width="396" lsb="9"/>
-    <mtx name="space" width="220" lsb="0"/>
+    <mtx name="six" width="500" lsb="56"/>
+    <mtx name="slash" width="500" lsb="59"/>
+    <mtx name="space" width="500" lsb="0"/>
     <mtx name="spade" width="1000" lsb="83"/>
-    <mtx name="sterling" width="520" lsb="59"/>
+    <mtx name="sterling" width="500" lsb="46"/>
     <mtx name="suchthat" width="1000" lsb="128"/>
     <mtx name="summation" width="1000" lsb="203"/>
-    <mtx name="t" width="334" lsb="33"/>
+    <mtx name="t" width="500" lsb="70"/>
     <mtx name="tau" width="1000" lsb="289"/>
-    <mtx name="tbar" width="334" lsb="33"/>
-    <mtx name="tcaron" width="334" lsb="33"/>
+    <mtx name="tbar" width="500" lsb="70"/>
+    <mtx name="tcaron" width="500" lsb="70"/>
     <mtx name="therefore" width="1000" lsb="158"/>
     <mtx name="theta" width="1000" lsb="299"/>
-    <mtx name="thorn" width="595" lsb="105"/>
-    <mtx name="three" width="520" lsb="33"/>
-    <mtx name="threeeighths" width="879" lsb="46"/>
-    <mtx name="threequarters" width="857" lsb="46"/>
-    <mtx name="tilde" width="586" lsb="116"/>
-    <mtx name="tildecomb" width="0" lsb="-177"/>
-    <mtx name="tonos" width="586" lsb="275"/>
-    <mtx name="trademark" width="662" lsb="2"/>
+    <mtx name="thorn" width="500" lsb="64"/>
+    <mtx name="three" width="500" lsb="54"/>
+    <mtx name="threeeighths" width="500" lsb="64"/>
+    <mtx name="threequarters" width="500" lsb="64"/>
+    <mtx name="tilde" width="500" lsb="71"/>
+    <mtx name="tildecomb" width="0" lsb="-429"/>
+    <mtx name="tonos" width="500" lsb="212"/>
+    <mtx name="trademark" width="500" lsb="37"/>
     <mtx name="triagdn" width="1000" lsb="30"/>
     <mtx name="triagup" width="1000" lsb="30"/>
-    <mtx name="two" width="520" lsb="44"/>
+    <mtx name="two" width="500" lsb="62"/>
     <mtx name="twodotenleader" width="1000" lsb="200"/>
-    <mtx name="twothirds" width="879" lsb="55"/>
-    <mtx name="u" width="578" lsb="96"/>
+    <mtx name="twothirds" width="500" lsb="64"/>
+    <mtx name="u" width="500" lsb="64"/>
     <mtx name="u1F100" width="1000" lsb="170"/>
     <mtx name="u1F101" width="1000" lsb="170"/>
     <mtx name="u1F102" width="1000" lsb="224"/>
@@ -6649,7 +6649,7 @@
     <mtx name="u1F12C" width="1000" lsb="40"/>
     <mtx name="u1F12D" width="1000" lsb="40"/>
     <mtx name="u1F12E" width="1000" lsb="40"/>
-    <mtx name="u1F12F" width="815" lsb="57"/>
+    <mtx name="u1F12F" width="500" lsb="32"/>
     <mtx name="u1F130" width="1000" lsb="50"/>
     <mtx name="u1F131" width="1000" lsb="50"/>
     <mtx name="u1F132" width="1000" lsb="50"/>
@@ -6708,8 +6708,8 @@
     <mtx name="u1F167" width="1000" lsb="40"/>
     <mtx name="u1F168" width="1000" lsb="40"/>
     <mtx name="u1F169" width="1000" lsb="40"/>
-    <mtx name="u1F16A" width="662" lsb="35"/>
-    <mtx name="u1F16B" width="663" lsb="35"/>
+    <mtx name="u1F16A" width="500" lsb="39"/>
+    <mtx name="u1F16B" width="500" lsb="39"/>
     <mtx name="u1F170" width="1000" lsb="50"/>
     <mtx name="u1F171" width="1000" lsb="50"/>
     <mtx name="u1F172" width="1000" lsb="50"/>
@@ -7237,178 +7237,178 @@
     <mtx name="u2F9DE" width="1000" lsb="49"/>
     <mtx name="u2F9DF" width="1000" lsb="49"/>
     <mtx name="u2F9F4" width="1000" lsb="43"/>
-    <mtx name="uacute" width="578" lsb="96"/>
-    <mtx name="ubreve" width="578" lsb="96"/>
-    <mtx name="ucircumflex" width="578" lsb="96"/>
-    <mtx name="udieresis" width="578" lsb="96"/>
-    <mtx name="ugrave" width="578" lsb="96"/>
-    <mtx name="uhungarumlaut" width="578" lsb="96"/>
-    <mtx name="umacron" width="578" lsb="96"/>
-    <mtx name="underscore" width="551" lsb="13"/>
-    <mtx name="uni00B2" width="397" lsb="55"/>
-    <mtx name="uni00B3" width="397" lsb="46"/>
-    <mtx name="uni00B9" width="397" lsb="105"/>
-    <mtx name="uni0122" width="661" lsb="62"/>
-    <mtx name="uni0123" width="529" lsb="59"/>
-    <mtx name="uni0136" width="606" lsb="110"/>
-    <mtx name="uni0137" width="499" lsb="105"/>
-    <mtx name="uni013B" width="507" lsb="110"/>
-    <mtx name="uni013C" width="254" lsb="55"/>
-    <mtx name="uni0145" width="696" lsb="110"/>
-    <mtx name="uni0146" width="580" lsb="105"/>
-    <mtx name="uni0156" width="589" lsb="110"/>
-    <mtx name="uni0157" width="338" lsb="32"/>
-    <mtx name="uni0162" width="573" lsb="33"/>
-    <mtx name="uni0163" width="334" lsb="33"/>
-    <mtx name="uni0193" width="661" lsb="62"/>
-    <mtx name="uni01C0" width="245" lsb="105"/>
-    <mtx name="uni01C1" width="385" lsb="105"/>
-    <mtx name="uni01C2" width="359" lsb="33"/>
-    <mtx name="uni01CD" width="573" lsb="11"/>
-    <mtx name="uni01CE" width="536" lsb="66"/>
-    <mtx name="uni01CF" width="256" lsb="-16"/>
-    <mtx name="uni01D0" width="245" lsb="-22"/>
-    <mtx name="uni01D1" width="714" lsb="62"/>
-    <mtx name="uni01D2" width="586" lsb="59"/>
-    <mtx name="uni01D3" width="694" lsb="108"/>
-    <mtx name="uni01D4" width="578" lsb="96"/>
-    <mtx name="uni01D5" width="694" lsb="108"/>
-    <mtx name="uni01D6" width="578" lsb="96"/>
-    <mtx name="uni01D7" width="694" lsb="108"/>
-    <mtx name="uni01D8" width="578" lsb="96"/>
-    <mtx name="uni01D9" width="694" lsb="108"/>
-    <mtx name="uni01DA" width="578" lsb="96"/>
-    <mtx name="uni01DB" width="694" lsb="108"/>
-    <mtx name="uni01DC" width="578" lsb="96"/>
-    <mtx name="uni01F5" width="529" lsb="59"/>
-    <mtx name="uni01F8" width="696" lsb="110"/>
-    <mtx name="uni01F9" width="580" lsb="105"/>
-    <mtx name="uni0232" width="481" lsb="4"/>
-    <mtx name="uni0233" width="468" lsb="13"/>
-    <mtx name="uni0237" width="245" lsb="-33"/>
-    <mtx name="uni0250" width="544" lsb="96"/>
-    <mtx name="uni0251" width="604" lsb="59"/>
-    <mtx name="uni0252" width="604" lsb="65"/>
-    <mtx name="uni0253" width="595" lsb="105"/>
-    <mtx name="uni0254" width="491" lsb="29"/>
-    <mtx name="uni0255" width="491" lsb="59"/>
-    <mtx name="uni0256" width="595" lsb="59"/>
-    <mtx name="uni0257" width="595" lsb="59"/>
-    <mtx name="uni0258" width="527" lsb="42"/>
-    <mtx name="uni0259" width="527" lsb="42"/>
-    <mtx name="uni025A" width="684" lsb="42"/>
-    <mtx name="uni025B" width="465" lsb="59"/>
-    <mtx name="uni025C" width="485" lsb="44"/>
-    <mtx name="uni025E" width="584" lsb="59"/>
-    <mtx name="uni025F" width="255" lsb="-28"/>
-    <mtx name="uni0260" width="595" lsb="59"/>
-    <mtx name="uni0261" width="595" lsb="59"/>
-    <mtx name="uni0262" width="531" lsb="59"/>
-    <mtx name="uni0263" width="466" lsb="13"/>
-    <mtx name="uni0264" width="512" lsb="18"/>
-    <mtx name="uni0265" width="580" lsb="96"/>
-    <mtx name="uni0266" width="575" lsb="105"/>
-    <mtx name="uni0267" width="575" lsb="105"/>
-    <mtx name="uni0268" width="255" lsb="5"/>
-    <mtx name="uni026A" width="330" lsb="46"/>
-    <mtx name="uni026C" width="280" lsb="-2"/>
-    <mtx name="uni026D" width="254" lsb="105"/>
-    <mtx name="uni026E" width="581" lsb="105"/>
-    <mtx name="uni026F" width="888" lsb="97"/>
-    <mtx name="uni0270" width="888" lsb="97"/>
-    <mtx name="uni0271" width="888" lsb="105"/>
-    <mtx name="uni0272" width="580" lsb="-11"/>
-    <mtx name="uni0273" width="580" lsb="105"/>
-    <mtx name="uni0274" width="582" lsb="105"/>
-    <mtx name="uni0275" width="586" lsb="59"/>
-    <mtx name="uni0276" width="747" lsb="59"/>
-    <mtx name="uni0278" width="700" lsb="59"/>
-    <mtx name="uni0279" width="338" lsb="-4"/>
-    <mtx name="uni027A" width="338" lsb="-4"/>
-    <mtx name="uni027B" width="338" lsb="-4"/>
-    <mtx name="uni027D" width="338" lsb="105"/>
-    <mtx name="uni027E" width="327" lsb="105"/>
-    <mtx name="uni0280" width="514" lsb="105"/>
-    <mtx name="uni0281" width="514" lsb="105"/>
-    <mtx name="uni0282" width="441" lsb="37"/>
-    <mtx name="uni0283" width="245" lsb="-33"/>
-    <mtx name="uni0284" width="255" lsb="-28"/>
-    <mtx name="uni0288" width="334" lsb="33"/>
-    <mtx name="uni0289" width="596" lsb="5"/>
-    <mtx name="uni028A" width="582" lsb="48"/>
-    <mtx name="uni028B" width="564" lsb="96"/>
-    <mtx name="uni028C" width="466" lsb="13"/>
-    <mtx name="uni028D" width="741" lsb="26"/>
-    <mtx name="uni028E" width="468" lsb="13"/>
-    <mtx name="uni028F" width="413" lsb="4"/>
-    <mtx name="uni0290" width="437" lsb="29"/>
-    <mtx name="uni0291" width="449" lsb="29"/>
-    <mtx name="uni0292" width="437" lsb="2"/>
-    <mtx name="uni0294" width="432" lsb="2"/>
-    <mtx name="uni0295" width="432" lsb="24"/>
-    <mtx name="uni0298" width="551" lsb="75"/>
-    <mtx name="uni0299" width="542" lsb="105"/>
-    <mtx name="uni029B" width="570" lsb="59"/>
-    <mtx name="uni029C" width="602" lsb="105"/>
-    <mtx name="uni029D" width="334" lsb="-33"/>
-    <mtx name="uni029F" width="434" lsb="105"/>
-    <mtx name="uni02A1" width="443" lsb="13"/>
-    <mtx name="uni02A2" width="443" lsb="24"/>
-    <mtx name="uni02B0" width="388" lsb="66"/>
-    <mtx name="uni02B2" width="168" lsb="-22"/>
-    <mtx name="uni02B7" width="505" lsb="18"/>
-    <mtx name="uni02BB" width="230" lsb="64"/>
-    <mtx name="uni02BC" width="230" lsb="62"/>
-    <mtx name="uni02C1" width="298" lsb="18"/>
-    <mtx name="uni02C8" width="98" lsb="31"/>
-    <mtx name="uni02CA" width="586" lsb="236"/>
-    <mtx name="uni02CC" width="98" lsb="31"/>
-    <mtx name="uni02D0" width="169" lsb="31"/>
-    <mtx name="uni02D1" width="169" lsb="31"/>
-    <mtx name="uni02DE" width="155" lsb="-97"/>
-    <mtx name="uni02E0" width="319" lsb="9"/>
-    <mtx name="uni02E1" width="174" lsb="66"/>
-    <mtx name="uni02E4" width="298" lsb="18"/>
-    <mtx name="uni02E5" width="324" lsb="44"/>
-    <mtx name="uni02E6" width="324" lsb="44"/>
-    <mtx name="uni02E7" width="324" lsb="44"/>
-    <mtx name="uni02E8" width="324" lsb="44"/>
-    <mtx name="uni02E9" width="324" lsb="44"/>
-    <mtx name="uni0302" width="0" lsb="-146"/>
-    <mtx name="uni0304" width="0" lsb="-133"/>
-    <mtx name="uni0305" width="551" lsb="13"/>
-    <mtx name="uni0306" width="0" lsb="-161"/>
-    <mtx name="uni0307" width="0" lsb="-36"/>
-    <mtx name="uni0308" width="0" lsb="-131"/>
-    <mtx name="uni030A" width="0" lsb="-102"/>
-    <mtx name="uni030B" width="0" lsb="-78"/>
-    <mtx name="uni030C" width="0" lsb="-146"/>
-    <mtx name="uni030F" width="0" lsb="-188"/>
-    <mtx name="uni0318" width="0" lsb="-73"/>
-    <mtx name="uni0319" width="0" lsb="-82"/>
-    <mtx name="uni031A" width="0" lsb="-73"/>
-    <mtx name="uni031C" width="0" lsb="-64"/>
-    <mtx name="uni031D" width="0" lsb="-95"/>
-    <mtx name="uni031E" width="0" lsb="-95"/>
-    <mtx name="uni031F" width="0" lsb="-95"/>
-    <mtx name="uni0320" width="0" lsb="-95"/>
-    <mtx name="uni0324" width="0" lsb="-131"/>
-    <mtx name="uni0325" width="0" lsb="-102"/>
-    <mtx name="uni0328" width="0" lsb="-73"/>
-    <mtx name="uni0329" width="0" lsb="-18"/>
-    <mtx name="uni032A" width="0" lsb="-128"/>
-    <mtx name="uni032C" width="0" lsb="-146"/>
-    <mtx name="uni032F" width="0" lsb="-161"/>
-    <mtx name="uni0330" width="0" lsb="-177"/>
-    <mtx name="uni0334" width="0" lsb="-177"/>
-    <mtx name="uni0336" width="881" lsb="44"/>
-    <mtx name="uni0339" width="0" lsb="-53"/>
-    <mtx name="uni033A" width="0" lsb="-128"/>
-    <mtx name="uni033B" width="0" lsb="-128"/>
-    <mtx name="uni033C" width="0" lsb="-168"/>
-    <mtx name="uni033D" width="0" lsb="-79"/>
+    <mtx name="uacute" width="500" lsb="64"/>
+    <mtx name="ubreve" width="500" lsb="64"/>
+    <mtx name="ucircumflex" width="500" lsb="64"/>
+    <mtx name="udieresis" width="500" lsb="64"/>
+    <mtx name="ugrave" width="500" lsb="64"/>
+    <mtx name="uhungarumlaut" width="500" lsb="64"/>
+    <mtx name="umacron" width="500" lsb="64"/>
+    <mtx name="underscore" width="500" lsb="64"/>
+    <mtx name="uni00B2" width="500" lsb="107"/>
+    <mtx name="uni00B3" width="500" lsb="102"/>
+    <mtx name="uni00B9" width="500" lsb="114"/>
+    <mtx name="uni0122" width="500" lsb="56"/>
+    <mtx name="uni0123" width="500" lsb="56"/>
+    <mtx name="uni0136" width="500" lsb="80"/>
+    <mtx name="uni0137" width="500" lsb="80"/>
+    <mtx name="uni013B" width="500" lsb="96"/>
+    <mtx name="uni013C" width="500" lsb="75"/>
+    <mtx name="uni0145" width="500" lsb="64"/>
+    <mtx name="uni0146" width="500" lsb="64"/>
+    <mtx name="uni0156" width="500" lsb="64"/>
+    <mtx name="uni0157" width="500" lsb="115"/>
+    <mtx name="uni0162" width="500" lsb="58"/>
+    <mtx name="uni0163" width="500" lsb="70"/>
+    <mtx name="uni0193" width="500" lsb="56"/>
+    <mtx name="uni01C0" width="500" lsb="211"/>
+    <mtx name="uni01C1" width="500" lsb="132"/>
+    <mtx name="uni01C2" width="500" lsb="64"/>
+    <mtx name="uni01CD" width="500" lsb="44"/>
+    <mtx name="uni01CE" width="500" lsb="57"/>
+    <mtx name="uni01CF" width="500" lsb="75"/>
+    <mtx name="uni01D0" width="500" lsb="75"/>
+    <mtx name="uni01D1" width="500" lsb="56"/>
+    <mtx name="uni01D2" width="500" lsb="56"/>
+    <mtx name="uni01D3" width="500" lsb="64"/>
+    <mtx name="uni01D4" width="500" lsb="64"/>
+    <mtx name="uni01D5" width="500" lsb="64"/>
+    <mtx name="uni01D6" width="500" lsb="64"/>
+    <mtx name="uni01D7" width="500" lsb="64"/>
+    <mtx name="uni01D8" width="500" lsb="64"/>
+    <mtx name="uni01D9" width="500" lsb="64"/>
+    <mtx name="uni01DA" width="500" lsb="64"/>
+    <mtx name="uni01DB" width="500" lsb="64"/>
+    <mtx name="uni01DC" width="500" lsb="64"/>
+    <mtx name="uni01F5" width="500" lsb="56"/>
+    <mtx name="uni01F8" width="500" lsb="64"/>
+    <mtx name="uni01F9" width="500" lsb="64"/>
+    <mtx name="uni0232" width="500" lsb="46"/>
+    <mtx name="uni0233" width="500" lsb="51"/>
+    <mtx name="uni0237" width="500" lsb="20"/>
+    <mtx name="uni0250" width="500" lsb="63"/>
+    <mtx name="uni0251" width="500" lsb="56"/>
+    <mtx name="uni0252" width="500" lsb="64"/>
+    <mtx name="uni0253" width="500" lsb="64"/>
+    <mtx name="uni0254" width="500" lsb="62"/>
+    <mtx name="uni0255" width="500" lsb="0"/>
+    <mtx name="uni0256" width="500" lsb="56"/>
+    <mtx name="uni0257" width="500" lsb="56"/>
+    <mtx name="uni0258" width="500" lsb="56"/>
+    <mtx name="uni0259" width="500" lsb="56"/>
+    <mtx name="uni025A" width="500" lsb="53"/>
+    <mtx name="uni025B" width="500" lsb="48"/>
+    <mtx name="uni025C" width="500" lsb="54"/>
+    <mtx name="uni025E" width="500" lsb="55"/>
+    <mtx name="uni025F" width="500" lsb="20"/>
+    <mtx name="uni0260" width="500" lsb="56"/>
+    <mtx name="uni0261" width="500" lsb="56"/>
+    <mtx name="uni0262" width="500" lsb="56"/>
+    <mtx name="uni0263" width="500" lsb="56"/>
+    <mtx name="uni0264" width="500" lsb="58"/>
+    <mtx name="uni0265" width="500" lsb="64"/>
+    <mtx name="uni0266" width="500" lsb="64"/>
+    <mtx name="uni0267" width="500" lsb="64"/>
+    <mtx name="uni0268" width="500" lsb="75"/>
+    <mtx name="uni026A" width="500" lsb="129"/>
+    <mtx name="uni026C" width="500" lsb="75"/>
+    <mtx name="uni026D" width="500" lsb="75"/>
+    <mtx name="uni026E" width="500" lsb="18"/>
+    <mtx name="uni026F" width="500" lsb="50"/>
+    <mtx name="uni0270" width="500" lsb="50"/>
+    <mtx name="uni0271" width="500" lsb="51"/>
+    <mtx name="uni0272" width="500" lsb="-42"/>
+    <mtx name="uni0273" width="500" lsb="64"/>
+    <mtx name="uni0274" width="500" lsb="64"/>
+    <mtx name="uni0275" width="500" lsb="56"/>
+    <mtx name="uni0276" width="500" lsb="42"/>
+    <mtx name="uni0278" width="500" lsb="43"/>
+    <mtx name="uni0279" width="500" lsb="49"/>
+    <mtx name="uni027A" width="500" lsb="49"/>
+    <mtx name="uni027B" width="500" lsb="49"/>
+    <mtx name="uni027D" width="500" lsb="124"/>
+    <mtx name="uni027E" width="500" lsb="124"/>
+    <mtx name="uni0280" width="500" lsb="64"/>
+    <mtx name="uni0281" width="500" lsb="64"/>
+    <mtx name="uni0282" width="500" lsb="64"/>
+    <mtx name="uni0283" width="500" lsb="63"/>
+    <mtx name="uni0284" width="500" lsb="20"/>
+    <mtx name="uni0288" width="500" lsb="29"/>
+    <mtx name="uni0289" width="500" lsb="19"/>
+    <mtx name="uni028A" width="500" lsb="63"/>
+    <mtx name="uni028B" width="500" lsb="64"/>
+    <mtx name="uni028C" width="500" lsb="44"/>
+    <mtx name="uni028D" width="500" lsb="35"/>
+    <mtx name="uni028E" width="500" lsb="51"/>
+    <mtx name="uni028F" width="500" lsb="51"/>
+    <mtx name="uni0290" width="500" lsb="64"/>
+    <mtx name="uni0291" width="500" lsb="63"/>
+    <mtx name="uni0292" width="500" lsb="54"/>
+    <mtx name="uni0294" width="500" lsb="62"/>
+    <mtx name="uni0295" width="500" lsb="63"/>
+    <mtx name="uni0298" width="500" lsb="56"/>
+    <mtx name="uni0299" width="500" lsb="64"/>
+    <mtx name="uni029B" width="500" lsb="56"/>
+    <mtx name="uni029C" width="500" lsb="64"/>
+    <mtx name="uni029D" width="500" lsb="99"/>
+    <mtx name="uni029F" width="500" lsb="96"/>
+    <mtx name="uni02A1" width="500" lsb="62"/>
+    <mtx name="uni02A2" width="500" lsb="63"/>
+    <mtx name="uni02B0" width="500" lsb="109"/>
+    <mtx name="uni02B2" width="500" lsb="82"/>
+    <mtx name="uni02B7" width="500" lsb="94"/>
+    <mtx name="uni02BB" width="500" lsb="173"/>
+    <mtx name="uni02BC" width="500" lsb="157"/>
+    <mtx name="uni02C1" width="500" lsb="108"/>
+    <mtx name="uni02C8" width="500" lsb="207"/>
+    <mtx name="uni02CA" width="500" lsb="192"/>
+    <mtx name="uni02CC" width="500" lsb="207"/>
+    <mtx name="uni02D0" width="500" lsb="156"/>
+    <mtx name="uni02D1" width="500" lsb="156"/>
+    <mtx name="uni02DE" width="500" lsb="-117"/>
+    <mtx name="uni02E0" width="500" lsb="103"/>
+    <mtx name="uni02E1" width="500" lsb="128"/>
+    <mtx name="uni02E4" width="500" lsb="108"/>
+    <mtx name="uni02E5" width="500" lsb="101"/>
+    <mtx name="uni02E6" width="500" lsb="101"/>
+    <mtx name="uni02E7" width="500" lsb="101"/>
+    <mtx name="uni02E8" width="500" lsb="101"/>
+    <mtx name="uni02E9" width="500" lsb="101"/>
+    <mtx name="uni0302" width="0" lsb="-391"/>
+    <mtx name="uni0304" width="0" lsb="-400"/>
+    <mtx name="uni0305" width="500" lsb="64"/>
+    <mtx name="uni0306" width="0" lsb="-382"/>
+    <mtx name="uni0307" width="0" lsb="-312"/>
+    <mtx name="uni0308" width="0" lsb="-412"/>
+    <mtx name="uni030A" width="0" lsb="-342"/>
+    <mtx name="uni030B" width="0" lsb="-392"/>
+    <mtx name="uni030C" width="0" lsb="-391"/>
+    <mtx name="uni030F" width="0" lsb="-463"/>
+    <mtx name="uni0318" width="0" lsb="-350"/>
+    <mtx name="uni0319" width="0" lsb="-350"/>
+    <mtx name="uni031A" width="0" lsb="-150"/>
+    <mtx name="uni031C" width="0" lsb="-296"/>
+    <mtx name="uni031D" width="0" lsb="-350"/>
+    <mtx name="uni031E" width="0" lsb="-350"/>
+    <mtx name="uni031F" width="0" lsb="-350"/>
+    <mtx name="uni0320" width="0" lsb="-350"/>
+    <mtx name="uni0324" width="0" lsb="-412"/>
+    <mtx name="uni0325" width="0" lsb="-342"/>
+    <mtx name="uni0328" width="0" lsb="-338"/>
+    <mtx name="uni0329" width="0" lsb="-282"/>
+    <mtx name="uni032A" width="0" lsb="-382"/>
+    <mtx name="uni032C" width="0" lsb="-391"/>
+    <mtx name="uni032F" width="0" lsb="-382"/>
+    <mtx name="uni0330" width="0" lsb="-430"/>
+    <mtx name="uni0334" width="0" lsb="-411"/>
+    <mtx name="uni0336" width="1000" lsb="0"/>
+    <mtx name="uni0339" width="0" lsb="-296"/>
+    <mtx name="uni033A" width="0" lsb="-382"/>
+    <mtx name="uni033B" width="0" lsb="-382"/>
+    <mtx name="uni033C" width="0" lsb="-416"/>
+    <mtx name="uni033D" width="0" lsb="-368"/>
     <mtx name="uni035C" width="0" lsb="-498"/>
-    <mtx name="uni0361" width="0" lsb="-498"/>
+    <mtx name="uni0361" width="0" lsb="-394"/>
     <mtx name="uni0394" width="1000" lsb="227"/>
     <mtx name="uni03A9" width="1000" lsb="191"/>
     <mtx name="uni03BC" width="1000" lsb="309"/>
@@ -7507,14 +7507,14 @@
     <mtx name="uni1DC4" width="0" lsb="-197"/>
     <mtx name="uni1DC5" width="0" lsb="-197"/>
     <mtx name="uni1DC8" width="0" lsb="-217"/>
-    <mtx name="uni1E3E" width="769" lsb="110"/>
-    <mtx name="uni1E3F" width="888" lsb="105"/>
-    <mtx name="uni1EBC" width="562" lsb="110"/>
-    <mtx name="uni1EBD" width="527" lsb="59"/>
-    <mtx name="uni1F70" width="587" lsb="59"/>
-    <mtx name="uni1F71" width="587" lsb="59"/>
-    <mtx name="uni1F72" width="474" lsb="59"/>
-    <mtx name="uni1F73" width="474" lsb="59"/>
+    <mtx name="uni1E3E" width="500" lsb="51"/>
+    <mtx name="uni1E3F" width="500" lsb="51"/>
+    <mtx name="uni1EBC" width="500" lsb="71"/>
+    <mtx name="uni1EBD" width="500" lsb="56"/>
+    <mtx name="uni1F70" width="500" lsb="48"/>
+    <mtx name="uni1F71" width="500" lsb="48"/>
+    <mtx name="uni1F72" width="500" lsb="48"/>
+    <mtx name="uni1F73" width="500" lsb="48"/>
     <mtx name="uni2002" width="500" lsb="0"/>
     <mtx name="uni2003" width="1000" lsb="0"/>
     <mtx name="uni2010" width="1000" lsb="375"/>
@@ -7522,45 +7522,45 @@
     <mtx name="uni2016" width="1000" lsb="410"/>
     <mtx name="uni2035" width="1000" lsb="362"/>
     <mtx name="uni203B" width="1000" lsb="140"/>
-    <mtx name="uni203F" width="600" lsb="0"/>
+    <mtx name="uni203F" width="500" lsb="56"/>
     <mtx name="uni2042" width="1000" lsb="102"/>
     <mtx name="uni2047" width="1000" lsb="116"/>
     <mtx name="uni2048" width="1000" lsb="196"/>
     <mtx name="uni2049" width="1000" lsb="253"/>
     <mtx name="uni2051" width="1000" lsb="321"/>
-    <mtx name="uni2070" width="397" lsb="46"/>
-    <mtx name="uni2074" width="397" lsb="53"/>
-    <mtx name="uni2075" width="397" lsb="46"/>
-    <mtx name="uni2076" width="397" lsb="57"/>
-    <mtx name="uni2077" width="397" lsb="55"/>
-    <mtx name="uni2078" width="397" lsb="55"/>
-    <mtx name="uni2079" width="397" lsb="46"/>
-    <mtx name="uni207F" width="392" lsb="66"/>
-    <mtx name="uni2080" width="397" lsb="46"/>
-    <mtx name="uni2081" width="397" lsb="105"/>
-    <mtx name="uni2082" width="397" lsb="55"/>
-    <mtx name="uni2083" width="397" lsb="46"/>
-    <mtx name="uni2084" width="397" lsb="53"/>
-    <mtx name="uni2085" width="397" lsb="46"/>
-    <mtx name="uni2086" width="397" lsb="57"/>
-    <mtx name="uni2087" width="397" lsb="55"/>
-    <mtx name="uni2088" width="397" lsb="55"/>
-    <mtx name="uni2089" width="397" lsb="46"/>
+    <mtx name="uni2070" width="500" lsb="103"/>
+    <mtx name="uni2074" width="500" lsb="103"/>
+    <mtx name="uni2075" width="500" lsb="107"/>
+    <mtx name="uni2076" width="500" lsb="104"/>
+    <mtx name="uni2077" width="500" lsb="109"/>
+    <mtx name="uni2078" width="500" lsb="103"/>
+    <mtx name="uni2079" width="500" lsb="103"/>
+    <mtx name="uni207F" width="500" lsb="109"/>
+    <mtx name="uni2080" width="500" lsb="103"/>
+    <mtx name="uni2081" width="500" lsb="114"/>
+    <mtx name="uni2082" width="500" lsb="107"/>
+    <mtx name="uni2083" width="500" lsb="102"/>
+    <mtx name="uni2084" width="500" lsb="103"/>
+    <mtx name="uni2085" width="500" lsb="107"/>
+    <mtx name="uni2086" width="500" lsb="104"/>
+    <mtx name="uni2087" width="500" lsb="109"/>
+    <mtx name="uni2088" width="500" lsb="103"/>
+    <mtx name="uni2089" width="500" lsb="102"/>
     <mtx name="uni20DD" width="0" lsb="-960"/>
     <mtx name="uni20DE" width="0" lsb="-950"/>
-    <mtx name="uni2100" width="1000" lsb="131"/>
+    <mtx name="uni2100" width="500" lsb="64"/>
     <mtx name="uni2103" width="1000" lsb="66"/>
-    <mtx name="uni2105" width="1000" lsb="131"/>
-    <mtx name="uni2109" width="1000" lsb="118"/>
+    <mtx name="uni2105" width="500" lsb="64"/>
+    <mtx name="uni2109" width="500" lsb="17"/>
     <mtx name="uni210A" width="1000" lsb="235"/>
-    <mtx name="uni210F" width="1000" lsb="273"/>
-    <mtx name="uni2113" width="399" lsb="33"/>
+    <mtx name="uni210F" width="500" lsb="8"/>
+    <mtx name="uni2113" width="500" lsb="80"/>
     <mtx name="uni2116" width="1000" lsb="0"/>
     <mtx name="uni2121" width="1000" lsb="27"/>
-    <mtx name="uni2127" width="1000" lsb="192"/>
+    <mtx name="uni2127" width="500" lsb="64"/>
     <mtx name="uni212B" width="1000" lsb="224"/>
-    <mtx name="uni213B" width="1000" lsb="70"/>
-    <mtx name="uni2155" width="857" lsb="83"/>
+    <mtx name="uni213B" width="500" lsb="20"/>
+    <mtx name="uni2155" width="500" lsb="64"/>
     <mtx name="uni2160" width="1000" lsb="479"/>
     <mtx name="uni2161" width="1000" lsb="351"/>
     <mtx name="uni2162" width="1000" lsb="221"/>
@@ -8008,7 +8008,7 @@
     <mtx name="uni26BD" width="1000" lsb="35"/>
     <mtx name="uni26BE" width="1000" lsb="50"/>
     <mtx name="uni2702" width="1000" lsb="47"/>
-    <mtx name="uni2713" width="644" lsb="-6"/>
+    <mtx name="uni2713" width="1000" lsb="190"/>
     <mtx name="uni271A" width="1000" lsb="80"/>
     <mtx name="uni273D" width="1000" lsb="190"/>
     <mtx name="uni273F" width="1000" lsb="17"/>
@@ -8034,7 +8034,7 @@
     <mtx name="uni2B06" width="1000" lsb="159"/>
     <mtx name="uni2B07" width="1000" lsb="159"/>
     <mtx name="uni2B1A" width="1000" lsb="50"/>
-    <mtx name="uni2C71" width="477" lsb="13"/>
+    <mtx name="uni2C71" width="500" lsb="44"/>
     <mtx name="uni2E80" width="1000" lsb="273"/>
     <mtx name="uni2E81" width="1000" lsb="49"/>
     <mtx name="uni2E82" width="1000" lsb="116"/>
@@ -21727,10 +21727,10 @@
     <mtx name="uni9FC4" width="1000" lsb="46"/>
     <mtx name="uni9FC6" width="1000" lsb="26"/>
     <mtx name="uni9FCC" width="1000" lsb="48"/>
-    <mtx name="uniA71B" width="442" lsb="31"/>
-    <mtx name="uniA71C" width="442" lsb="31"/>
-    <mtx name="uniA7B5" width="591" lsb="105"/>
-    <mtx name="uniAB53" width="490" lsb="20"/>
+    <mtx name="uniA71B" width="500" lsb="122"/>
+    <mtx name="uniA71C" width="500" lsb="122"/>
+    <mtx name="uniA7B5" width="500" lsb="64"/>
+    <mtx name="uniAB53" width="500" lsb="49"/>
     <mtx name="uniE000" width="1000" lsb="160"/>
     <mtx name="uniE001" width="1000" lsb="120"/>
     <mtx name="uniE002" width="551" lsb="75"/>
@@ -21842,11 +21842,11 @@
     <mtx name="uniFA6B" width="1000" lsb="53"/>
     <mtx name="uniFA6C" width="1000" lsb="50"/>
     <mtx name="uniFA6D" width="1000" lsb="33"/>
-    <mtx name="uniFB00" width="566" lsb="37"/>
-    <mtx name="uniFB01" width="524" lsb="37"/>
-    <mtx name="uniFB02" width="533" lsb="37"/>
-    <mtx name="uniFB03" width="811" lsb="37"/>
-    <mtx name="uniFB04" width="820" lsb="37"/>
+    <mtx name="uniFB00" width="500" lsb="51"/>
+    <mtx name="uniFB01" width="500" lsb="38"/>
+    <mtx name="uniFB02" width="500" lsb="38"/>
+    <mtx name="uniFB03" width="500" lsb="28"/>
+    <mtx name="uniFB04" width="500" lsb="28"/>
     <mtx name="uniFDD0" width="1000" lsb="0"/>
     <mtx name="uniFDD1" width="1000" lsb="0"/>
     <mtx name="uniFDD2" width="1000" lsb="0"/>
@@ -22049,29 +22049,29 @@
     <mtx name="uniFFFB" width="1000" lsb="0"/>
     <mtx name="union" width="1000" lsb="177"/>
     <mtx name="universal" width="1000" lsb="115"/>
-    <mtx name="uogonek" width="578" lsb="96"/>
+    <mtx name="uogonek" width="500" lsb="64"/>
     <mtx name="upblock" width="1000" lsb="0"/>
     <mtx name="upsilon" width="1000" lsb="310"/>
     <mtx name="upsilondieresis" width="1000" lsb="310"/>
     <mtx name="upsilondieresistonos" width="1000" lsb="310"/>
     <mtx name="upsilontonos" width="1000" lsb="310"/>
-    <mtx name="uring" width="578" lsb="96"/>
-    <mtx name="utilde" width="578" lsb="96"/>
-    <mtx name="v" width="466" lsb="13"/>
-    <mtx name="w" width="741" lsb="26"/>
-    <mtx name="wcircumflex" width="741" lsb="26"/>
-    <mtx name="x" width="433" lsb="15"/>
+    <mtx name="uring" width="500" lsb="64"/>
+    <mtx name="utilde" width="500" lsb="64"/>
+    <mtx name="v" width="500" lsb="44"/>
+    <mtx name="w" width="500" lsb="35"/>
+    <mtx name="wcircumflex" width="500" lsb="35"/>
+    <mtx name="x" width="500" lsb="54"/>
     <mtx name="xi" width="1000" lsb="321"/>
-    <mtx name="y" width="468" lsb="13"/>
-    <mtx name="yacute" width="468" lsb="13"/>
-    <mtx name="ycircumflex" width="468" lsb="13"/>
-    <mtx name="ydieresis" width="468" lsb="13"/>
-    <mtx name="yen" width="520" lsb="35"/>
-    <mtx name="z" width="437" lsb="29"/>
-    <mtx name="zacute" width="437" lsb="29"/>
-    <mtx name="zcaron" width="437" lsb="29"/>
-    <mtx name="zdotaccent" width="437" lsb="29"/>
-    <mtx name="zero" width="520" lsb="55"/>
+    <mtx name="y" width="500" lsb="51"/>
+    <mtx name="yacute" width="500" lsb="51"/>
+    <mtx name="ycircumflex" width="500" lsb="51"/>
+    <mtx name="ydieresis" width="500" lsb="51"/>
+    <mtx name="yen" width="500" lsb="46"/>
+    <mtx name="z" width="500" lsb="64"/>
+    <mtx name="zacute" width="500" lsb="64"/>
+    <mtx name="zcaron" width="500" lsb="64"/>
+    <mtx name="zdotaccent" width="500" lsb="64"/>
+    <mtx name="zero" width="500" lsb="56"/>
     <mtx name="zeta" width="1000" lsb="343"/>
   </hmtx>
 

@@ -332,12 +332,12 @@
     <mtx name="glyph00215" height="1000" tsb="280"/>
     <mtx name="glyph00230" height="1000" tsb="140"/>
     <mtx name="glyph00232" height="1000" tsb="143"/>
-    <mtx name="glyph00233" height="1000" tsb="880"/>
+    <mtx name="glyph00233" height="1000" tsb="878"/>
     <mtx name="glyph00234" height="1000" tsb="166"/>
     <mtx name="glyph00235" height="1000" tsb="56"/>
     <mtx name="glyph00236" height="1000" tsb="164"/>
     <mtx name="glyph00237" height="1000" tsb="142"/>
-    <mtx name="glyph00238" height="1000" tsb="880"/>
+    <mtx name="glyph00238" height="1000" tsb="142"/>
     <mtx name="glyph00239" height="1000" tsb="78"/>
     <mtx name="glyph00240" height="1000" tsb="78"/>
     <mtx name="glyph00241" height="1000" tsb="97"/>
@@ -394,7 +394,7 @@
     <mtx name="glyph00292" height="1000" tsb="102"/>
     <mtx name="glyph00293" height="1000" tsb="144"/>
     <mtx name="glyph00294" height="1000" tsb="970"/>
-    <mtx name="glyph00295" height="1000" tsb="880"/>
+    <mtx name="glyph00295" height="1000" tsb="588"/>
     <mtx name="glyph00296" height="1000" tsb="341"/>
     <mtx name="glyph00297" height="1000" tsb="116"/>
     <mtx name="glyph00298" height="1000" tsb="341"/>
@@ -423,12 +423,12 @@
     <mtx name="glyph00321" height="1000" tsb="354"/>
     <mtx name="glyph00322" height="1000" tsb="102"/>
     <mtx name="glyph00324" height="1000" tsb="102"/>
-    <mtx name="glyph00325" height="1000" tsb="880"/>
-    <mtx name="glyph00326" height="1000" tsb="880"/>
+    <mtx name="glyph00325" height="1000" tsb="59"/>
+    <mtx name="glyph00326" height="1000" tsb="179"/>
     <mtx name="glyph00390" height="1000" tsb="102"/>
-    <mtx name="glyph00391" height="1000" tsb="880"/>
-    <mtx name="glyph00392" height="1000" tsb="880"/>
-    <mtx name="glyph00393" height="1000" tsb="880"/>
+    <mtx name="glyph00391" height="1000" tsb="970"/>
+    <mtx name="glyph00392" height="1000" tsb="216"/>
+    <mtx name="glyph00393" height="1000" tsb="588"/>
     <mtx name="glyph00394" height="1000" tsb="880"/>
     <mtx name="glyph00395" height="1000" tsb="880"/>
     <mtx name="glyph00396" height="1000" tsb="880"/>

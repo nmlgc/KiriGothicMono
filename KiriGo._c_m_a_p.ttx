@@ -328,7 +328,7 @@
       <map code="0x1c0" name="uni01C0"/><!-- LATIN LETTER DENTAL CLICK -->
       <map code="0x1c1" name="uni01C1"/><!-- LATIN LETTER LATERAL CLICK -->
       <map code="0x1c2" name="uni01C2"/><!-- LATIN LETTER ALVEOLAR CLICK -->
-      <map code="0x1c3" name="exclam"/><!-- LATIN LETTER RETROFLEX CLICK -->
+      <map code="0x1c3" name="glyph00238"/><!-- LATIN LETTER RETROFLEX CLICK -->
       <map code="0x1cd" name="uni01CD"/><!-- LATIN CAPITAL LETTER A WITH CARON -->
       <map code="0x1ce" name="uni01CE"/><!-- LATIN SMALL LETTER A WITH CARON -->
       <map code="0x1cf" name="uni01CF"/><!-- LATIN CAPITAL LETTER I WITH CARON -->
@@ -430,9 +430,9 @@
       <map code="0x2c6" name="circumflex"/><!-- MODIFIER LETTER CIRCUMFLEX ACCENT -->
       <map code="0x2c7" name="caron"/><!-- CARON -->
       <map code="0x2c8" name="uni02C8"/><!-- MODIFIER LETTER VERTICAL LINE -->
-      <map code="0x2c9" name="macron"/><!-- MODIFIER LETTER MACRON -->
+      <map code="0x2c9" name="glyph00326"/><!-- MODIFIER LETTER MACRON -->
       <map code="0x2ca" name="uni02CA"/><!-- MODIFIER LETTER ACUTE ACCENT -->
-      <map code="0x2cb" name="grave"/><!-- MODIFIER LETTER GRAVE ACCENT -->
+      <map code="0x2cb" name="glyph00325"/><!-- MODIFIER LETTER GRAVE ACCENT -->
       <map code="0x2cc" name="uni02CC"/><!-- MODIFIER LETTER LOW VERTICAL LINE -->
       <map code="0x2d0" name="uni02D0"/><!-- MODIFIER LETTER TRIANGULAR COLON -->
       <map code="0x2d1" name="uni02D1"/><!-- MODIFIER LETTER HALF TRIANGULAR COLON -->
@@ -456,7 +456,7 @@
       <map code="0x302" name="uni0302"/><!-- COMBINING CIRCUMFLEX ACCENT -->
       <map code="0x303" name="tildecomb"/><!-- COMBINING TILDE -->
       <map code="0x304" name="uni0304"/><!-- COMBINING MACRON -->
-      <map code="0x305" name="uni0305"/><!-- COMBINING OVERLINE -->
+      <map code="0x305" name="glyph00392"/><!-- COMBINING OVERLINE -->
       <map code="0x306" name="uni0306"/><!-- COMBINING BREVE -->
       <map code="0x307" name="uni0307"/><!-- COMBINING DOT ABOVE -->
       <map code="0x308" name="uni0308"/><!-- COMBINING DIAERESIS -->
@@ -474,16 +474,16 @@
       <map code="0x320" name="uni0320"/><!-- COMBINING MINUS SIGN BELOW -->
       <map code="0x324" name="uni0324"/><!-- COMBINING DIAERESIS BELOW -->
       <map code="0x325" name="uni0325"/><!-- COMBINING RING BELOW -->
-      <map code="0x327" name="cedilla"/><!-- COMBINING CEDILLA -->
+      <map code="0x327" name="glyph00233"/><!-- COMBINING CEDILLA -->
       <map code="0x328" name="uni0328"/><!-- COMBINING OGONEK -->
       <map code="0x329" name="uni0329"/><!-- COMBINING VERTICAL LINE BELOW -->
       <map code="0x32a" name="uni032A"/><!-- COMBINING BRIDGE BELOW -->
       <map code="0x32c" name="uni032C"/><!-- COMBINING CARON BELOW -->
       <map code="0x32f" name="uni032F"/><!-- COMBINING INVERTED BREVE BELOW -->
       <map code="0x330" name="uni0330"/><!-- COMBINING TILDE BELOW -->
-      <map code="0x332" name="underscore"/><!-- COMBINING LOW LINE -->
+      <map code="0x332" name="glyph00391"/><!-- COMBINING LOW LINE -->
       <map code="0x334" name="uni0334"/><!-- COMBINING TILDE OVERLAY -->
-      <map code="0x336" name="uni0336"/><!-- COMBINING LONG STROKE OVERLAY -->
+      <map code="0x336" name="glyph00393"/><!-- COMBINING LONG STROKE OVERLAY -->
       <map code="0x339" name="uni0339"/><!-- COMBINING RIGHT HALF RING BELOW -->
       <map code="0x33a" name="uni033A"/><!-- COMBINING INVERTED BRIDGE BELOW -->
       <map code="0x33b" name="uni033B"/><!-- COMBINING SQUARE BELOW -->
@@ -670,7 +670,7 @@
       <map code="0x2010" name="uni2010"/><!-- HYPHEN -->
       <map code="0x2011" name="uni2010"/><!-- NON-BREAKING HYPHEN -->
       <map code="0x2012" name="figuredash"/><!-- FIGURE DASH -->
-      <map code="0x2013" name="figuredash"/><!-- EN DASH -->
+      <map code="0x2013" name="glyph00295"/><!-- EN DASH -->
       <map code="0x2014" name="uni0336"/><!-- EM DASH -->
       <map code="0x2015" name="uni2015"/><!-- HORIZONTAL BAR -->
       <map code="0x2016" name="uni2016"/><!-- DOUBLE VERTICAL LINE -->
@@ -15888,7 +15888,7 @@
       <map code="0xfffa" name="uniFFFA"/><!-- INTERLINEAR ANNOTATION SEPARATOR -->
       <map code="0xfffb" name="uniFFFB"/><!-- INTERLINEAR ANNOTATION TERMINATOR -->
     </cmap_format_4>
-    <cmap_format_12 platformID="0" platEncID="4" format="12" reserved="0" length="171328" language="0" nGroups="14276">
+    <cmap_format_12 platformID="0" platEncID="4" format="12" reserved="0" length="171304" language="0" nGroups="14274">
       <map code="0x20" name="space"/><!-- SPACE -->
       <map code="0x21" name="exclam"/><!-- EXCLAMATION MARK -->
       <map code="0x22" name="quotedbl"/><!-- QUOTATION MARK -->
@@ -16213,7 +16213,7 @@
       <map code="0x1c0" name="uni01C0"/><!-- LATIN LETTER DENTAL CLICK -->
       <map code="0x1c1" name="uni01C1"/><!-- LATIN LETTER LATERAL CLICK -->
       <map code="0x1c2" name="uni01C2"/><!-- LATIN LETTER ALVEOLAR CLICK -->
-      <map code="0x1c3" name="exclam"/><!-- LATIN LETTER RETROFLEX CLICK -->
+      <map code="0x1c3" name="glyph00238"/><!-- LATIN LETTER RETROFLEX CLICK -->
       <map code="0x1cd" name="uni01CD"/><!-- LATIN CAPITAL LETTER A WITH CARON -->
       <map code="0x1ce" name="uni01CE"/><!-- LATIN SMALL LETTER A WITH CARON -->
       <map code="0x1cf" name="uni01CF"/><!-- LATIN CAPITAL LETTER I WITH CARON -->
@@ -16315,9 +16315,9 @@
       <map code="0x2c6" name="circumflex"/><!-- MODIFIER LETTER CIRCUMFLEX ACCENT -->
       <map code="0x2c7" name="caron"/><!-- CARON -->
       <map code="0x2c8" name="uni02C8"/><!-- MODIFIER LETTER VERTICAL LINE -->
-      <map code="0x2c9" name="macron"/><!-- MODIFIER LETTER MACRON -->
+      <map code="0x2c9" name="glyph00326"/><!-- MODIFIER LETTER MACRON -->
       <map code="0x2ca" name="uni02CA"/><!-- MODIFIER LETTER ACUTE ACCENT -->
-      <map code="0x2cb" name="grave"/><!-- MODIFIER LETTER GRAVE ACCENT -->
+      <map code="0x2cb" name="glyph00325"/><!-- MODIFIER LETTER GRAVE ACCENT -->
       <map code="0x2cc" name="uni02CC"/><!-- MODIFIER LETTER LOW VERTICAL LINE -->
       <map code="0x2d0" name="uni02D0"/><!-- MODIFIER LETTER TRIANGULAR COLON -->
       <map code="0x2d1" name="uni02D1"/><!-- MODIFIER LETTER HALF TRIANGULAR COLON -->
@@ -16341,7 +16341,7 @@
       <map code="0x302" name="uni0302"/><!-- COMBINING CIRCUMFLEX ACCENT -->
       <map code="0x303" name="tildecomb"/><!-- COMBINING TILDE -->
       <map code="0x304" name="uni0304"/><!-- COMBINING MACRON -->
-      <map code="0x305" name="uni0305"/><!-- COMBINING OVERLINE -->
+      <map code="0x305" name="glyph00392"/><!-- COMBINING OVERLINE -->
       <map code="0x306" name="uni0306"/><!-- COMBINING BREVE -->
       <map code="0x307" name="uni0307"/><!-- COMBINING DOT ABOVE -->
       <map code="0x308" name="uni0308"/><!-- COMBINING DIAERESIS -->
@@ -16359,16 +16359,16 @@
       <map code="0x320" name="uni0320"/><!-- COMBINING MINUS SIGN BELOW -->
       <map code="0x324" name="uni0324"/><!-- COMBINING DIAERESIS BELOW -->
       <map code="0x325" name="uni0325"/><!-- COMBINING RING BELOW -->
-      <map code="0x327" name="cedilla"/><!-- COMBINING CEDILLA -->
+      <map code="0x327" name="glyph00233"/><!-- COMBINING CEDILLA -->
       <map code="0x328" name="uni0328"/><!-- COMBINING OGONEK -->
       <map code="0x329" name="uni0329"/><!-- COMBINING VERTICAL LINE BELOW -->
       <map code="0x32a" name="uni032A"/><!-- COMBINING BRIDGE BELOW -->
       <map code="0x32c" name="uni032C"/><!-- COMBINING CARON BELOW -->
       <map code="0x32f" name="uni032F"/><!-- COMBINING INVERTED BREVE BELOW -->
       <map code="0x330" name="uni0330"/><!-- COMBINING TILDE BELOW -->
-      <map code="0x332" name="underscore"/><!-- COMBINING LOW LINE -->
+      <map code="0x332" name="glyph00391"/><!-- COMBINING LOW LINE -->
       <map code="0x334" name="uni0334"/><!-- COMBINING TILDE OVERLAY -->
-      <map code="0x336" name="uni0336"/><!-- COMBINING LONG STROKE OVERLAY -->
+      <map code="0x336" name="glyph00393"/><!-- COMBINING LONG STROKE OVERLAY -->
       <map code="0x339" name="uni0339"/><!-- COMBINING RIGHT HALF RING BELOW -->
       <map code="0x33a" name="uni033A"/><!-- COMBINING INVERTED BRIDGE BELOW -->
       <map code="0x33b" name="uni033B"/><!-- COMBINING SQUARE BELOW -->
@@ -16555,7 +16555,7 @@
       <map code="0x2010" name="uni2010"/><!-- HYPHEN -->
       <map code="0x2011" name="uni2010"/><!-- NON-BREAKING HYPHEN -->
       <map code="0x2012" name="figuredash"/><!-- FIGURE DASH -->
-      <map code="0x2013" name="figuredash"/><!-- EN DASH -->
+      <map code="0x2013" name="glyph00295"/><!-- EN DASH -->
       <map code="0x2014" name="uni0336"/><!-- EM DASH -->
       <map code="0x2015" name="uni2015"/><!-- HORIZONTAL BAR -->
       <map code="0x2016" name="uni2016"/><!-- DOUBLE VERTICAL LINE -->
@@ -55557,7 +55557,7 @@
       <map code="0x1c0" name="uni01C0"/><!-- LATIN LETTER DENTAL CLICK -->
       <map code="0x1c1" name="uni01C1"/><!-- LATIN LETTER LATERAL CLICK -->
       <map code="0x1c2" name="uni01C2"/><!-- LATIN LETTER ALVEOLAR CLICK -->
-      <map code="0x1c3" name="exclam"/><!-- LATIN LETTER RETROFLEX CLICK -->
+      <map code="0x1c3" name="glyph00238"/><!-- LATIN LETTER RETROFLEX CLICK -->
       <map code="0x1cd" name="uni01CD"/><!-- LATIN CAPITAL LETTER A WITH CARON -->
       <map code="0x1ce" name="uni01CE"/><!-- LATIN SMALL LETTER A WITH CARON -->
       <map code="0x1cf" name="uni01CF"/><!-- LATIN CAPITAL LETTER I WITH CARON -->
@@ -55659,9 +55659,9 @@
       <map code="0x2c6" name="circumflex"/><!-- MODIFIER LETTER CIRCUMFLEX ACCENT -->
       <map code="0x2c7" name="caron"/><!-- CARON -->
       <map code="0x2c8" name="uni02C8"/><!-- MODIFIER LETTER VERTICAL LINE -->
-      <map code="0x2c9" name="macron"/><!-- MODIFIER LETTER MACRON -->
+      <map code="0x2c9" name="glyph00326"/><!-- MODIFIER LETTER MACRON -->
       <map code="0x2ca" name="uni02CA"/><!-- MODIFIER LETTER ACUTE ACCENT -->
-      <map code="0x2cb" name="grave"/><!-- MODIFIER LETTER GRAVE ACCENT -->
+      <map code="0x2cb" name="glyph00325"/><!-- MODIFIER LETTER GRAVE ACCENT -->
       <map code="0x2cc" name="uni02CC"/><!-- MODIFIER LETTER LOW VERTICAL LINE -->
       <map code="0x2d0" name="uni02D0"/><!-- MODIFIER LETTER TRIANGULAR COLON -->
       <map code="0x2d1" name="uni02D1"/><!-- MODIFIER LETTER HALF TRIANGULAR COLON -->
@@ -55685,7 +55685,7 @@
       <map code="0x302" name="uni0302"/><!-- COMBINING CIRCUMFLEX ACCENT -->
       <map code="0x303" name="tildecomb"/><!-- COMBINING TILDE -->
       <map code="0x304" name="uni0304"/><!-- COMBINING MACRON -->
-      <map code="0x305" name="uni0305"/><!-- COMBINING OVERLINE -->
+      <map code="0x305" name="glyph00392"/><!-- COMBINING OVERLINE -->
       <map code="0x306" name="uni0306"/><!-- COMBINING BREVE -->
       <map code="0x307" name="uni0307"/><!-- COMBINING DOT ABOVE -->
       <map code="0x308" name="uni0308"/><!-- COMBINING DIAERESIS -->
@@ -55703,16 +55703,16 @@
       <map code="0x320" name="uni0320"/><!-- COMBINING MINUS SIGN BELOW -->
       <map code="0x324" name="uni0324"/><!-- COMBINING DIAERESIS BELOW -->
       <map code="0x325" name="uni0325"/><!-- COMBINING RING BELOW -->
-      <map code="0x327" name="cedilla"/><!-- COMBINING CEDILLA -->
+      <map code="0x327" name="glyph00233"/><!-- COMBINING CEDILLA -->
       <map code="0x328" name="uni0328"/><!-- COMBINING OGONEK -->
       <map code="0x329" name="uni0329"/><!-- COMBINING VERTICAL LINE BELOW -->
       <map code="0x32a" name="uni032A"/><!-- COMBINING BRIDGE BELOW -->
       <map code="0x32c" name="uni032C"/><!-- COMBINING CARON BELOW -->
       <map code="0x32f" name="uni032F"/><!-- COMBINING INVERTED BREVE BELOW -->
       <map code="0x330" name="uni0330"/><!-- COMBINING TILDE BELOW -->
-      <map code="0x332" name="underscore"/><!-- COMBINING LOW LINE -->
+      <map code="0x332" name="glyph00391"/><!-- COMBINING LOW LINE -->
       <map code="0x334" name="uni0334"/><!-- COMBINING TILDE OVERLAY -->
-      <map code="0x336" name="uni0336"/><!-- COMBINING LONG STROKE OVERLAY -->
+      <map code="0x336" name="glyph00393"/><!-- COMBINING LONG STROKE OVERLAY -->
       <map code="0x339" name="uni0339"/><!-- COMBINING RIGHT HALF RING BELOW -->
       <map code="0x33a" name="uni033A"/><!-- COMBINING INVERTED BRIDGE BELOW -->
       <map code="0x33b" name="uni033B"/><!-- COMBINING SQUARE BELOW -->
@@ -55899,7 +55899,7 @@
       <map code="0x2010" name="uni2010"/><!-- HYPHEN -->
       <map code="0x2011" name="uni2010"/><!-- NON-BREAKING HYPHEN -->
       <map code="0x2012" name="figuredash"/><!-- FIGURE DASH -->
-      <map code="0x2013" name="figuredash"/><!-- EN DASH -->
+      <map code="0x2013" name="glyph00295"/><!-- EN DASH -->
       <map code="0x2014" name="uni0336"/><!-- EM DASH -->
       <map code="0x2015" name="uni2015"/><!-- HORIZONTAL BAR -->
       <map code="0x2016" name="uni2016"/><!-- DOUBLE VERTICAL LINE -->
@@ -71117,7 +71117,7 @@
       <map code="0xfffa" name="uniFFFA"/><!-- INTERLINEAR ANNOTATION SEPARATOR -->
       <map code="0xfffb" name="uniFFFB"/><!-- INTERLINEAR ANNOTATION TERMINATOR -->
     </cmap_format_4>
-    <cmap_format_12 platformID="3" platEncID="10" format="12" reserved="0" length="171328" language="0" nGroups="14276">
+    <cmap_format_12 platformID="3" platEncID="10" format="12" reserved="0" length="171304" language="0" nGroups="14274">
       <map code="0x20" name="space"/><!-- SPACE -->
       <map code="0x21" name="exclam"/><!-- EXCLAMATION MARK -->
       <map code="0x22" name="quotedbl"/><!-- QUOTATION MARK -->
@@ -71442,7 +71442,7 @@
       <map code="0x1c0" name="uni01C0"/><!-- LATIN LETTER DENTAL CLICK -->
       <map code="0x1c1" name="uni01C1"/><!-- LATIN LETTER LATERAL CLICK -->
       <map code="0x1c2" name="uni01C2"/><!-- LATIN LETTER ALVEOLAR CLICK -->
-      <map code="0x1c3" name="exclam"/><!-- LATIN LETTER RETROFLEX CLICK -->
+      <map code="0x1c3" name="glyph00238"/><!-- LATIN LETTER RETROFLEX CLICK -->
       <map code="0x1cd" name="uni01CD"/><!-- LATIN CAPITAL LETTER A WITH CARON -->
       <map code="0x1ce" name="uni01CE"/><!-- LATIN SMALL LETTER A WITH CARON -->
       <map code="0x1cf" name="uni01CF"/><!-- LATIN CAPITAL LETTER I WITH CARON -->
@@ -71544,9 +71544,9 @@
       <map code="0x2c6" name="circumflex"/><!-- MODIFIER LETTER CIRCUMFLEX ACCENT -->
       <map code="0x2c7" name="caron"/><!-- CARON -->
       <map code="0x2c8" name="uni02C8"/><!-- MODIFIER LETTER VERTICAL LINE -->
-      <map code="0x2c9" name="macron"/><!-- MODIFIER LETTER MACRON -->
+      <map code="0x2c9" name="glyph00326"/><!-- MODIFIER LETTER MACRON -->
       <map code="0x2ca" name="uni02CA"/><!-- MODIFIER LETTER ACUTE ACCENT -->
-      <map code="0x2cb" name="grave"/><!-- MODIFIER LETTER GRAVE ACCENT -->
+      <map code="0x2cb" name="glyph00325"/><!-- MODIFIER LETTER GRAVE ACCENT -->
       <map code="0x2cc" name="uni02CC"/><!-- MODIFIER LETTER LOW VERTICAL LINE -->
       <map code="0x2d0" name="uni02D0"/><!-- MODIFIER LETTER TRIANGULAR COLON -->
       <map code="0x2d1" name="uni02D1"/><!-- MODIFIER LETTER HALF TRIANGULAR COLON -->
@@ -71570,7 +71570,7 @@
       <map code="0x302" name="uni0302"/><!-- COMBINING CIRCUMFLEX ACCENT -->
       <map code="0x303" name="tildecomb"/><!-- COMBINING TILDE -->
       <map code="0x304" name="uni0304"/><!-- COMBINING MACRON -->
-      <map code="0x305" name="uni0305"/><!-- COMBINING OVERLINE -->
+      <map code="0x305" name="glyph00392"/><!-- COMBINING OVERLINE -->
       <map code="0x306" name="uni0306"/><!-- COMBINING BREVE -->
       <map code="0x307" name="uni0307"/><!-- COMBINING DOT ABOVE -->
       <map code="0x308" name="uni0308"/><!-- COMBINING DIAERESIS -->
@@ -71588,16 +71588,16 @@
       <map code="0x320" name="uni0320"/><!-- COMBINING MINUS SIGN BELOW -->
       <map code="0x324" name="uni0324"/><!-- COMBINING DIAERESIS BELOW -->
       <map code="0x325" name="uni0325"/><!-- COMBINING RING BELOW -->
-      <map code="0x327" name="cedilla"/><!-- COMBINING CEDILLA -->
+      <map code="0x327" name="glyph00233"/><!-- COMBINING CEDILLA -->
       <map code="0x328" name="uni0328"/><!-- COMBINING OGONEK -->
       <map code="0x329" name="uni0329"/><!-- COMBINING VERTICAL LINE BELOW -->
       <map code="0x32a" name="uni032A"/><!-- COMBINING BRIDGE BELOW -->
       <map code="0x32c" name="uni032C"/><!-- COMBINING CARON BELOW -->
       <map code="0x32f" name="uni032F"/><!-- COMBINING INVERTED BREVE BELOW -->
       <map code="0x330" name="uni0330"/><!-- COMBINING TILDE BELOW -->
-      <map code="0x332" name="underscore"/><!-- COMBINING LOW LINE -->
+      <map code="0x332" name="glyph00391"/><!-- COMBINING LOW LINE -->
       <map code="0x334" name="uni0334"/><!-- COMBINING TILDE OVERLAY -->
-      <map code="0x336" name="uni0336"/><!-- COMBINING LONG STROKE OVERLAY -->
+      <map code="0x336" name="glyph00393"/><!-- COMBINING LONG STROKE OVERLAY -->
       <map code="0x339" name="uni0339"/><!-- COMBINING RIGHT HALF RING BELOW -->
       <map code="0x33a" name="uni033A"/><!-- COMBINING INVERTED BRIDGE BELOW -->
       <map code="0x33b" name="uni033B"/><!-- COMBINING SQUARE BELOW -->
@@ -71784,7 +71784,7 @@
       <map code="0x2010" name="uni2010"/><!-- HYPHEN -->
       <map code="0x2011" name="uni2010"/><!-- NON-BREAKING HYPHEN -->
       <map code="0x2012" name="figuredash"/><!-- FIGURE DASH -->
-      <map code="0x2013" name="figuredash"/><!-- EN DASH -->
+      <map code="0x2013" name="glyph00295"/><!-- EN DASH -->
       <map code="0x2014" name="uni0336"/><!-- EM DASH -->
       <map code="0x2015" name="uni2015"/><!-- HORIZONTAL BAR -->
       <map code="0x2016" name="uni2016"/><!-- DOUBLE VERTICAL LINE -->

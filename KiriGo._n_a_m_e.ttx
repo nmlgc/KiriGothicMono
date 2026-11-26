@@ -6,6 +6,7 @@
     <namerecord nameID="0" platformID="3" platEncID="1" langID="0x409">
       © 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.&#13;
 Copyright © 2014-2021 akenotsuki.com/eyeben/fonts/.&#13;
+Latin glyphs and symbols taken from Iosevka; Copyright (c) 2015-2025, Renzhi Li (aka. Belleve Invis, belleve@typeof.net).
 Copyright (c) 2026, Nmlgc (https://github.com/nmlgc).
     </namerecord>
 
@@ -54,14 +55,17 @@ https://github.com/nmlgc
     <!-- Designer -->
     <namerecord nameID="9" platformID="3" platEncID="1" langID="0x409">
       Ryoko NISHIZUKA 西塚涼子 (kana, bopomofo &amp; ideographs); Paul D. Hunt (Latin, Greek &amp; Cyrillic);&#13;
-akenotsuki.com/eyeben/fonts/ (U+1B000, U+1B001 and modifications to hiragana KI and SA)
+akenotsuki.com/eyeben/fonts/ (U+1B000, U+1B001 and modifications to hiragana KI and SA)&#13;
+Belleve Invis (Iosevka glyphs)&#13;
+Nmlgc (additional fixes)
     </namerecord>
 
     <!-- Description -->
     <namerecord nameID="10" platformID="3" platEncID="1" langID="0x409">
       Authors:&#13;
 Dr. Ken Lunde (project architect, glyph set definition &amp; overall production); Masataka HATTORI 服部正貴 (production &amp; ideograph elements); Zachary Quinn Scheuren (Variable font and overall production)&#13;
-akenotsuki.com/eyeben/fonts/ (addition of kana glyphs and modifications to hiragana KI and SA)
+akenotsuki.com/eyeben/fonts/ (addition of kana glyphs and modifications to hiragana KI and SA)&#13;
+Belleve Invis (Iosevka glyphs)
     </namerecord>
 
     <!-- Vendor URL -->
