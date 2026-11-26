@@ -6488,7 +6488,7 @@
     <mtx name="macron" width="586" lsb="160"/>
     <mtx name="male" width="1000" lsb="121"/>
     <mtx name="minus" width="324" lsb="44"/>
-    <mtx name="minute" width="230" lsb="90"/>
+    <mtx name="minute" width="1000" lsb="90"/>
     <mtx name="mu" width="591" lsb="105"/>
     <mtx name="multiply" width="1000" lsb="185"/>
     <mtx name="musicalnote" width="1000" lsb="250"/>
@@ -6572,7 +6572,7 @@
     <mtx name="scaron" width="441" lsb="37"/>
     <mtx name="scedilla" width="441" lsb="37"/>
     <mtx name="scircumflex" width="441" lsb="37"/>
-    <mtx name="second" width="373" lsb="90"/>
+    <mtx name="second" width="1000" lsb="90"/>
     <mtx name="section" width="1000" lsb="289"/>
     <mtx name="semicolon" width="230" lsb="53"/>
     <mtx name="seven" width="520" lsb="48"/>
