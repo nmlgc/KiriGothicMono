@@ -674,11 +674,11 @@
       <map code="0x2014" name="uni0336"/><!-- EM DASH -->
       <map code="0x2015" name="uni2015"/><!-- HORIZONTAL BAR -->
       <map code="0x2016" name="uni2016"/><!-- DOUBLE VERTICAL LINE -->
-      <map code="0x2018" name="uni02BB"/><!-- LEFT SINGLE QUOTATION MARK -->
-      <map code="0x2019" name="uni02BC"/><!-- RIGHT SINGLE QUOTATION MARK -->
+      <map code="0x2018" name="glyph00670"/><!-- LEFT SINGLE QUOTATION MARK -->
+      <map code="0x2019" name="glyph00671"/><!-- RIGHT SINGLE QUOTATION MARK -->
       <map code="0x201a" name="quotesinglbase"/><!-- SINGLE LOW-9 QUOTATION MARK -->
-      <map code="0x201c" name="quotedblleft"/><!-- LEFT DOUBLE QUOTATION MARK -->
-      <map code="0x201d" name="quotedblright"/><!-- RIGHT DOUBLE QUOTATION MARK -->
+      <map code="0x201c" name="glyph00672"/><!-- LEFT DOUBLE QUOTATION MARK -->
+      <map code="0x201d" name="glyph00673"/><!-- RIGHT DOUBLE QUOTATION MARK -->
       <map code="0x201e" name="quotedblbase"/><!-- DOUBLE LOW-9 QUOTATION MARK -->
       <map code="0x2020" name="dagger"/><!-- DAGGER -->
       <map code="0x2021" name="daggerdbl"/><!-- DOUBLE DAGGER -->
@@ -16559,11 +16559,11 @@
       <map code="0x2014" name="uni0336"/><!-- EM DASH -->
       <map code="0x2015" name="uni2015"/><!-- HORIZONTAL BAR -->
       <map code="0x2016" name="uni2016"/><!-- DOUBLE VERTICAL LINE -->
-      <map code="0x2018" name="uni02BB"/><!-- LEFT SINGLE QUOTATION MARK -->
-      <map code="0x2019" name="uni02BC"/><!-- RIGHT SINGLE QUOTATION MARK -->
+      <map code="0x2018" name="glyph00670"/><!-- LEFT SINGLE QUOTATION MARK -->
+      <map code="0x2019" name="glyph00671"/><!-- RIGHT SINGLE QUOTATION MARK -->
       <map code="0x201a" name="quotesinglbase"/><!-- SINGLE LOW-9 QUOTATION MARK -->
-      <map code="0x201c" name="quotedblleft"/><!-- LEFT DOUBLE QUOTATION MARK -->
-      <map code="0x201d" name="quotedblright"/><!-- RIGHT DOUBLE QUOTATION MARK -->
+      <map code="0x201c" name="glyph00672"/><!-- LEFT DOUBLE QUOTATION MARK -->
+      <map code="0x201d" name="glyph00673"/><!-- RIGHT DOUBLE QUOTATION MARK -->
       <map code="0x201e" name="quotedblbase"/><!-- DOUBLE LOW-9 QUOTATION MARK -->
       <map code="0x2020" name="dagger"/><!-- DAGGER -->
       <map code="0x2021" name="daggerdbl"/><!-- DOUBLE DAGGER -->
@@ -55903,11 +55903,11 @@
       <map code="0x2014" name="uni0336"/><!-- EM DASH -->
       <map code="0x2015" name="uni2015"/><!-- HORIZONTAL BAR -->
       <map code="0x2016" name="uni2016"/><!-- DOUBLE VERTICAL LINE -->
-      <map code="0x2018" name="uni02BB"/><!-- LEFT SINGLE QUOTATION MARK -->
-      <map code="0x2019" name="uni02BC"/><!-- RIGHT SINGLE QUOTATION MARK -->
+      <map code="0x2018" name="glyph00670"/><!-- LEFT SINGLE QUOTATION MARK -->
+      <map code="0x2019" name="glyph00671"/><!-- RIGHT SINGLE QUOTATION MARK -->
       <map code="0x201a" name="quotesinglbase"/><!-- SINGLE LOW-9 QUOTATION MARK -->
-      <map code="0x201c" name="quotedblleft"/><!-- LEFT DOUBLE QUOTATION MARK -->
-      <map code="0x201d" name="quotedblright"/><!-- RIGHT DOUBLE QUOTATION MARK -->
+      <map code="0x201c" name="glyph00672"/><!-- LEFT DOUBLE QUOTATION MARK -->
+      <map code="0x201d" name="glyph00673"/><!-- RIGHT DOUBLE QUOTATION MARK -->
       <map code="0x201e" name="quotedblbase"/><!-- DOUBLE LOW-9 QUOTATION MARK -->
       <map code="0x2020" name="dagger"/><!-- DAGGER -->
       <map code="0x2021" name="daggerdbl"/><!-- DOUBLE DAGGER -->
@@ -71788,11 +71788,11 @@
       <map code="0x2014" name="uni0336"/><!-- EM DASH -->
       <map code="0x2015" name="uni2015"/><!-- HORIZONTAL BAR -->
       <map code="0x2016" name="uni2016"/><!-- DOUBLE VERTICAL LINE -->
-      <map code="0x2018" name="uni02BB"/><!-- LEFT SINGLE QUOTATION MARK -->
-      <map code="0x2019" name="uni02BC"/><!-- RIGHT SINGLE QUOTATION MARK -->
+      <map code="0x2018" name="glyph00670"/><!-- LEFT SINGLE QUOTATION MARK -->
+      <map code="0x2019" name="glyph00671"/><!-- RIGHT SINGLE QUOTATION MARK -->
       <map code="0x201a" name="quotesinglbase"/><!-- SINGLE LOW-9 QUOTATION MARK -->
-      <map code="0x201c" name="quotedblleft"/><!-- LEFT DOUBLE QUOTATION MARK -->
-      <map code="0x201d" name="quotedblright"/><!-- RIGHT DOUBLE QUOTATION MARK -->
+      <map code="0x201c" name="glyph00672"/><!-- LEFT DOUBLE QUOTATION MARK -->
+      <map code="0x201d" name="glyph00673"/><!-- RIGHT DOUBLE QUOTATION MARK -->
       <map code="0x201e" name="quotedblbase"/><!-- DOUBLE LOW-9 QUOTATION MARK -->
       <map code="0x2020" name="dagger"/><!-- DAGGER -->
       <map code="0x2021" name="daggerdbl"/><!-- DOUBLE DAGGER -->

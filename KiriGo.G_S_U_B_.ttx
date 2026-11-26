@@ -28191,8 +28191,6 @@
             <Substitution in="q" out="uniFF51"/>
             <Substitution in="question" out="uniFF1F"/>
             <Substitution in="quotedbl" out="uniFF02"/>
-            <Substitution in="quotedblleft" out="glyph00672"/>
-            <Substitution in="quotedblright" out="glyph00673"/>
             <Substitution in="quotesinglbase" out="uniFF0C"/>
             <Substitution in="quotesingle" out="uniFF07"/>
             <Substitution in="r" out="uniFF52"/>
@@ -28210,8 +28208,6 @@
             <Substitution in="u" out="uniFF55"/>
             <Substitution in="underscore" out="uniFF3F"/>
             <Substitution in="uni0283" out="integral"/>
-            <Substitution in="uni02BB" out="glyph00670"/>
-            <Substitution in="uni02BC" out="glyph00671"/>
             <Substitution in="uni02CA" out="acute"/>
             <Substitution in="uni0305" out="uniFFE3"/>
             <Substitution in="uni0308" out="dieresis"/>
