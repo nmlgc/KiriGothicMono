@@ -26965,6 +26965,8 @@
             </LigatureSet>
             <LigatureSet glyph="f">
               <Ligature components="m" glyph="uni3399"/>
+              <Ligature components="f,i" glyph="uniFB03"/>
+              <Ligature components="f,l" glyph="uniFB04"/>
             </LigatureSet>
             <LigatureSet glyph="five">
               <Ligature components="uni2F49" glyph="uni32C4"/>
@@ -31493,10 +31495,6 @@
         <ExtensionSubst Format="1">
           <ExtensionLookupType value="4"/>
           <LigatureSubst>
-            <LigatureSet glyph="f">
-              <Ligature components="f,i" glyph="uniFB03"/>
-              <Ligature components="f,l" glyph="uniFB04"/>
-            </LigatureSet>
             <LigatureSet glyph="uni02E5">
               <Ligature components="uni02E9" glyph="glyph15857"/>
             </LigatureSet>
