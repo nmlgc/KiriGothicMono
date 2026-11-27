@@ -31572,9 +31572,6 @@
             <LigatureSet glyph="f">
               <Ligature components="f,i" glyph="uniFB03"/>
               <Ligature components="f,l" glyph="uniFB04"/>
-              <Ligature components="f" glyph="uniFB00"/>
-              <Ligature components="i" glyph="uniFB01"/>
-              <Ligature components="l" glyph="uniFB02"/>
             </LigatureSet>
             <LigatureSet glyph="uni0254">
               <Ligature components="gravecomb" glyph="glyph09425"/>
