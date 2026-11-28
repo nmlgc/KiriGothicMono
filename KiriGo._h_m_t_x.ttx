@@ -5195,8 +5195,8 @@
     <mtx name="glyph15722" width="1000" lsb="0"/>
     <mtx name="glyph15723" width="1000" lsb="0"/>
     <mtx name="glyph15724" width="1000" lsb="0"/>
-    <mtx name="glyph15856" width="324" lsb="44"/>
-    <mtx name="glyph15857" width="324" lsb="44"/>
+    <mtx name="glyph15856" width="1000" lsb="250"/>
+    <mtx name="glyph15857" width="1000" lsb="250"/>
     <mtx name="glyph15880" width="1000" lsb="0"/>
     <mtx name="glyph15881" width="1000" lsb="0"/>
     <mtx name="glyph15882" width="1000" lsb="0"/>
@@ -6336,9 +6336,9 @@
     <mtx name="glyph22948" width="1000" lsb="51"/>
     <mtx name="glyph23006" width="1000" lsb="59"/>
     <mtx name="glyph23059" width="1000" lsb="31"/>
-    <mtx name="glyph23089" width="324" lsb="44"/>
-    <mtx name="glyph23090" width="324" lsb="44"/>
-    <mtx name="glyph23091" width="324" lsb="44"/>
+    <mtx name="glyph23089" width="1000" lsb="250"/>
+    <mtx name="glyph23090" width="1000" lsb="250"/>
+    <mtx name="glyph23091" width="1500" lsb="250"/>
     <mtx name="glyph23112" width="1000" lsb="200"/>
     <mtx name="glyph23113" width="1000" lsb="236"/>
     <mtx name="glyph23114" width="1000" lsb="135"/>

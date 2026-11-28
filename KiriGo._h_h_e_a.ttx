@@ -6,10 +6,10 @@
     <ascent value="1160"/>
     <descent value="-288"/>
     <lineGap value="0"/>
-    <advanceWidthMax value="1268"/>
+    <advanceWidthMax value="1500"/>
     <minLeftSideBearing value="-960"/>
     <minRightSideBearing value="-498"/>
-    <xMaxExtent value="1222"/>
+    <xMaxExtent value="1270"/>
     <caretSlopeRise value="1"/>
     <caretSlopeRun value="0"/>
     <caretOffset value="0"/>
