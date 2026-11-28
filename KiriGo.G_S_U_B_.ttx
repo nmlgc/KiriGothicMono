@@ -26267,7 +26267,6 @@
             </LigatureSet>
             <LigatureSet glyph="ae">
               <Ligature components="gravecomb" glyph="glyph09422"/>
-              <Ligature components="acutecomb" glyph="aeacute"/>
             </LigatureSet>
             <LigatureSet glyph="alpha">
               <Ligature components="gravecomb" glyph="uni1F70"/>
@@ -31567,7 +31566,6 @@
           <LigatureSubst>
             <LigatureSet glyph="ae">
               <Ligature components="gravecomb" glyph="glyph09422"/>
-              <Ligature components="acutecomb" glyph="aeacute"/>
             </LigatureSet>
             <LigatureSet glyph="f">
               <Ligature components="f,i" glyph="uniFB03"/>
