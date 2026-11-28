@@ -26265,9 +26265,6 @@
               <Ligature components="uni0304" glyph="amacron"/>
               <Ligature components="uni030A" glyph="aring"/>
             </LigatureSet>
-            <LigatureSet glyph="ae">
-              <Ligature components="gravecomb" glyph="glyph09422"/>
-            </LigatureSet>
             <LigatureSet glyph="alpha">
               <Ligature components="gravecomb" glyph="uni1F70"/>
               <Ligature components="acutecomb" glyph="alphatonos"/>
@@ -26416,25 +26413,9 @@
               <Ligature components="gravecomb" glyph="glyph23098"/>
               <Ligature components="acutecomb" glyph="glyph23099"/>
             </LigatureSet>
-            <LigatureSet glyph="uni0254">
-              <Ligature components="gravecomb" glyph="glyph09425"/>
-              <Ligature components="acutecomb" glyph="glyph09424"/>
-            </LigatureSet>
-            <LigatureSet glyph="uni0259">
-              <Ligature components="gravecomb" glyph="glyph09428"/>
-              <Ligature components="acutecomb" glyph="glyph09427"/>
-            </LigatureSet>
-            <LigatureSet glyph="uni025A">
-              <Ligature components="gravecomb" glyph="glyph09431"/>
-              <Ligature components="acutecomb" glyph="glyph09430"/>
-            </LigatureSet>
             <LigatureSet glyph="uni025B">
               <Ligature components="gravecomb" glyph="glyph23100"/>
               <Ligature components="acutecomb" glyph="glyph23101"/>
-            </LigatureSet>
-            <LigatureSet glyph="uni028C">
-              <Ligature components="gravecomb" glyph="glyph09440"/>
-              <Ligature components="acutecomb" glyph="glyph09439"/>
             </LigatureSet>
             <LigatureSet glyph="uni02E5">
               <Ligature components="uni02E9" glyph="glyph15857"/>
@@ -31564,28 +31545,9 @@
         <ExtensionSubst Format="1">
           <ExtensionLookupType value="4"/>
           <LigatureSubst>
-            <LigatureSet glyph="ae">
-              <Ligature components="gravecomb" glyph="glyph09422"/>
-            </LigatureSet>
             <LigatureSet glyph="f">
               <Ligature components="f,i" glyph="uniFB03"/>
               <Ligature components="f,l" glyph="uniFB04"/>
-            </LigatureSet>
-            <LigatureSet glyph="uni0254">
-              <Ligature components="gravecomb" glyph="glyph09425"/>
-              <Ligature components="acutecomb" glyph="glyph09424"/>
-            </LigatureSet>
-            <LigatureSet glyph="uni0259">
-              <Ligature components="gravecomb" glyph="glyph09428"/>
-              <Ligature components="acutecomb" glyph="glyph09427"/>
-            </LigatureSet>
-            <LigatureSet glyph="uni025A">
-              <Ligature components="gravecomb" glyph="glyph09431"/>
-              <Ligature components="acutecomb" glyph="glyph09430"/>
-            </LigatureSet>
-            <LigatureSet glyph="uni028C">
-              <Ligature components="gravecomb" glyph="glyph09440"/>
-              <Ligature components="acutecomb" glyph="glyph09439"/>
             </LigatureSet>
             <LigatureSet glyph="uni02E5">
               <Ligature components="uni02E9" glyph="glyph15857"/>
