@@ -1,2 +1,9 @@
 : KiriGo.GlyphOrder.ttx |> python scripts/hvar_generate.py %f %o |> KiriGo.H_V_A_R_.ttx
 : KiriGo.ttx | KiriGo.H_V_A_R_.ttx |> ttx %f -o %o |> KiriGoMono.otf
+: KiriGoMono.otf |> python scripts/preview_render.py %f 0 %o |> preview_0_ExtraLight.svg
+: KiriGoMono.otf |> python scripts/preview_render.py %f 1 %o |> preview_1_Light.svg
+: KiriGoMono.otf |> python scripts/preview_render.py %f 2 %o |> preview_2_Normal.svg
+: KiriGoMono.otf |> python scripts/preview_render.py %f 3 %o |> preview_3_Regular.svg
+: KiriGoMono.otf |> python scripts/preview_render.py %f 4 %o |> preview_4_Medium.svg
+: KiriGoMono.otf |> python scripts/preview_render.py %f 5 %o |> preview_5_Bold.svg
+: KiriGoMono.otf |> python scripts/preview_render.py %f 6 %o |> preview_6_Heavy.svg
