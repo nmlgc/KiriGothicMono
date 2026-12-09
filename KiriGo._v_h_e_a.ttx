@@ -8,7 +8,7 @@
     <lineGap value="0"/>
     <advanceHeightMax value="2000"/>
     <minTopSideBearing value="-981"/>
-    <minBottomSideBearing value="-498"/>
+    <minBottomSideBearing value="-196"/>
     <yMaxExtent value="1927"/>
     <caretSlopeRise value="0"/>
     <caretSlopeRun value="1"/>
@@ -18,7 +18,7 @@
     <reserved3 value="0"/>
     <reserved4 value="0"/>
     <metricDataFormat value="0"/>
-    <numberOfVMetrics value="23294"/>
+    <numberOfVMetrics value="22088"/>
   </vhea>
 
 </ttFont>
