@@ -679,11 +679,6 @@
             <Glyph value="uni0308"/>
             <Glyph value="uni030B"/>
             <Glyph value="uni030C"/>
-            <Glyph value="glyph09573"/>
-            <Glyph value="glyph09574"/>
-            <Glyph value="glyph09575"/>
-            <Glyph value="glyph09578"/>
-            <Glyph value="glyph09580"/>
             <Glyph value="uni030F"/>
             <Glyph value="uni033D"/>
             <Glyph value="uni1DC4"/>
@@ -695,12 +690,6 @@
             <Glyph value="tildecomb"/>
             <Glyph value="uni0304"/>
             <Glyph value="uni030A"/>
-            <Glyph value="glyph23224"/>
-            <Glyph value="glyph23225"/>
-            <Glyph value="glyph23226"/>
-            <Glyph value="glyph23227"/>
-            <Glyph value="glyph23228"/>
-            <Glyph value="glyph23229"/>
           </MarkCoverage>
           <BaseCoverage>
             <Glyph value="exclam"/>
@@ -830,68 +819,6 @@
             <Glyph value="glyph09440"/>
             <Glyph value="uni0292"/>
             <Glyph value="uni0283"/>
-            <Glyph value="glyph09477"/>
-            <Glyph value="glyph09478"/>
-            <Glyph value="glyph09479"/>
-            <Glyph value="glyph09480"/>
-            <Glyph value="glyph09481"/>
-            <Glyph value="glyph09482"/>
-            <Glyph value="glyph09483"/>
-            <Glyph value="glyph09484"/>
-            <Glyph value="glyph09485"/>
-            <Glyph value="glyph09486"/>
-            <Glyph value="glyph09487"/>
-            <Glyph value="glyph09488"/>
-            <Glyph value="glyph09489"/>
-            <Glyph value="glyph09490"/>
-            <Glyph value="glyph09491"/>
-            <Glyph value="glyph09492"/>
-            <Glyph value="glyph09493"/>
-            <Glyph value="glyph09494"/>
-            <Glyph value="glyph09495"/>
-            <Glyph value="glyph09496"/>
-            <Glyph value="glyph09497"/>
-            <Glyph value="glyph09498"/>
-            <Glyph value="glyph09499"/>
-            <Glyph value="glyph09500"/>
-            <Glyph value="glyph09501"/>
-            <Glyph value="glyph09502"/>
-            <Glyph value="glyph09509"/>
-            <Glyph value="glyph09510"/>
-            <Glyph value="glyph09511"/>
-            <Glyph value="glyph09512"/>
-            <Glyph value="glyph09513"/>
-            <Glyph value="glyph09514"/>
-            <Glyph value="glyph09515"/>
-            <Glyph value="glyph09516"/>
-            <Glyph value="glyph09517"/>
-            <Glyph value="glyph09518"/>
-            <Glyph value="glyph09519"/>
-            <Glyph value="glyph09520"/>
-            <Glyph value="glyph09521"/>
-            <Glyph value="glyph09522"/>
-            <Glyph value="glyph09523"/>
-            <Glyph value="glyph09524"/>
-            <Glyph value="glyph09525"/>
-            <Glyph value="glyph09526"/>
-            <Glyph value="glyph09527"/>
-            <Glyph value="glyph09528"/>
-            <Glyph value="glyph09529"/>
-            <Glyph value="glyph09530"/>
-            <Glyph value="glyph09531"/>
-            <Glyph value="glyph09532"/>
-            <Glyph value="glyph09533"/>
-            <Glyph value="glyph09534"/>
-            <Glyph value="glyph09582"/>
-            <Glyph value="glyph09585"/>
-            <Glyph value="glyph09586"/>
-            <Glyph value="glyph09588"/>
-            <Glyph value="glyph09589"/>
-            <Glyph value="glyph09590"/>
-            <Glyph value="glyph09591"/>
-            <Glyph value="glyph09592"/>
-            <Glyph value="glyph09651"/>
-            <Glyph value="glyph09664"/>
             <Glyph value="Aogonek"/>
             <Glyph value="aogonek"/>
             <Glyph value="Eogonek"/>
@@ -962,10 +889,6 @@
             <Glyph value="uniA7B5"/>
             <Glyph value="uniE002"/>
             <Glyph value="uniAB53"/>
-            <Glyph value="glyph15923"/>
-            <Glyph value="glyph15930"/>
-            <Glyph value="glyph15942"/>
-            <Glyph value="glyph15955"/>
             <Glyph value="Eng"/>
             <Glyph value="Tbar"/>
             <Glyph value="tbar"/>
@@ -973,12 +896,6 @@
             <Glyph value="Uogonek"/>
             <Glyph value="uogonek"/>
             <Glyph value="ycircumflex"/>
-            <Glyph value="glyph20381"/>
-            <Glyph value="glyph20382"/>
-            <Glyph value="glyph20387"/>
-            <Glyph value="glyph20394"/>
-            <Glyph value="glyph20400"/>
-            <Glyph value="glyph20418"/>
             <Glyph value="ebreve"/>
             <Glyph value="ibreve"/>
             <Glyph value="obreve"/>
@@ -998,13 +915,9 @@
             <Glyph value="glyph23099"/>
             <Glyph value="glyph23100"/>
             <Glyph value="glyph23101"/>
-            <Glyph value="glyph23222"/>
-            <Glyph value="glyph23223"/>
             <Glyph value="glyph23267"/>
             <Glyph value="glyph23268"/>
             <Glyph value="glyph23269"/>
-            <Glyph value="glyph23270"/>
-            <Glyph value="glyph23271"/>
           </BaseCoverage>
           <MarkArray>
             <MarkRecord>
@@ -1070,91 +983,6 @@
             <MarkRecord>
               <Class value="0"/>
               <MarkAnchor Format="3">
-                <XCoordinate value="110"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="60"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </MarkAnchor>
-            </MarkRecord>
-            <MarkRecord>
-              <Class value="0"/>
-              <MarkAnchor Format="3">
-                <XCoordinate value="110"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="60"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </MarkAnchor>
-            </MarkRecord>
-            <MarkRecord>
-              <Class value="0"/>
-              <MarkAnchor Format="3">
-                <XCoordinate value="110"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="60"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </MarkAnchor>
-            </MarkRecord>
-            <MarkRecord>
-              <Class value="0"/>
-              <MarkAnchor Format="3">
-                <XCoordinate value="110"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="60"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </MarkAnchor>
-            </MarkRecord>
-            <MarkRecord>
-              <Class value="0"/>
-              <MarkAnchor Format="3">
-                <XCoordinate value="110"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="60"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </MarkAnchor>
-            </MarkRecord>
-            <MarkRecord>
-              <Class value="0"/>
-              <MarkAnchor Format="3">
                 <XCoordinate value="0"/>
                 <YCoordinate value="553"/>
                 <YDeviceTable>
@@ -1277,108 +1105,6 @@
               <MarkAnchor Format="3">
                 <XCoordinate value="0"/>
                 <YCoordinate value="553"/>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </MarkAnchor>
-            </MarkRecord>
-            <MarkRecord>
-              <Class value="0"/>
-              <MarkAnchor Format="3">
-                <XCoordinate value="110"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="60"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </MarkAnchor>
-            </MarkRecord>
-            <MarkRecord>
-              <Class value="0"/>
-              <MarkAnchor Format="3">
-                <XCoordinate value="110"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="60"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </MarkAnchor>
-            </MarkRecord>
-            <MarkRecord>
-              <Class value="0"/>
-              <MarkAnchor Format="3">
-                <XCoordinate value="110"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="60"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </MarkAnchor>
-            </MarkRecord>
-            <MarkRecord>
-              <Class value="0"/>
-              <MarkAnchor Format="3">
-                <XCoordinate value="110"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="60"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </MarkAnchor>
-            </MarkRecord>
-            <MarkRecord>
-              <Class value="0"/>
-              <MarkAnchor Format="3">
-                <XCoordinate value="110"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="60"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </MarkAnchor>
-            </MarkRecord>
-            <MarkRecord>
-              <Class value="0"/>
-              <MarkAnchor Format="3">
-                <XCoordinate value="110"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="60"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
                 <YDeviceTable>
                   <StartSize value="0"/>
                   <EndSize value="97"/>
@@ -3417,993 +3143,6 @@
             </BaseRecord>
             <BaseRecord>
               <BaseAnchor Format="3">
-                <XCoordinate value="364"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="110"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="386"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="101"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="419"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="102"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="386"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="111"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="385"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="81"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="385"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="81"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="430"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="92"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="408"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="112"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="210"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="114"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="452"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="103"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="397"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="111"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="221"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="124"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="463"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="104"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="441"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="83"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="430"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="92"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="386"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="111"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="430"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="92"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="375"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="120"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="366"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="98"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="93"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="364"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="90"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="419"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="112"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="331"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="139"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="496"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="115"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="331"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="139"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="320"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="128"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="374"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="81"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="341"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="80"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="419"/>
-                <YCoordinate value="804"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="92"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="77"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="330"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="69"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="385"/>
-                <YCoordinate value="804"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="61"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="77"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="331"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="88"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="309"/>
-                <YCoordinate value="804"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="118"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="77"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="341"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="70"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="408"/>
-                <YCoordinate value="804"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="101"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="77"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="221"/>
-                <YCoordinate value="747"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="94"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="127"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="218"/>
-                <YCoordinate value="747"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="127"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="386"/>
-                <YCoordinate value="804"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="101"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="77"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="231"/>
-                <YCoordinate value="804"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="77"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="507"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="105"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="353"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="109"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="352"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="70"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="363"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="80"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="350"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="82"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="260"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="120"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="275"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="87"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="221"/>
-                <YCoordinate value="699"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="124"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="112"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="341"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="80"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="276"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="127"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="408"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="142"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="278"/>
-                <YCoordinate value="555"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="125"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="96"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="276"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="127"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="287"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="107"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="683"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="82"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="430"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="92"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="639"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="80"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="484"/>
-                <YCoordinate value="575"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="78"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="177"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="92"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="232"/>
-                <YCoordinate value="804"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="115"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="87"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="352"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="70"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="517"/>
-                <YCoordinate value="553"/>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="375"/>
-                <YCoordinate value="804"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="120"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="77"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="419"/>
-                <YCoordinate value="804"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="92"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="77"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
                 <XCoordinate value="287"/>
                 <YCoordinate value="751"/>
                 <XDeviceTable>
@@ -4600,7 +3339,7 @@
                 <YCoordinate value="804"/>
                 <XDeviceTable>
                   <StartSize value="0"/>
-                  <EndSize value="163"/>
+                  <EndSize value="162"/>
                   <DeltaFormat value="32768"/>
                 </XDeviceTable>
                 <YDeviceTable>
@@ -5528,70 +4267,6 @@
                 <YCoordinate value="751"/>
                 <XDeviceTable>
                   <StartSize value="0"/>
-                  <EndSize value="120"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="341"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="80"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="399"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="69"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="331"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="88"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="364"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
                   <EndSize value="110"/>
                   <DeltaFormat value="32768"/>
                 </XDeviceTable>
@@ -5694,102 +4369,6 @@
                 <YDeviceTable>
                   <StartSize value="0"/>
                   <EndSize value="99"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="441"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="123"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="364"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="90"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="221"/>
-                <YCoordinate value="699"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="124"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="112"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="210"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="114"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="419"/>
-                <YCoordinate value="751"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="112"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="75"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="341"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="80"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
                   <DeltaFormat value="32768"/>
                 </YDeviceTable>
               </BaseAnchor>
@@ -6100,38 +4679,6 @@
             </BaseRecord>
             <BaseRecord>
               <BaseAnchor Format="3">
-                <XCoordinate value="353"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="109"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="309"/>
-                <YCoordinate value="804"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="118"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="77"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
                 <XCoordinate value="129"/>
                 <YCoordinate value="553"/>
                 <XDeviceTable>
@@ -6169,38 +4716,6 @@
                 <XDeviceTable>
                   <StartSize value="0"/>
                   <EndSize value="92"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="183"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="87"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="183"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="87"/>
                   <DeltaFormat value="32768"/>
                 </XDeviceTable>
                 <YDeviceTable>
@@ -8757,7 +7272,7 @@
                 <YCoordinate value="-24"/>
                 <XDeviceTable>
                   <StartSize value="0"/>
-                  <EndSize value="167"/>
+                  <EndSize value="166"/>
                   <DeltaFormat value="32768"/>
                 </XDeviceTable>
                 <YDeviceTable>
@@ -8773,7 +7288,7 @@
                 <YCoordinate value="-240"/>
                 <XDeviceTable>
                   <StartSize value="0"/>
-                  <EndSize value="164"/>
+                  <EndSize value="163"/>
                   <DeltaFormat value="32768"/>
                 </XDeviceTable>
                 <YDeviceTable>
@@ -10212,7 +8727,6 @@
         <MarkBasePos Format="1">
           <MarkCoverage>
             <Glyph value="uni0328"/>
-            <Glyph value="glyph09579"/>
           </MarkCoverage>
           <BaseCoverage>
             <Glyph value="A"/>
@@ -10228,17 +8742,6 @@
             <Glyph value="dotlessi"/>
             <Glyph value="uni0259"/>
             <Glyph value="uni0275"/>
-            <Glyph value="glyph09477"/>
-            <Glyph value="glyph09481"/>
-            <Glyph value="glyph09485"/>
-            <Glyph value="glyph09491"/>
-            <Glyph value="glyph09497"/>
-            <Glyph value="glyph09509"/>
-            <Glyph value="glyph09513"/>
-            <Glyph value="glyph09517"/>
-            <Glyph value="glyph09523"/>
-            <Glyph value="glyph09529"/>
-            <Glyph value="glyph09589"/>
             <Glyph value="uni0268"/>
             <Glyph value="uni0289"/>
             <Glyph value="uni0258"/>
@@ -10247,13 +8750,6 @@
             <Glyph value="glyph23267"/>
           </BaseCoverage>
           <MarkArray>
-            <MarkRecord>
-              <Class value="0"/>
-              <MarkAnchor Format="1">
-                <XCoordinate value="0"/>
-                <YCoordinate value="0"/>
-              </MarkAnchor>
-            </MarkRecord>
             <MarkRecord>
               <Class value="0"/>
               <MarkAnchor Format="1">
@@ -10408,127 +8904,6 @@
             </BaseRecord>
             <BaseRecord>
               <BaseAnchor Format="3">
-                <XCoordinate value="449"/>
-                <YCoordinate value="0"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="98"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="364"/>
-                <YCoordinate value="0"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="88"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="56"/>
-                <YCoordinate value="0"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="110"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="287"/>
-                <YCoordinate value="0"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="101"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="265"/>
-                <YCoordinate value="0"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="116"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="375"/>
-                <YCoordinate value="0"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="86"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="308"/>
-                <YCoordinate value="0"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="78"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="49"/>
-                <YCoordinate value="0"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="104"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="209"/>
-                <YCoordinate value="0"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="85"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="364"/>
-                <YCoordinate value="0"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="90"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
-                <XCoordinate value="66"/>
-                <YCoordinate value="0"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="79"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-              </BaseAnchor>
-            </BaseRecord>
-            <BaseRecord>
-              <BaseAnchor Format="3">
                 <XCoordinate value="129"/>
                 <YCoordinate value="0"/>
                 <XDeviceTable>
@@ -10606,11 +8981,6 @@
             <Glyph value="uni0308"/>
             <Glyph value="uni030B"/>
             <Glyph value="uni030C"/>
-            <Glyph value="glyph09573"/>
-            <Glyph value="glyph09574"/>
-            <Glyph value="glyph09575"/>
-            <Glyph value="glyph09578"/>
-            <Glyph value="glyph09580"/>
             <Glyph value="uni030F"/>
             <Glyph value="uni033D"/>
             <Glyph value="uni1DC4"/>
@@ -10622,12 +8992,6 @@
             <Glyph value="tildecomb"/>
             <Glyph value="uni0304"/>
             <Glyph value="uni030A"/>
-            <Glyph value="glyph23224"/>
-            <Glyph value="glyph23225"/>
-            <Glyph value="glyph23226"/>
-            <Glyph value="glyph23227"/>
-            <Glyph value="glyph23228"/>
-            <Glyph value="glyph23229"/>
           </Mark1Coverage>
           <Mark2Coverage>
             <Glyph value="uni0306"/>
@@ -10635,8 +8999,6 @@
             <Glyph value="uni0308"/>
             <Glyph value="uni030B"/>
             <Glyph value="uni030C"/>
-            <Glyph value="glyph09574"/>
-            <Glyph value="glyph09575"/>
             <Glyph value="uni030F"/>
             <Glyph value="uni033D"/>
             <Glyph value="uni1DC4"/>
@@ -10648,8 +9010,6 @@
             <Glyph value="tildecomb"/>
             <Glyph value="uni0304"/>
             <Glyph value="uni030A"/>
-            <Glyph value="glyph23226"/>
-            <Glyph value="glyph23228"/>
           </Mark2Coverage>
           <Mark1Array>
             <MarkRecord>
@@ -10715,91 +9075,6 @@
             <MarkRecord>
               <Class value="0"/>
               <MarkAnchor Format="3">
-                <XCoordinate value="110"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="60"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </MarkAnchor>
-            </MarkRecord>
-            <MarkRecord>
-              <Class value="0"/>
-              <MarkAnchor Format="3">
-                <XCoordinate value="110"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="60"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </MarkAnchor>
-            </MarkRecord>
-            <MarkRecord>
-              <Class value="0"/>
-              <MarkAnchor Format="3">
-                <XCoordinate value="110"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="60"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </MarkAnchor>
-            </MarkRecord>
-            <MarkRecord>
-              <Class value="0"/>
-              <MarkAnchor Format="3">
-                <XCoordinate value="110"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="60"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </MarkAnchor>
-            </MarkRecord>
-            <MarkRecord>
-              <Class value="0"/>
-              <MarkAnchor Format="3">
-                <XCoordinate value="110"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="60"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </MarkAnchor>
-            </MarkRecord>
-            <MarkRecord>
-              <Class value="0"/>
-              <MarkAnchor Format="3">
                 <XCoordinate value="0"/>
                 <YCoordinate value="553"/>
                 <YDeviceTable>
@@ -10922,108 +9197,6 @@
               <MarkAnchor Format="3">
                 <XCoordinate value="0"/>
                 <YCoordinate value="553"/>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </MarkAnchor>
-            </MarkRecord>
-            <MarkRecord>
-              <Class value="0"/>
-              <MarkAnchor Format="3">
-                <XCoordinate value="110"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="60"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </MarkAnchor>
-            </MarkRecord>
-            <MarkRecord>
-              <Class value="0"/>
-              <MarkAnchor Format="3">
-                <XCoordinate value="110"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="60"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </MarkAnchor>
-            </MarkRecord>
-            <MarkRecord>
-              <Class value="0"/>
-              <MarkAnchor Format="3">
-                <XCoordinate value="110"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="60"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </MarkAnchor>
-            </MarkRecord>
-            <MarkRecord>
-              <Class value="0"/>
-              <MarkAnchor Format="3">
-                <XCoordinate value="110"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="60"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </MarkAnchor>
-            </MarkRecord>
-            <MarkRecord>
-              <Class value="0"/>
-              <MarkAnchor Format="3">
-                <XCoordinate value="110"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="60"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="97"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </MarkAnchor>
-            </MarkRecord>
-            <MarkRecord>
-              <Class value="0"/>
-              <MarkAnchor Format="3">
-                <XCoordinate value="110"/>
-                <YCoordinate value="553"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="60"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
                 <YDeviceTable>
                   <StartSize value="0"/>
                   <EndSize value="97"/>
@@ -11084,38 +9257,6 @@
                 <YDeviceTable>
                   <StartSize value="0"/>
                   <EndSize value="119"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </Mark2Anchor>
-            </Mark2Record>
-            <Mark2Record>
-              <Mark2Anchor Format="3">
-                <XCoordinate value="145"/>
-                <YCoordinate value="752"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="70"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="132"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </Mark2Anchor>
-            </Mark2Record>
-            <Mark2Record>
-              <Mark2Anchor Format="3">
-                <XCoordinate value="143"/>
-                <YCoordinate value="752"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="72"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="132"/>
                   <DeltaFormat value="32768"/>
                 </YDeviceTable>
               </Mark2Anchor>
@@ -11237,38 +9378,6 @@
                 <YDeviceTable>
                   <StartSize value="0"/>
                   <EndSize value="127"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </Mark2Anchor>
-            </Mark2Record>
-            <Mark2Record>
-              <Mark2Anchor Format="3">
-                <XCoordinate value="159"/>
-                <YCoordinate value="782"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="62"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="116"/>
-                  <DeltaFormat value="32768"/>
-                </YDeviceTable>
-              </Mark2Anchor>
-            </Mark2Record>
-            <Mark2Record>
-              <Mark2Anchor Format="3">
-                <XCoordinate value="132"/>
-                <YCoordinate value="686"/>
-                <XDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="81"/>
-                  <DeltaFormat value="32768"/>
-                </XDeviceTable>
-                <YDeviceTable>
-                  <StartSize value="0"/>
-                  <EndSize value="159"/>
                   <DeltaFormat value="32768"/>
                 </YDeviceTable>
               </Mark2Anchor>
@@ -12761,7 +10870,7 @@
               </XPlaDevice>
               <XAdvDevice>
                 <StartSize value="0"/>
-                <EndSize value="161"/>
+                <EndSize value="160"/>
                 <DeltaFormat value="32768"/>
               </XAdvDevice>
             </Value>
@@ -12827,7 +10936,7 @@
               </XPlaDevice>
               <XAdvDevice>
                 <StartSize value="0"/>
-                <EndSize value="171"/>
+                <EndSize value="170"/>
                 <DeltaFormat value="32768"/>
               </XAdvDevice>
             </Value>
@@ -13047,7 +11156,7 @@
               </XPlaDevice>
               <XAdvDevice>
                 <StartSize value="0"/>
-                <EndSize value="165"/>
+                <EndSize value="164"/>
                 <DeltaFormat value="32768"/>
               </XAdvDevice>
             </Value>
@@ -13069,7 +11178,7 @@
               </XPlaDevice>
               <XAdvDevice>
                 <StartSize value="0"/>
-                <EndSize value="161"/>
+                <EndSize value="160"/>
                 <DeltaFormat value="32768"/>
               </XAdvDevice>
             </Value>
@@ -13157,7 +11266,7 @@
               </XPlaDevice>
               <XAdvDevice>
                 <StartSize value="0"/>
-                <EndSize value="169"/>
+                <EndSize value="168"/>
                 <DeltaFormat value="32768"/>
               </XAdvDevice>
             </Value>
@@ -14378,7 +12487,7 @@
               </XPlaDevice>
               <XAdvDevice>
                 <StartSize value="0"/>
-                <EndSize value="168"/>
+                <EndSize value="167"/>
                 <DeltaFormat value="32768"/>
               </XAdvDevice>
             </Value>
@@ -17612,7 +15721,7 @@
               </XPlaDevice>
               <XAdvDevice>
                 <StartSize value="0"/>
-                <EndSize value="162"/>
+                <EndSize value="161"/>
                 <DeltaFormat value="32768"/>
               </XAdvDevice>
             </Value>
@@ -17696,7 +15805,7 @@
               </XPlaDevice>
               <XAdvDevice>
                 <StartSize value="0"/>
-                <EndSize value="168"/>
+                <EndSize value="167"/>
                 <DeltaFormat value="32768"/>
               </XAdvDevice>
             </Value>
@@ -17780,7 +15889,7 @@
               </XPlaDevice>
               <XAdvDevice>
                 <StartSize value="0"/>
-                <EndSize value="171"/>
+                <EndSize value="170"/>
                 <DeltaFormat value="32768"/>
               </XAdvDevice>
             </Value>
@@ -17822,7 +15931,7 @@
               </XPlaDevice>
               <XAdvDevice>
                 <StartSize value="0"/>
-                <EndSize value="161"/>
+                <EndSize value="160"/>
                 <DeltaFormat value="32768"/>
               </XAdvDevice>
             </Value>
@@ -17927,7 +16036,7 @@
               </XPlaDevice>
               <XAdvDevice>
                 <StartSize value="0"/>
-                <EndSize value="171"/>
+                <EndSize value="170"/>
                 <DeltaFormat value="32768"/>
               </XAdvDevice>
             </Value>
@@ -18053,7 +16162,7 @@
               </XPlaDevice>
               <XAdvDevice>
                 <StartSize value="0"/>
-                <EndSize value="168"/>
+                <EndSize value="167"/>
                 <DeltaFormat value="32768"/>
               </XAdvDevice>
             </Value>
@@ -18494,7 +16603,7 @@
               </XPlaDevice>
               <XAdvDevice>
                 <StartSize value="0"/>
-                <EndSize value="165"/>
+                <EndSize value="164"/>
                 <DeltaFormat value="32768"/>
               </XAdvDevice>
             </Value>
@@ -18620,7 +16729,7 @@
               </XPlaDevice>
               <XAdvDevice>
                 <StartSize value="0"/>
-                <EndSize value="171"/>
+                <EndSize value="170"/>
                 <DeltaFormat value="32768"/>
               </XAdvDevice>
             </Value>
@@ -18662,7 +16771,7 @@
               </XPlaDevice>
               <XAdvDevice>
                 <StartSize value="0"/>
-                <EndSize value="162"/>
+                <EndSize value="161"/>
                 <DeltaFormat value="32768"/>
               </XAdvDevice>
             </Value>
@@ -18809,7 +16918,7 @@
               </XPlaDevice>
               <XAdvDevice>
                 <StartSize value="0"/>
-                <EndSize value="163"/>
+                <EndSize value="162"/>
                 <DeltaFormat value="32768"/>
               </XAdvDevice>
             </Value>
@@ -19392,7 +17501,7 @@
             <Value XPlacement="-360" XAdvance="-720">
               <XPlaDevice>
                 <StartSize value="0"/>
-                <EndSize value="160"/>
+                <EndSize value="159"/>
                 <DeltaFormat value="32768"/>
               </XPlaDevice>
               <XAdvDevice>
@@ -19434,7 +17543,7 @@
             <Value XPlacement="-214" XAdvance="-429">
               <XPlaDevice>
                 <StartSize value="0"/>
-                <EndSize value="170"/>
+                <EndSize value="169"/>
                 <DeltaFormat value="32768"/>
               </XPlaDevice>
               <XAdvDevice>
@@ -25640,7 +23749,7 @@
               </YPlaDevice>
               <YAdvDevice>
                 <StartSize value="0"/>
-                <EndSize value="166"/>
+                <EndSize value="165"/>
                 <DeltaFormat value="32768"/>
               </YAdvDevice>
             </Value>
@@ -25661,7 +23770,7 @@
               </YPlaDevice>
               <YAdvDevice>
                 <StartSize value="0"/>
-                <EndSize value="166"/>
+                <EndSize value="165"/>
                 <DeltaFormat value="32768"/>
               </YAdvDevice>
             </Value>

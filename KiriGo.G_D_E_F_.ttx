@@ -5,18 +5,6 @@
     <Version value="0x00010003"/>
     <GlyphClassDef>
       <ClassDef glyph="acutecomb" class="3"/>
-      <ClassDef glyph="glyph09573" class="3"/>
-      <ClassDef glyph="glyph09574" class="3"/>
-      <ClassDef glyph="glyph09575" class="3"/>
-      <ClassDef glyph="glyph09578" class="3"/>
-      <ClassDef glyph="glyph09579" class="3"/>
-      <ClassDef glyph="glyph09580" class="3"/>
-      <ClassDef glyph="glyph23224" class="3"/>
-      <ClassDef glyph="glyph23225" class="3"/>
-      <ClassDef glyph="glyph23226" class="3"/>
-      <ClassDef glyph="glyph23227" class="3"/>
-      <ClassDef glyph="glyph23228" class="3"/>
-      <ClassDef glyph="glyph23229" class="3"/>
       <ClassDef glyph="gravecomb" class="3"/>
       <ClassDef glyph="tildecomb" class="3"/>
       <ClassDef glyph="uni0302" class="3"/>
@@ -55,17 +43,6 @@
     </GlyphClassDef>
     <MarkAttachClassDef>
       <ClassDef glyph="acutecomb" class="1"/>
-      <ClassDef glyph="glyph09573" class="1"/>
-      <ClassDef glyph="glyph09574" class="1"/>
-      <ClassDef glyph="glyph09575" class="1"/>
-      <ClassDef glyph="glyph09578" class="1"/>
-      <ClassDef glyph="glyph09580" class="1"/>
-      <ClassDef glyph="glyph23224" class="1"/>
-      <ClassDef glyph="glyph23225" class="1"/>
-      <ClassDef glyph="glyph23226" class="1"/>
-      <ClassDef glyph="glyph23227" class="1"/>
-      <ClassDef glyph="glyph23228" class="1"/>
-      <ClassDef glyph="glyph23229" class="1"/>
       <ClassDef glyph="gravecomb" class="1"/>
       <ClassDef glyph="tildecomb" class="1"/>
       <ClassDef glyph="uni0302" class="1"/>
@@ -273,7 +250,6 @@
         <Item value="[102]"/>
         <Item value="[104]"/>
         <Item value="[105]"/>
-        <Item value="[106]"/>
         <Item value="[107]"/>
         <Item value="[108]"/>
         <Item value="[110]"/>
