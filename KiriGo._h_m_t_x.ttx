@@ -6363,9 +6363,9 @@
     <mtx name="glyph23183" width="1000" lsb="115"/>
     <mtx name="glyph23184" width="1000" lsb="256"/>
     <mtx name="glyph23185" width="1000" lsb="184"/>
-    <mtx name="glyph23267" width="255" lsb="5"/>
-    <mtx name="glyph23268" width="334" lsb="-33"/>
-    <mtx name="glyph23269" width="245" lsb="40"/>
+    <mtx name="glyph23267" width="500" lsb="75"/>
+    <mtx name="glyph23268" width="500" lsb="99"/>
+    <mtx name="glyph23269" width="500" lsb="75"/>
     <mtx name="glyph23277" width="1000" lsb="40"/>
     <mtx name="glyph23278" width="1000" lsb="50"/>
     <mtx name="glyph23281" width="1000" lsb="0"/>
