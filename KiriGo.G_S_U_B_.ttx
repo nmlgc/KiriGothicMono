@@ -26110,9 +26110,6 @@
             <LigatureSet glyph="Alpha">
               <Ligature components="acutecomb" glyph="Alphatonos"/>
             </LigatureSet>
-            <LigatureSet glyph="Amacron">
-              <Ligature components="uni0306" glyph="glyph23070"/>
-            </LigatureSet>
             <LigatureSet glyph="C">
               <Ligature components="uni0307" glyph="Cdotaccent"/>
               <Ligature components="uni030C" glyph="Ccaron"/>
@@ -26133,9 +26130,6 @@
               <Ligature components="uni0302" glyph="Ecircumflex"/>
               <Ligature components="tildecomb" glyph="uni1EBC"/>
               <Ligature components="uni0304" glyph="Emacron"/>
-            </LigatureSet>
-            <LigatureSet glyph="Emacron">
-              <Ligature components="uni0306" glyph="glyph23072"/>
             </LigatureSet>
             <LigatureSet glyph="Epsilon">
               <Ligature components="acutecomb" glyph="Epsilontonos"/>
@@ -26162,9 +26156,6 @@
               <Ligature components="uni0302" glyph="Icircumflex"/>
               <Ligature components="tildecomb" glyph="Itilde"/>
               <Ligature components="uni0304" glyph="Imacron"/>
-            </LigatureSet>
-            <LigatureSet glyph="Imacron">
-              <Ligature components="uni0306" glyph="glyph23074"/>
             </LigatureSet>
             <LigatureSet glyph="Iota">
               <Ligature components="uni0308" glyph="Iotadieresis"/>
@@ -26197,12 +26188,6 @@
               <Ligature components="tildecomb" glyph="Otilde"/>
               <Ligature components="uni0304" glyph="Omacron"/>
             </LigatureSet>
-            <LigatureSet glyph="OE">
-              <Ligature components="acutecomb" glyph="glyph23083"/>
-            </LigatureSet>
-            <LigatureSet glyph="Omacron">
-              <Ligature components="uni0306" glyph="glyph23076"/>
-            </LigatureSet>
             <LigatureSet glyph="Omicron">
               <Ligature components="acutecomb" glyph="Omicrontonos"/>
             </LigatureSet>
@@ -26231,9 +26216,6 @@
               <Ligature components="uni0304" glyph="Umacron"/>
               <Ligature components="uni030A" glyph="Uring"/>
             </LigatureSet>
-            <LigatureSet glyph="Umacron">
-              <Ligature components="uni0306" glyph="glyph23078"/>
-            </LigatureSet>
             <LigatureSet glyph="Upsilon">
               <Ligature components="uni0308" glyph="Upsilondieresis"/>
               <Ligature components="acutecomb" glyph="Upsilontonos"/>
@@ -26242,7 +26224,6 @@
               <Ligature components="uni0302" glyph="Wcircumflex"/>
             </LigatureSet>
             <LigatureSet glyph="Y">
-              <Ligature components="uni0306" glyph="glyph23066"/>
               <Ligature components="uni0308" glyph="Ydieresis"/>
               <Ligature components="acutecomb" glyph="Yacute"/>
               <Ligature components="uni0302" glyph="Ycircumflex"/>
@@ -26269,9 +26250,6 @@
               <Ligature components="gravecomb" glyph="uni1F70"/>
               <Ligature components="acutecomb" glyph="alphatonos"/>
             </LigatureSet>
-            <LigatureSet glyph="amacron">
-              <Ligature components="uni0306" glyph="glyph23071"/>
-            </LigatureSet>
             <LigatureSet glyph="c">
               <Ligature components="uni0307" glyph="cdotaccent"/>
               <Ligature components="uni030C" glyph="ccaron"/>
@@ -26295,9 +26273,6 @@
               <Ligature components="uni0302" glyph="ecircumflex"/>
               <Ligature components="tildecomb" glyph="uni1EBD"/>
               <Ligature components="uni0304" glyph="emacron"/>
-            </LigatureSet>
-            <LigatureSet glyph="emacron">
-              <Ligature components="uni0306" glyph="glyph23073"/>
             </LigatureSet>
             <LigatureSet glyph="epsilon">
               <Ligature components="gravecomb" glyph="uni1F72"/>
@@ -26325,9 +26300,6 @@
               <Ligature components="uni0302" glyph="icircumflex"/>
               <Ligature components="tildecomb" glyph="itilde"/>
               <Ligature components="uni0304" glyph="imacron"/>
-            </LigatureSet>
-            <LigatureSet glyph="imacron">
-              <Ligature components="uni0306" glyph="glyph23075"/>
             </LigatureSet>
             <LigatureSet glyph="iota">
               <Ligature components="uni0308" glyph="iotadieresis"/>
@@ -26363,12 +26335,6 @@
               <Ligature components="tildecomb" glyph="otilde"/>
               <Ligature components="uni0304" glyph="omacron"/>
             </LigatureSet>
-            <LigatureSet glyph="oe">
-              <Ligature components="acutecomb" glyph="glyph23084"/>
-            </LigatureSet>
-            <LigatureSet glyph="omacron">
-              <Ligature components="uni0306" glyph="glyph23077"/>
-            </LigatureSet>
             <LigatureSet glyph="omega">
               <Ligature components="acutecomb" glyph="omegatonos"/>
             </LigatureSet>
@@ -26399,23 +26365,6 @@
               <Ligature components="tildecomb" glyph="utilde"/>
               <Ligature components="uni0304" glyph="umacron"/>
               <Ligature components="uni030A" glyph="uring"/>
-            </LigatureSet>
-            <LigatureSet glyph="umacron">
-              <Ligature components="uni0306" glyph="glyph23079"/>
-            </LigatureSet>
-            <LigatureSet glyph="uni0232">
-              <Ligature components="uni0306" glyph="glyph23080"/>
-            </LigatureSet>
-            <LigatureSet glyph="uni0233">
-              <Ligature components="uni0306" glyph="glyph23081"/>
-            </LigatureSet>
-            <LigatureSet glyph="uni0251">
-              <Ligature components="gravecomb" glyph="glyph23098"/>
-              <Ligature components="acutecomb" glyph="glyph23099"/>
-            </LigatureSet>
-            <LigatureSet glyph="uni025B">
-              <Ligature components="gravecomb" glyph="glyph23100"/>
-              <Ligature components="acutecomb" glyph="glyph23101"/>
             </LigatureSet>
             <LigatureSet glyph="uni02E5">
               <Ligature components="uni02E9" glyph="glyph15857"/>
@@ -26714,7 +26663,6 @@
               <Ligature components="uni0302" glyph="wcircumflex"/>
             </LigatureSet>
             <LigatureSet glyph="y">
-              <Ligature components="uni0306" glyph="glyph23067"/>
               <Ligature components="uni0308" glyph="ydieresis"/>
               <Ligature components="acutecomb" glyph="yacute"/>
               <Ligature components="uni0302" glyph="ycircumflex"/>
