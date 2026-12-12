@@ -10923,22 +10923,6 @@
           20 16 16 25 22 -16 16 -20 -20 -16 -16 -22 -25 16 -16 20 35 27 22 28 31 -27 23 -35 -35 -26 -23 -31 -28 26 -22 35 16 blend
           hvcurveto
         </CharString>
-        <CharString name="glyph00230" fdSelectIndex="11">
-          88 141 11 14 2 blend
-          rmoveto
-          34 -4 310 453 -34 4 81 4 -14 -15 -81 -4 6 blend
-          rlineto
-          -138 47 1 blend
-          -607 rmoveto
-          128 78 122 29 29 12 3 blend
-          256 254 -78 121 -128 -128 -77 -121 -254 1 -29 6 -29 -29 -29 -5 -2 8 blend
-          -256 77 -122 128 29 -12 29 3 blend
-          hvcurveto
-          33 104 1 blend
-          vmoveto
-          -103 -65 121 224 220 65 122 103 103 66 -122 -220 -224 -66 -121 -103 50 23 -72 -20 -17 -23 -80 -50 -50 -23 80 17 20 23 72 50 16 blend
-          hvcurveto
-        </CharString>
         <CharString name="glyph00232" fdSelectIndex="6">
           236 190 -44 80 2 blend
           rmoveto

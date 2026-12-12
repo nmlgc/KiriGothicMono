@@ -32430,7 +32430,6 @@
       <map uv="0x3002" uvs="0xfe00"/>
       <map uv="0xff0c" uvs="0xfe00"/>
       <map uv="0xff0e" uvs="0xfe00"/>
-      <map uv="0x30" uvs="0xfe00" name="glyph00230"/>
       <map uv="0x4fae" uvs="0xfe00" name="uniFA30"/>
       <map uv="0x50e7" uvs="0xfe00" name="uniFA31"/>
       <map uv="0x514d" uvs="0xfe00" name="uniFA32"/>

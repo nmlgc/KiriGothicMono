@@ -663,8 +663,6 @@
       <VarData>
         <NumShorts value="0"/>
         <VarRegionIndex value="0"/>
-        <Item value="[-118]"/>
-        <Item value="[-82]"/>
         <Item value="[-76]"/>
         <Item value="[-75]"/>
         <Item value="[-73]"/>
@@ -676,7 +674,6 @@
         <Item value="[-53]"/>
         <Item value="[-51]"/>
         <Item value="[-50]"/>
-        <Item value="[-48]"/>
         <Item value="[-47]"/>
         <Item value="[-46]"/>
         <Item value="[-44]"/>
@@ -798,7 +795,6 @@
         <Item value="[76]"/>
         <Item value="[77]"/>
         <Item value="[78]"/>
-        <Item value="[79]"/>
         <Item value="[80]"/>
         <Item value="[81]"/>
         <Item value="[82]"/>
@@ -826,10 +822,8 @@
         <Item value="[108]"/>
         <Item value="[110]"/>
         <Item value="[112]"/>
-        <Item value="[113]"/>
         <Item value="[115]"/>
         <Item value="[116]"/>
-        <Item value="[117]"/>
         <Item value="[119]"/>
         <Item value="[123]"/>
         <Item value="[125]"/>
@@ -848,7 +842,6 @@
         <Item value="[136]"/>
         <Item value="[137]"/>
         <Item value="[138]"/>
-        <Item value="[142]"/>
         <Item value="[143]"/>
         <Item value="[144]"/>
         <Item value="[145]"/>
@@ -874,7 +867,7 @@
         <Item value="[250]"/>
       </VarData>
       <VarData>
-        <NumShorts value="7"/>
+        <NumShorts value="0"/>
         <VarRegionIndex value="1"/>
         <VarRegionIndex value="2"/>
         <VarRegionIndex value="3"/>
