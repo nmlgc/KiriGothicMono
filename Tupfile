@@ -1,1 +1,2 @@
-: KiriGo.ttx |> ttx %f -o %o |> KiriGoMono.otf
+: KiriGo.GlyphOrder.ttx |> python scripts/hvar_generate.py %f %o |> KiriGo.H_V_A_R_.ttx
+: KiriGo.ttx | KiriGo.H_V_A_R_.ttx |> ttx %f -o %o |> KiriGoMono.otf
